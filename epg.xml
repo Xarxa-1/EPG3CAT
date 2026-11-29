@@ -3,11 +3,11 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261129085008 +0100" stop="20261129143000 +0100" channel="tv3uhd">
+  <programme start="20261129174013 +0100" stop="20261129183000 +0100" channel="tv3uhd">
     <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: Les votacions</sub-title>
-    <length units="seconds">20392</length>
-    <episode-num system="onscreen">3</episode-num>
+    <sub-title lang="ca">E29N: Avanç informatiu</sub-title>
+    <length units="seconds">2987</length>
+    <episode-num system="onscreen">4</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
@@ -15,109 +15,103 @@
     </rating>
     <subtitles type="teletext"/>
   </programme>
-  <programme start="20261129143000 +0100" stop="20261129154925 +0100" channel="tv3uhd">
-    <title lang="ca">Telenotícies migdia</title>
-    <length units="seconds">4765</length>
-    <episode-num system="onscreen">7404</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
+  <programme start="20261129183000 +0100" stop="20261129194500 +0100" channel="tv3uhd">
+    <title lang="ca">Eleccions Generals 2026 29N</title>
+    <sub-title lang="ca">- E29N: El compte enrere</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">4500</length>
+    <episode-num system="onscreen">5</episode-num>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261129085008 +0100" stop="20261129143000 +0100" channel="tvi">
+  <programme start="20261129174013 +0100" stop="20261129183000 +0100" channel="tvi">
     <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: Les votacions</sub-title>
-    <length units="seconds">20392</length>
-    <episode-num system="onscreen">3</episode-num>
+    <sub-title lang="ca">E29N: Avanç informatiu</sub-title>
+    <length units="seconds">2987</length>
+    <episode-num system="onscreen">4</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
   </programme>
-  <programme start="20261129143000 +0100" stop="20261129154925 +0100" channel="tvi">
-    <title lang="ca">Telenotícies migdia</title>
-    <length units="seconds">4765</length>
-    <episode-num system="onscreen">7404</episode-num>
+  <programme start="20261129183000 +0100" stop="20261129194500 +0100" channel="tvi">
+    <title lang="ca">Eleccions Generals 2026 29N</title>
+    <sub-title lang="ca">E29N: El compte enrere</sub-title>
+    <length units="seconds">4500</length>
+    <episode-num system="onscreen">5</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261129085000 +0100" stop="20261129143000 +0100" channel="324">
+  <programme start="20261129174000 +0100" stop="20261129183000 +0100" channel="324">
     <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: Les votacions</sub-title>
-    <length units="seconds">20400</length>
-    <episode-num system="onscreen">3</episode-num>
+    <sub-title lang="ca">E29N: Avanç informatiu</sub-title>
+    <length units="seconds">3000</length>
+    <episode-num system="onscreen">4</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
   </programme>
-  <programme start="20261129143000 +0100" stop="20261129153000 +0100" channel="324">
-    <title lang="ca">Telenotícies migdia</title>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">7404</episode-num>
+  <programme start="20261129183000 +0100" stop="20261129194500 +0100" channel="324">
+    <title lang="ca">Eleccions Generals 2026 29N</title>
+    <sub-title lang="ca">E29N: El compte enrere</sub-title>
+    <length units="seconds">4500</length>
+    <episode-num system="onscreen">5</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261129090137 +0100" stop="20261129104148 +0100" channel="esport3">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">Barça Atlètic-Terrassa FC / Segona Federació / J13</sub-title>
-    <desc lang="ca">Primer contra segon, i el liderat en joc, en el partit més destacat de la 13a jornada. Els blaugranes tenen 26 punts i els vallesans, 24.</desc>
-    <length units="seconds">6011</length>
-    <episode-num system="onscreen">78</episode-num>
+  <programme start="20261129161304 +0100" stop="20261129181218 +0100" channel="esport3">
+    <title lang="ca">Un dia de partit</title>
+    <sub-title lang="ca">Depor-Barça</sub-title>
+    <desc lang="ca">A 'Un dia de partit' arreglem el Barça. O no. A cada partit, sis culers hi diuen la seva. Famosos i anònims. Cadascun a casa seva. Davant del televisor. Tot a base de videotrucades, en format Twitch i en rigorós directe. Ah! I a la mitja part no aturem màquines. Amb els jugadors als vestidors, nosaltres seguim fent bullir l'olla! Només sis culers? Negatiu. Durant el partit van apareixent els Jimmy Jump: els espontanis que demanen saltar a 'Un dia de partit' via WhatsApp.</desc>
+    <length units="seconds">7154</length>
+    <episode-num system="onscreen">262</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/7/1678885232972.jpg"/>
   </programme>
-  <programme start="20261129104148 +0100" stop="20261129122000 +0100" channel="esport3">
+  <programme start="20261129181218 +0100" stop="20261129191517 +0100" channel="esport3">
     <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Anàlisi de la jornada / J14 / Dissabte</sub-title>
+    <sub-title lang="ca">Post Depor-Barça / J14</sub-title>
     <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">5892</length>
-    <episode-num system="onscreen">1806</episode-num>
+    <length units="seconds">3779</length>
+    <episode-num system="onscreen">1808</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">MAGAZINE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261129093251 +0100" stop="20261129094513 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla salva un extraterrestre</sub-title>
-    <desc lang="ca">Una nau extraterrestre ha fet un aterratge forçós a prop de la granja de la Yumi! La Patrulla Peluda ajudarà el petit extraterrestre que la portava a tornar a casa seva.</desc>
-    <length units="seconds">742</length>
-    <episode-num system="onscreen">51</episode-num>
+  <programme start="20261129180311 +0100" stop="20261129182518 +0100" channel="sx3">
+    <title lang="ca">Capità Tsubasa. Campions</title>
+    <sub-title lang="ca">'Vull destronar el Tsubasa.' El Hyuga contra el Misugi</sub-title>
+    <desc lang="ca">Mentre que el Nankatsu ataca amb jugades combinades, l'Otomo intenta fer-li arribar la pilota al Nitta una vegada rere l'altra. A Tòquio, està a punt de començar la final entre el Toho del Hyuga i el Musashi del Misugi.</desc>
+    <length units="seconds">1327</length>
+    <episode-num system="onscreen">32</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -126,38 +120,43 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261129094513 +0100" stop="20261129095546 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">- La Patrulla salva el capgròs d’en Humdinger</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">633</length>
-    <episode-num system="onscreen">204</episode-num>
-    <subtitles type="teletext"/>
+  <programme start="20261129182518 +0100" stop="20261129183158 +0100" channel="sx3">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">L'univers Shirley (Part 1)</sub-title>
+    <desc lang="ca">En Shaun està fart de les rutines i la disciplina d'en Bitzer, i decideix no participar-hi més. Per ajudar-lo, la voluminosa Shirley li ofereix entrar dintre seu per amagar-s'hi, i ell s'hi llança de cap. Però, un cop dins la llana de la Shirley, s'adona que ha entrat en un univers paral·lel on tot és diferent: en Bitzer no hi és i les ovelles juguen tot el dia i fan el dropo. Malgrat tot, aviat surten els problemes, perquè el nou univers és cada cop més tenebrós.</desc>
+    <length units="seconds">400</length>
+    <episode-num system="onscreen">187</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+    <rating>
+      <value>INFANTIL</value>
+    </rating>
+    <previously-shown/>
   </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261129084635 +0100" stop="20261129093705 +0100" channel="c33">
-    <title lang="ca">Estàs igual!</title>
-    <sub-title lang="ca">Històries de la mili</sub-title>
-    <desc lang="ca">L'any 1985, set joves de diferents llocs d'Espanya coincideixen a la mili, en un regiment d'El Ferrol anomenat 'La Pequeña Legión Gallega'. Per alguns, una experiència dura; per uns altres, una bona manera de marxar de casa una temporada; per a tothom, l'inici d'una gran amistat. El temps i la distància han fet que a poc a poc s'hagin perdut la pista.Però ara, 32 anys després, Santi Torrella, manyà de Santa Perpètua de Mogoda, vol repetir una foto que es van fer en unes maniobres a Chantada, un petit poble de la província de Lugo, un dia que ell mateix defineix com 'un dels pocs dies bons que vaig passar a la mili'.</desc>
-    <length units="seconds">3030</length>
+  <programme start="20261129173720 +0100" stop="20261129182822 +0100" channel="c33">
+    <title lang="ca">El gran camí</title>
+    <sub-title lang="ca">El Camí de Carena del Pacífic</sub-title>
+    <desc lang="ca">Ens desplacem fins a Califòrnia per començar una de les travessies més llargues i impressionants del món: el Camí de Carena del Pacífic. Una ruta que travessa els Estats Units pels cims de la costa occidental, des del Canadà fins a Mèxic. Un repte en majúscules, només apte per a caminants experts.</desc>
+    <length units="seconds">3062</length>
     <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261129093705 +0100" stop="20261129102412 +0100" channel="c33">
-    <title lang="ca">Estàs igual!</title>
-    <sub-title lang="ca">Els herois d'Almacelles</sub-title>
-    <desc lang="ca">L'any 1976, els equips infantil i cadet de voleibol d'Almacelles van quedar campions d'Espanya de les seves categories. Quan van tornar a casa, la rebuda de la gent va ser espectacular. Tot el poble a la plaça esperant l'autocar, aplaudiments, eufòria col·lectiva, infinitat de fotos. Aquells equips, no només van guanyar els campionats sinó que van fer famós un petit poble de Lleida poc conegut fora de Catalunya. Però han passat més de 40 anys i poca gent d'Almacelles se'n recorda d'aquell moment. Ara, el Conrad Cortés i l'Òscar Barrios, dos dels jugadors que ho van viure en primera persona, volen repetir una foto que els van fer aquell dia històric per retrobar-se amb els altres protagonistes i per recordar a la gent d'Almacelles un moment important de la seva història recent.</desc>
-    <length units="seconds">2827</length>
-    <episode-num system="onscreen">2</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
+  <programme start="20261129182822 +0100" stop="20261129190138 +0100" channel="c33">
+    <title lang="ca">Salut i muntanyes</title>
+    <sub-title lang="ca">El formatge de Puigcerver, els voltors de Casa Daniela, les històries de Naena i el bosc de la tremoluga</sub-title>
+    <desc lang="ca">En aquest capítol la reportera Eva Clausó Estival anirà a visitar el nucli de Puigcerver al Pallars Jussà on coneixerà l'Albeet i al seva família. Ala seus pares els hi deien els 'hippies' i van ser els primers a fer formatge ecològic de Catalunya. L'aventura continuarà fins a Casa Daniela on amb una mica de sort veurà les quatre espècies de voltors europeus amb unes vistes d'infart. La ruta continuarà fins el poble de Naens on entrarà a l'interior de la casa de l'Àngel on descobrirà la nostra torradora actual, però del segle XIX, entre d'altres curiositats. Després pujarà fins el campanar per fer sonar les campanes i descobrir que s'hi amagada darrere cada toc. L'Eva acabarà el capítol anant d'excurssió pel bosc de la tremoluga, una microreserva espectacular on descobrirà un roure amb més de 500 anys d'antiguitat.</desc>
+    <length units="seconds">1996</length>
+    <episode-num system="onscreen">11</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
