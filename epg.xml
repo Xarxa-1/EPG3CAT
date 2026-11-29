@@ -3,98 +3,88 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261129174013 +0100" stop="20261129183000 +0100" channel="tv3uhd">
+  <programme start="20261130000000 +0100" stop="20261130005959 +0100" channel="tv3uhd">
     <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: Avanç informatiu</sub-title>
-    <length units="seconds">2987</length>
-    <episode-num system="onscreen">4</episode-num>
+    <sub-title lang="ca">- E29N: L'anàlisi</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">3599</length>
+    <episode-num system="onscreen">9</episode-num>
+    <subtitles type="teletext"/>
+  </programme>
+  <programme start="20261130005959 +0100" stop="20261130040000 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">10801</length>
+    <episode-num system="onscreen">11832</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">ESPECIALS INFORMATIUS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-  </programme>
-  <programme start="20261129183000 +0100" stop="20261129194500 +0100" channel="tv3uhd">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">- E29N: El compte enrere</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">4500</length>
-    <episode-num system="onscreen">5</episode-num>
-    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261129174013 +0100" stop="20261129183000 +0100" channel="tvi">
+  <programme start="20261130000758 +0100" stop="20261130005959 +0100" channel="tvi">
     <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: Avanç informatiu</sub-title>
-    <length units="seconds">2987</length>
-    <episode-num system="onscreen">4</episode-num>
+    <sub-title lang="ca">E29N: L'anàlisi</sub-title>
+    <length units="seconds">3121</length>
+    <episode-num system="onscreen">9</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
   </programme>
-  <programme start="20261129183000 +0100" stop="20261129194500 +0100" channel="tvi">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: El compte enrere</sub-title>
-    <length units="seconds">4500</length>
-    <episode-num system="onscreen">5</episode-num>
+  <programme start="20261130005959 +0100" stop="20261130040000 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">10801</length>
+    <episode-num system="onscreen">11832</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">ESPECIALS INFORMATIUS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261129174000 +0100" stop="20261129183000 +0100" channel="324">
+  <programme start="20261129223000 +0100" stop="20261130010000 +0100" channel="324">
     <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: Avanç informatiu</sub-title>
-    <length units="seconds">3000</length>
-    <episode-num system="onscreen">4</episode-num>
+    <sub-title lang="ca">E29N: Les reaccions</sub-title>
+    <length units="seconds">9000</length>
+    <episode-num system="onscreen">8</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
   </programme>
-  <programme start="20261129183000 +0100" stop="20261129194500 +0100" channel="324">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: El compte enrere</sub-title>
-    <length units="seconds">4500</length>
-    <episode-num system="onscreen">5</episode-num>
+  <programme start="20261130010000 +0100" stop="20261130060000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">11832</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">ESPECIALS INFORMATIUS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261129161304 +0100" stop="20261129181218 +0100" channel="esport3">
-    <title lang="ca">Un dia de partit</title>
-    <sub-title lang="ca">Depor-Barça</sub-title>
-    <desc lang="ca">A 'Un dia de partit' arreglem el Barça. O no. A cada partit, sis culers hi diuen la seva. Famosos i anònims. Cadascun a casa seva. Davant del televisor. Tot a base de videotrucades, en format Twitch i en rigorós directe. Ah! I a la mitja part no aturem màquines. Amb els jugadors als vestidors, nosaltres seguim fent bullir l'olla! Només sis culers? Negatiu. Durant el partit van apareixent els Jimmy Jump: els espontanis que demanen saltar a 'Un dia de partit' via WhatsApp.</desc>
-    <length units="seconds">7154</length>
-    <episode-num system="onscreen">262</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/7/1678885232972.jpg"/>
-  </programme>
-  <programme start="20261129181218 +0100" stop="20261129191517 +0100" channel="esport3">
+  <programme start="20261129230009 +0100" stop="20261130003205 +0100" channel="esport3">
     <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Post Depor-Barça / J14</sub-title>
+    <sub-title lang="ca">Anàlisi de la jornada / J14 / Diumenge</sub-title>
     <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">3779</length>
-    <episode-num system="onscreen">1808</episode-num>
+    <length units="seconds">5516</length>
+    <episode-num system="onscreen">1809</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">MAGAZINE</category>
     <rating>
@@ -103,15 +93,27 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
   </programme>
+  <programme start="20261130003205 +0100" stop="20261130004901 +0100" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="seconds">1016</length>
+    <episode-num system="onscreen">5582</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+  </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261129180311 +0100" stop="20261129182518 +0100" channel="sx3">
-    <title lang="ca">Capità Tsubasa. Campions</title>
-    <sub-title lang="ca">'Vull destronar el Tsubasa.' El Hyuga contra el Misugi</sub-title>
-    <desc lang="ca">Mentre que el Nankatsu ataca amb jugades combinades, l'Otomo intenta fer-li arribar la pilota al Nitta una vegada rere l'altra. A Tòquio, està a punt de començar la final entre el Toho del Hyuga i el Musashi del Misugi.</desc>
-    <length units="seconds">1327</length>
-    <episode-num system="onscreen">32</episode-num>
+  <programme start="20261129235947 +0100" stop="20261130001006 +0100" channel="sx3">
+    <title lang="ca">La gateta Arc iris papallona unicorn</title>
+    <sub-title lang="ca">El monstre del llac Gens Net</sub-title>
+    <desc lang="ca">El Miguel té una casa tan i tan bruta que se l'hi instal·la un convidat no desitjat: un monstre que viu entre la brutícia. La Felicity convida el seu amic a dormir a casa seva mentre arriba l'exterminador, però en poques hores el Miquel ho deixa tot fet un desastre.</desc>
+    <length units="seconds">619</length>
+    <episode-num system="onscreen">9</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -120,28 +122,29 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261129182518 +0100" stop="20261129183158 +0100" channel="sx3">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">L'univers Shirley (Part 1)</sub-title>
-    <desc lang="ca">En Shaun està fart de les rutines i la disciplina d'en Bitzer, i decideix no participar-hi més. Per ajudar-lo, la voluminosa Shirley li ofereix entrar dintre seu per amagar-s'hi, i ell s'hi llança de cap. Però, un cop dins la llana de la Shirley, s'adona que ha entrat en un univers paral·lel on tot és diferent: en Bitzer no hi és i les ovelles juguen tot el dia i fan el dropo. Malgrat tot, aviat surten els problemes, perquè el nou univers és cada cop més tenebrós.</desc>
-    <length units="seconds">400</length>
-    <episode-num system="onscreen">187</episode-num>
+  <programme start="20261130001006 +0100" stop="20261130002025 +0100" channel="sx3">
+    <title lang="ca">La gateta Arc iris papallona unicorn</title>
+    <sub-title lang="ca">La poderosa Meu i el Superlluita</sub-title>
+    <desc lang="ca">La Felicity i el Miguel es disfressen de superherois per combatre el crim a Mitelàndia. S'ho passen tan bé que decideixen renunciar a la seva identitat real. Però l'Athena i la Yana estan molt amoïnades perquè no tenen notícies d'ells.</desc>
+    <length units="seconds">619</length>
+    <episode-num system="onscreen">10</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261129173720 +0100" stop="20261129182822 +0100" channel="c33">
+  <programme start="20261129235920 +0100" stop="20261130004936 +0100" channel="c33">
     <title lang="ca">El gran camí</title>
-    <sub-title lang="ca">El Camí de Carena del Pacífic</sub-title>
-    <desc lang="ca">Ens desplacem fins a Califòrnia per començar una de les travessies més llargues i impressionants del món: el Camí de Carena del Pacífic. Una ruta que travessa els Estats Units pels cims de la costa occidental, des del Canadà fins a Mèxic. Un repte en majúscules, només apte per a caminants experts.</desc>
-    <length units="seconds">3062</length>
-    <episode-num system="onscreen">1</episode-num>
+    <sub-title lang="ca">El Camí Inca - Perú</sub-title>
+    <desc lang="ca">Aquest episodi ens duu fins al Perú, a Sud-amèrica, per atènyer a peu una de les set meravelles del món: el Machu Picchu. Els camins de l'Inca és una ruta que els inques van mantenir en secret durant segles, i que ara s'ha rescatat per visitar el Machu Picchu caminant a través dels boscos subtropicals andins en un viatge inoblidable. </desc>
+    <length units="seconds">3016</length>
+    <episode-num system="onscreen">2</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
@@ -150,14 +153,14 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261129182822 +0100" stop="20261129190138 +0100" channel="c33">
-    <title lang="ca">Salut i muntanyes</title>
-    <sub-title lang="ca">El formatge de Puigcerver, els voltors de Casa Daniela, les històries de Naena i el bosc de la tremoluga</sub-title>
-    <desc lang="ca">En aquest capítol la reportera Eva Clausó Estival anirà a visitar el nucli de Puigcerver al Pallars Jussà on coneixerà l'Albeet i al seva família. Ala seus pares els hi deien els 'hippies' i van ser els primers a fer formatge ecològic de Catalunya. L'aventura continuarà fins a Casa Daniela on amb una mica de sort veurà les quatre espècies de voltors europeus amb unes vistes d'infart. La ruta continuarà fins el poble de Naens on entrarà a l'interior de la casa de l'Àngel on descobrirà la nostra torradora actual, però del segle XIX, entre d'altres curiositats. Després pujarà fins el campanar per fer sonar les campanes i descobrir que s'hi amagada darrere cada toc. L'Eva acabarà el capítol anant d'excurssió pel bosc de la tremoluga, una microreserva espectacular on descobrirà un roure amb més de 500 anys d'antiguitat.</desc>
-    <length units="seconds">1996</length>
-    <episode-num system="onscreen">11</episode-num>
+  <programme start="20261130004936 +0100" stop="20261130011203 +0100" channel="c33">
+    <title lang="ca">Nens de la ruta de la seda</title>
+    <sub-title lang="ca">La nena del karma</sub-title>
+    <desc lang="ca">La Hnin és una nena d'onze anys que viu en un poblet de Birmània. Un dia, unes monges budistes van a la seva escola a explicar a les alumnes què significa ser monja i el pes que té el karma en la vida de la gent. La Hnin i una amiga seva decideixen que se'n faran i, tot i que el seu pare li diu que s'ho rumiï bé perquè s'haurà de separar de la família, ella ho vol provar.</desc>
+    <length units="seconds">1347</length>
+    <episode-num system="onscreen">9</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">ALTRES</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
