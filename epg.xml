@@ -3,85 +3,102 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261129020220 +0100" stop="20261129043000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">8860</length>
-    <episode-num system="onscreen">11828</episode-num>
+  <programme start="20261129085008 +0100" stop="20261129143000 +0100" channel="tv3uhd">
+    <title lang="ca">Eleccions Generals 2026 29N</title>
+    <sub-title lang="ca">E29N: Les votacions</sub-title>
+    <length units="seconds">20392</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">ESPECIALS INFORMATIUS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+  </programme>
+  <programme start="20261129143000 +0100" stop="20261129154925 +0100" channel="tv3uhd">
+    <title lang="ca">Telenotícies migdia</title>
+    <length units="seconds">4765</length>
+    <episode-num system="onscreen">7404</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261129043000 +0100" stop="20261129050000 +0100" channel="tv3uhd">
-    <title lang="ca">Ritmes a l'aula</title>
-    <sub-title lang="ca">Guillem MiTchel</sub-title>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">12</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">JAZZ</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/0/5/1748345445750.jpg"/>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261129020220 +0100" stop="20261129043000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">8860</length>
-    <episode-num system="onscreen">11828</episode-num>
+  <programme start="20261129085008 +0100" stop="20261129143000 +0100" channel="tvi">
+    <title lang="ca">Eleccions Generals 2026 29N</title>
+    <sub-title lang="ca">E29N: Les votacions</sub-title>
+    <length units="seconds">20392</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">ESPECIALS INFORMATIUS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
   </programme>
-  <programme start="20261129043000 +0100" stop="20261129050000 +0100" channel="tvi">
-    <title lang="ca">Ritmes a l'aula</title>
-    <sub-title lang="ca">- Guillem MiTchel</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">12</episode-num>
+  <programme start="20261129143000 +0100" stop="20261129154925 +0100" channel="tvi">
+    <title lang="ca">Telenotícies migdia</title>
+    <length units="seconds">4765</length>
+    <episode-num system="onscreen">7404</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261129010000 +0100" stop="20261129060000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">11828</episode-num>
+  <programme start="20261129085000 +0100" stop="20261129143000 +0100" channel="324">
+    <title lang="ca">Eleccions Generals 2026 29N</title>
+    <sub-title lang="ca">E29N: Les votacions</sub-title>
+    <length units="seconds">20400</length>
+    <episode-num system="onscreen">3</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261129060000 +0100" stop="20261129070000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+  <programme start="20261129143000 +0100" stop="20261129153000 +0100" channel="324">
+    <title lang="ca">Telenotícies migdia</title>
     <length units="seconds">3600</length>
-    <episode-num system="onscreen">11828</episode-num>
+    <episode-num system="onscreen">7404</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261129005527 +0100" stop="20261129023314 +0100" channel="esport3">
+  <programme start="20261129090137 +0100" stop="20261129104148 +0100" channel="esport3">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">Barça Atlètic-Terrassa FC / Segona Federació / J13</sub-title>
+    <desc lang="ca">Primer contra segon, i el liderat en joc, en el partit més destacat de la 13a jornada. Els blaugranes tenen 26 punts i els vallesans, 24.</desc>
+    <length units="seconds">6011</length>
+    <episode-num system="onscreen">78</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"/>
+  </programme>
+  <programme start="20261129104148 +0100" stop="20261129122000 +0100" channel="esport3">
     <title lang="ca">Gol a gol</title>
     <sub-title lang="ca">Anàlisi de la jornada / J14 / Dissabte</sub-title>
     <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">5867</length>
+    <length units="seconds">5892</length>
     <episode-num system="onscreen">1806</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">MAGAZINE</category>
@@ -92,28 +109,15 @@
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
   </programme>
-  <programme start="20261129023314 +0100" stop="20261129025906 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">1552</length>
-    <episode-num system="onscreen">5581</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
-  </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261129015018 +0100" stop="20261129021154 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">La reine de Frayeurville</sub-title>
-    <desc lang="ca">Quan s'assabenta que la Chloé ha tornat a París, la Marinette tem el pitjor. Ben al contrari de la Sabrina, que està convençuda que la Chloé ha canviat i s'ha tornat bona persona. Qui té raó?</desc>
-    <length units="seconds">1296</length>
-    <episode-num system="onscreen">155</episode-num>
+  <programme start="20261129093251 +0100" stop="20261129094513 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva un extraterrestre</sub-title>
+    <desc lang="ca">Una nau extraterrestre ha fet un aterratge forçós a prop de la granja de la Yumi! La Patrulla Peluda ajudarà el petit extraterrestre que la portava a tornar a casa seva.</desc>
+    <length units="seconds">742</length>
+    <episode-num system="onscreen">51</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -122,52 +126,44 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261129021154 +0100" stop="20261129023319 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Protocol secret</sub-title>
-    <desc lang="ca">La Marinette prepara una sorpresa per l'aniversari de la Sabine, però la que té una sorpresa és ella quan veu arribar l'oncle Wang, que ha vingut expressament de Shanghai per passar el dia amb la família. L'alegria de tornar a veure l'oncle no li dura gaire: la Marinette de seguida li nota un comportament sospitós i decideix activar el protocol secret.</desc>
-    <length units="seconds">1285</length>
-    <episode-num system="onscreen">156</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
-    <rating>
-      <value>INFANTIL</value>
-    </rating>
+  <programme start="20261129094513 +0100" stop="20261129095546 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">- La Patrulla salva el capgròs d’en Humdinger</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">633</length>
+    <episode-num system="onscreen">204</episode-num>
     <subtitles type="teletext"/>
-    <previously-shown/>
   </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261129020708 +0100" stop="20261129031148 +0100" channel="c33">
-    <title lang="ca">Vintage</title>
-    <sub-title lang="ca">Capítol 5 i 6</sub-title>
-    <desc lang="ca">Ep.5 En Paco comença a estar fart que tothom li foti bronca: la Norma, la Xusa... fins i tot, la mestra del seu net Gunnar. No ho entén, ell només fa les coses com s'han fet tota la vida. D'altra banda, el primer dia de feina a la tele, el Genís es troba amb una situació èticament compromesa.Ep.6 En Paco es lesiona l'esquena i ha de quedar-se a casa fent repòs. Voldria que tothom estigués per ell, però la seva família ha de continuar el seu dia a dia. Això arrossegarà en Paco a una espiral de victimisme fins que la Norma li donarà una notícia terrible. El retorn sorpresa d'algú inesperat tensarà de nou la relació entre en Genís i la Pie, però, d'altra banda, provocarà un acostament entre en Genís i el seu fill Teo.</desc>
-    <length units="seconds">3880</length>
-    <episode-num system="onscreen">3</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TELESÈRIE</category>
+  <programme start="20261129084635 +0100" stop="20261129093705 +0100" channel="c33">
+    <title lang="ca">Estàs igual!</title>
+    <sub-title lang="ca">Històries de la mili</sub-title>
+    <desc lang="ca">L'any 1985, set joves de diferents llocs d'Espanya coincideixen a la mili, en un regiment d'El Ferrol anomenat 'La Pequeña Legión Gallega'. Per alguns, una experiència dura; per uns altres, una bona manera de marxar de casa una temporada; per a tothom, l'inici d'una gran amistat. El temps i la distància han fet que a poc a poc s'hagin perdut la pista.Però ara, 32 anys després, Santi Torrella, manyà de Santa Perpètua de Mogoda, vol repetir una foto que es van fer en unes maniobres a Chantada, un petit poble de la província de Lugo, un dia que ell mateix defineix com 'un dels pocs dies bons que vaig passar a la mili'.</desc>
+    <length units="seconds">3030</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1719470065902.jpg"/>
   </programme>
-  <programme start="20261129031148 +0100" stop="20261129042321 +0100" channel="c33">
-    <title lang="ca">Vintage</title>
-    <sub-title lang="ca">Capítol 7 i 8</sub-title>
-    <desc lang="ca">Ep.7 Amics i familiars van a l'hospital per acompanyar la Norma en la seva operació. En Paco, que està molt neguitós, torna a fumar d'amagat i en Genís descobreix pels passadissos del centre sanitari un vell amor amb qui potser podrà oblidar la Pie.Ep.8 El jutge Navarro decideix que en Paco ha de continuar la teràpia. En Paco acata l'ordre i li fa una oferta a la Xusa molt difícil de refusar. Per la seva banda, en Genís intervé en el programa on rep una tràgica notícia. La salut mental d'en Genís trontolla i ja no està disposat a empassar-se certes coses.</desc>
-    <length units="seconds">4293</length>
-    <episode-num system="onscreen">4</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TELESÈRIE</category>
+  <programme start="20261129093705 +0100" stop="20261129102412 +0100" channel="c33">
+    <title lang="ca">Estàs igual!</title>
+    <sub-title lang="ca">Els herois d'Almacelles</sub-title>
+    <desc lang="ca">L'any 1976, els equips infantil i cadet de voleibol d'Almacelles van quedar campions d'Espanya de les seves categories. Quan van tornar a casa, la rebuda de la gent va ser espectacular. Tot el poble a la plaça esperant l'autocar, aplaudiments, eufòria col·lectiva, infinitat de fotos. Aquells equips, no només van guanyar els campionats sinó que van fer famós un petit poble de Lleida poc conegut fora de Catalunya. Però han passat més de 40 anys i poca gent d'Almacelles se'n recorda d'aquell moment. Ara, el Conrad Cortés i l'Òscar Barrios, dos dels jugadors que ho van viure en primera persona, volen repetir una foto que els van fer aquell dia històric per retrobar-se amb els altres protagonistes i per recordar a la gent d'Almacelles un moment important de la seva història recent.</desc>
+    <length units="seconds">2827</length>
+    <episode-num system="onscreen">2</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1719470065902.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
