@@ -3,66 +3,63 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261130000000 +0100" stop="20261130005959 +0100" channel="tv3uhd">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">- E29N: L'anàlisi</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">3599</length>
-    <episode-num system="onscreen">9</episode-num>
-    <subtitles type="teletext"/>
-  </programme>
-  <programme start="20261130005959 +0100" stop="20261130040000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10801</length>
-    <episode-num system="onscreen">11832</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261130050000 +0100" stop="20261130054609 +0100" channel="tv3uhd">
+    <title lang="ca">Fusió i swing a l'estudi</title>
+    <sub-title lang="ca">Le BBT 48er Project</sub-title>
+    <desc lang="ca">Le BBT 48er Project és un grup que es caracteritza per les carreres consolidades en solitari dels seus membres. Tots ells són grans coneixedors del jazz manoche, un estil creat o iniciat per Django Reinhart. Biel Ballester a la guitarra solista, Leo Hipaucha al contrabaix, Graci Pedro a la guitarra rítmica, Jerome Etxeberry a la trompeta, i Paul Chéron, al saxo.</desc>
+    <length units="seconds">2769</length>
+    <episode-num system="onscreen">25</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <previously-shown/>
+  </programme>
+  <programme start="20261130054609 +0100" stop="20261130055012 +0100" channel="tv3uhd">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Xicu - Runes i glòria</sub-title>
+    <length units="seconds">243</length>
+    <episode-num system="onscreen">1704</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261130000758 +0100" stop="20261130005959 +0100" channel="tvi">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: L'anàlisi</sub-title>
-    <length units="seconds">3121</length>
-    <episode-num system="onscreen">9</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">ESPECIALS INFORMATIUS</category>
+  <programme start="20261130050000 +0100" stop="20261130054609 +0100" channel="tvi">
+    <title lang="ca">Fusió i swing a l'estudi</title>
+    <sub-title lang="ca">Le BBT 48er Project</sub-title>
+    <desc lang="ca">Le BBT 48er Project és un grup que es caracteritza per les carreres consolidades en solitari dels seus membres. Tots ells són grans coneixedors del jazz manoche, un estil creat o iniciat per Django Reinhart. Biel Ballester a la guitarra solista, Leo Hipaucha al contrabaix, Graci Pedro a la guitarra rítmica, Jerome Etxeberry a la trompeta, i Paul Chéron, al saxo.</desc>
+    <length units="seconds">2769</length>
+    <episode-num system="onscreen">25</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <previously-shown/>
   </programme>
-  <programme start="20261130005959 +0100" stop="20261130040000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10801</length>
-    <episode-num system="onscreen">11832</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261130054609 +0100" stop="20261130055012 +0100" channel="tvi">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Xicu - Runes i glòria</sub-title>
+    <length units="seconds">243</length>
+    <episode-num system="onscreen">1704</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261129223000 +0100" stop="20261130010000 +0100" channel="324">
-    <title lang="ca">Eleccions Generals 2026 29N</title>
-    <sub-title lang="ca">E29N: Les reaccions</sub-title>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">8</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">ESPECIALS INFORMATIUS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-  </programme>
   <programme start="20261130010000 +0100" stop="20261130060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
@@ -73,99 +70,111 @@
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261130060000 +0100" stop="20261130080000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">11833</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261129230009 +0100" stop="20261130003205 +0100" channel="esport3">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Anàlisi de la jornada / J14 / Diumenge</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">5516</length>
-    <episode-num system="onscreen">1809</episode-num>
+  <programme start="20261130045938 +0100" stop="20261130052444 +0100" channel="esport3">
+    <title lang="ca">Espòiler</title>
+    <desc lang="ca">'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
+    <length units="seconds">1506</length>
+    <episode-num system="onscreen">65</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
+    <category lang="ca">REPORTATGES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"/>
   </programme>
-  <programme start="20261130003205 +0100" stop="20261130004901 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">1016</length>
-    <episode-num system="onscreen">5582</episode-num>
+  <programme start="20261130052444 +0100" stop="20261130055627 +0100" channel="esport3">
+    <title lang="ca">Pitch&amp;Cat</title>
+    <sub-title lang="ca">Torneig contra el Càncer a HCP1, al Maresme</sub-title>
+    <desc lang="ca">En desplacem fins al Maresme, al Pitch &amp; Putt HCP1 de Sant Andreu de Llavaneres, seu del torneig solidari en benefici de l'Associació contra el Càncer, una cita en què l'esport i la solidaritat són els grans protagonistes. També anem fins al Gironès per descobrir el Pitch &amp; Putt de Fornells de la Selva, i conèixer les seves instal·lacions i les particularitats del recorregut.</desc>
+    <length units="seconds">1903</length>
+    <episode-num system="onscreen">116</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">REPORTATGES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/6/8/1727969229786.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261129235947 +0100" stop="20261130001006 +0100" channel="sx3">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">El monstre del llac Gens Net</sub-title>
-    <desc lang="ca">El Miguel té una casa tan i tan bruta que se l'hi instal·la un convidat no desitjat: un monstre que viu entre la brutícia. La Felicity convida el seu amic a dormir a casa seva mentre arriba l'exterminador, però en poques hores el Miquel ho deixa tot fet un desastre.</desc>
-    <length units="seconds">619</length>
-    <episode-num system="onscreen">9</episode-num>
+  <programme start="20261130050356 +0100" stop="20261130050955 +0100" channel="sx3">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">Porc premiat</sub-title>
+    <desc lang="ca">El Ben està guanyant tots els premis a la fira del comtat i quan un dels porcs torna de la fira amb un premi el Shaun sospita que aquí hi ha gat amagat. El nou estatus de famós del porc, que va acompanyat d'un comportament capritxós d'estrella, fa que tots s'ho creguin menys el Shaun, que està decidit a descobrir la veritat.1</desc>
+    <length units="seconds">359</length>
+    <episode-num system="onscreen">162</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261130001006 +0100" stop="20261130002025 +0100" channel="sx3">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">La poderosa Meu i el Superlluita</sub-title>
-    <desc lang="ca">La Felicity i el Miguel es disfressen de superherois per combatre el crim a Mitelàndia. S'ho passen tan bé que decideixen renunciar a la seva identitat real. Però l'Athena i la Yana estan molt amoïnades perquè no tenen notícies d'ells.</desc>
-    <length units="seconds">619</length>
-    <episode-num system="onscreen">10</episode-num>
+  <programme start="20261130050955 +0100" stop="20261130051555 +0100" channel="sx3">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">Brutícia a l'estany</sub-title>
+    <desc lang="ca">En un dia que fa una calor de mil dimonis, tot el ramat el que vol és fer una bona capbussadeta a l'estany. Però abans que s'hi puguin banyar, la colla ha de fer fora una parell de drapaires que han estat omplint l'estany d'objectes de rebuig i no paren.1</desc>
+    <length units="seconds">360</length>
+    <episode-num system="onscreen">163</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261129235920 +0100" stop="20261130004936 +0100" channel="c33">
-    <title lang="ca">El gran camí</title>
-    <sub-title lang="ca">El Camí Inca - Perú</sub-title>
-    <desc lang="ca">Aquest episodi ens duu fins al Perú, a Sud-amèrica, per atènyer a peu una de les set meravelles del món: el Machu Picchu. Els camins de l'Inca és una ruta que els inques van mantenir en secret durant segles, i que ara s'ha rescatat per visitar el Machu Picchu caminant a través dels boscos subtropicals andins en un viatge inoblidable. </desc>
-    <length units="seconds">3016</length>
-    <episode-num system="onscreen">2</episode-num>
+  <programme start="20261130042828 +0100" stop="20261130051531 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">La cabina telefònica</sub-title>
+    <desc lang="ca">Som uns nostàlgics, per això sovint dediquem programes a objectes en desús, com la cabina telefònica. Tots hem entrat en una cabina per trucar, per fumar o per... Si sou joves, potser només heu vist les cabines vermelles de Londres, perquè aquí ja les han tret, o serveixen com a llibreria pública. Parlem amb la Bruna Dinarès, il·lustradora de dibuix científic que tant et pot dibuixar la flor més petita com el mamífer més gran. I anem amb en Mec, un gos de Rupit, fins al robatori de 'La Gioconda'. No té pèl, o sigui que no deixarem rastre.</desc>
+    <length units="seconds">2823</length>
+    <episode-num system="onscreen">54</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261130004936 +0100" stop="20261130011203 +0100" channel="c33">
-    <title lang="ca">Nens de la ruta de la seda</title>
-    <sub-title lang="ca">La nena del karma</sub-title>
-    <desc lang="ca">La Hnin és una nena d'onze anys que viu en un poblet de Birmània. Un dia, unes monges budistes van a la seva escola a explicar a les alumnes què significa ser monja i el pes que té el karma en la vida de la gent. La Hnin i una amiga seva decideixen que se'n faran i, tot i que el seu pare li diu que s'ho rumiï bé perquè s'haurà de separar de la família, ella ho vol provar.</desc>
-    <length units="seconds">1347</length>
-    <episode-num system="onscreen">9</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261130051531 +0100" stop="20261130053509 +0100" channel="c33">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Gossos</sub-title>
+    <desc lang="ca">Amb la gira 'A reviure', la formació manresana va cloure amb una desena de concerts especials una trajectòria de 30 anys. El quintet català ha destacat al llarg de la seva carrera per conrear un pop-rock basat en les harmonies vocals dels seus components, amb un repertori en què aborden les relacions sentimentals, les reflexions personals i, també, la crítica social. I amb cançons tan emblemàtiques com el senzill 'Corren', enregistrada originalment amb la col·laboració del músic barceloní Dani Macaco.  Juanjo Muñoz, guitarra i cors Roger Farré, baix i cors Santi Serratosa, bateria Natxo Tarrés, veu i guitarra Oriol Farré, guitarra i cors  'Tot és foc' 'Deixa't portar' 'Corren' 'Zenit'  Localització: Enregistrat a Manresa Dia: Dimecres, 15 de maig del 2024  </desc>
+    <length units="seconds">1178</length>
+    <episode-num system="onscreen">14</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
