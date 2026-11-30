@@ -3,80 +3,79 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261130050000 +0100" stop="20261130054609 +0100" channel="tv3uhd">
-    <title lang="ca">Fusió i swing a l'estudi</title>
-    <sub-title lang="ca">Le BBT 48er Project</sub-title>
-    <desc lang="ca">Le BBT 48er Project és un grup que es caracteritza per les carreres consolidades en solitari dels seus membres. Tots ells són grans coneixedors del jazz manoche, un estil creat o iniciat per Django Reinhart. Biel Ballester a la guitarra solista, Leo Hipaucha al contrabaix, Graci Pedro a la guitarra rítmica, Jerome Etxeberry a la trompeta, i Paul Chéron, al saxo.</desc>
-    <length units="seconds">2769</length>
-    <episode-num system="onscreen">25</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261130160703 +0100" stop="20261130164517 +0100" channel="tv3uhd">
+    <title lang="ca">Com si fos ahir</title>
+    <desc lang="ca">En Litus descobreix que havia de dir-se Eusebi i decideix convertir aquell nom en una nova identitat. La Cèlia confirma que la Sabina ha utilitzat el seu secret en una novel·la i respon d'una manera radical. En Xavier toca fons davant de la colla i acaba revelant a la Sílvia el dolor que fa temps que amaga.</desc>
+    <length units="seconds">2294</length>
+    <episode-num system="onscreen">1859</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DRAMÀTICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
+    <subtitles type="teletext"/>
   </programme>
-  <programme start="20261130054609 +0100" stop="20261130055012 +0100" channel="tv3uhd">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Xicu - Runes i glòria</sub-title>
-    <length units="seconds">243</length>
-    <episode-num system="onscreen">1704</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261130164517 +0100" stop="20261130173207 +0100" channel="tv3uhd">
+    <title lang="ca">El paradís de les senyores</title>
+    <desc lang="ca">En aquest episodi, entre altres coses, en Vittorio i la Matilde planegen d'organitzar, al Paradís i a Milà Moda, una recollida de fons per crear una àrea de jocs per als infants de la residència de la Marta. En Ciro ja s'ha assabentat del que ha passat entre en Vito i la Maria, està indignat amb la seva filla i l'hi fa saber ben clarament. La Delia i la Rosa continuen preparant la festeta amb les Venus, i en Salvatore els diu que fins i tot tancarà la cafeteria perquè la puguin celebrar soles. I en Marcello li diu a l'Alfredo que ell finançarà el seu projecte del canvi per a bicicletes.</desc>
+    <length units="seconds">2810</length>
+    <episode-num system="onscreen">975</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261130160703 +0100" stop="20261130164517 +0100" channel="tvi">
+    <title lang="ca">Com si fos ahir</title>
+    <desc lang="ca">En Litus descobreix que havia de dir-se Eusebi i decideix convertir aquell nom en una nova identitat. La Cèlia confirma que la Sabina ha utilitzat el seu secret en una novel·la i respon d'una manera radical. En Xavier toca fons davant de la colla i acaba revelant a la Sílvia el dolor que fa temps que amaga.</desc>
+    <length units="seconds">2294</length>
+    <episode-num system="onscreen">1859</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DRAMÀTICA</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+  </programme>
+  <programme start="20261130163909 +0100" stop="20261130171540 +0100" channel="tvi">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">L'Arnau és conscient que li fan xantatge</sub-title>
+    <desc lang="ca">L'Arnau examina el projecte de l'hotel i comprèn de seguida que hi ha coses estranyes, però descobreix que el tenen ben collat. En Claudi, per la seva banda, ha de desactivar els dubtes de l'Albert, i decideix utilitzar en Joan. A la fonda, l'Ona, que continua rabiosa amb la Marina, s'empesca una nova mala passada. L'Ernest ha de decidir si afluixa i permet que la Mercè pugui veure l'Ariadna.</desc>
+    <length units="seconds">2191</length>
+    <episode-num system="onscreen">172</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELENOVEL·LA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261130050000 +0100" stop="20261130054609 +0100" channel="tvi">
-    <title lang="ca">Fusió i swing a l'estudi</title>
-    <sub-title lang="ca">Le BBT 48er Project</sub-title>
-    <desc lang="ca">Le BBT 48er Project és un grup que es caracteritza per les carreres consolidades en solitari dels seus membres. Tots ells són grans coneixedors del jazz manoche, un estil creat o iniciat per Django Reinhart. Biel Ballester a la guitarra solista, Leo Hipaucha al contrabaix, Graci Pedro a la guitarra rítmica, Jerome Etxeberry a la trompeta, i Paul Chéron, al saxo.</desc>
-    <length units="seconds">2769</length>
-    <episode-num system="onscreen">25</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <programme start="20261130054609 +0100" stop="20261130055012 +0100" channel="tvi">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Xicu - Runes i glòria</sub-title>
-    <length units="seconds">243</length>
-    <episode-num system="onscreen">1704</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-  </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261130010000 +0100" stop="20261130060000 +0100" channel="324">
+  <programme start="20261130160000 +0100" stop="20261130170000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">11832</episode-num>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">11836</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261130060000 +0100" stop="20261130080000 +0100" channel="324">
+  <programme start="20261130170000 +0100" stop="20261130183000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">11833</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11837</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -87,42 +86,43 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261130045938 +0100" stop="20261130052444 +0100" channel="esport3">
-    <title lang="ca">Espòiler</title>
-    <desc lang="ca">'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
-    <length units="seconds">1506</length>
-    <episode-num system="onscreen">65</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">REPORTATGES</category>
+  <programme start="20261130152928 +0100" stop="20261130162750 +0100" channel="esport3">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Bordeus</sub-title>
+    <desc lang="ca">En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.</desc>
+    <length units="seconds">3502</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"/>
   </programme>
-  <programme start="20261130052444 +0100" stop="20261130055627 +0100" channel="esport3">
-    <title lang="ca">Pitch&amp;Cat</title>
-    <sub-title lang="ca">Torneig contra el Càncer a HCP1, al Maresme</sub-title>
-    <desc lang="ca">En desplacem fins al Maresme, al Pitch &amp; Putt HCP1 de Sant Andreu de Llavaneres, seu del torneig solidari en benefici de l'Associació contra el Càncer, una cita en què l'esport i la solidaritat són els grans protagonistes. També anem fins al Gironès per descobrir el Pitch &amp; Putt de Fornells de la Selva, i conèixer les seves instal·lacions i les particularitats del recorregut.</desc>
-    <length units="seconds">1903</length>
-    <episode-num system="onscreen">116</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">REPORTATGES</category>
+  <programme start="20261130162750 +0100" stop="20261130172627 +0100" channel="esport3">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Reykjavík</sub-title>
+    <desc lang="ca">En Rick Stein va a Reykjavík al pic de l'hivern, a la recerca del bacallà perfecte, i farà diverses excursions fora vila, envoltat d'un paisatge glaçat. Es banyarà en una piscina termal a l'aire lliure, visitarà l'espectacular Strokkur, un dels guèisers més actius del país, i tastarà un pa de sègol cuit amb sorra volcànica. A la seva cuina de Padstow, ens farà un gratinat de bacallà amb salsa bearnesa, costelles de xai arrebossades, amb col llombarda especiada i nabius, i una sopa d'escamarlans molt bona.</desc>
+    <length units="seconds">3517</length>
+    <episode-num system="onscreen">2</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/6/8/1727969229786.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261130050356 +0100" stop="20261130050955 +0100" channel="sx3">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Porc premiat</sub-title>
-    <desc lang="ca">El Ben està guanyant tots els premis a la fira del comtat i quan un dels porcs torna de la fira amb un premi el Shaun sospita que aquí hi ha gat amagat. El nou estatus de famós del porc, que va acompanyat d'un comportament capritxós d'estrella, fa que tots s'ho creguin menys el Shaun, que està decidit a descobrir la veritat.1</desc>
-    <length units="seconds">359</length>
-    <episode-num system="onscreen">162</episode-num>
+  <programme start="20261130161444 +0100" stop="20261130162138 +0100" channel="sx3">
+    <title lang="ca">En Grizzy i els Lèmmings</title>
+    <sub-title lang="ca">Trencaclosques al temple</sub-title>
+    <desc lang="ca">Els Lèmmings s'enduen l'últim pot de crema de xocolata. En Grizzy els atrapa, però se'ls escapa el pot i acaba caient dins un temple sagrat. Quan hi intenten entrar, activen per accident un mecanisme que en bloqueja l'entrada. En Grizzy i els Lèmmings hauran de resoldre una sèrie de trencaclosques i superar perills per arribar fins a la xocolata... abans que hi arribin els altres!</desc>
+    <length units="seconds">414</length>
+    <episode-num system="onscreen">229</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -130,12 +130,12 @@
     </rating>
     <previously-shown/>
   </programme>
-  <programme start="20261130050955 +0100" stop="20261130051555 +0100" channel="sx3">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Brutícia a l'estany</sub-title>
-    <desc lang="ca">En un dia que fa una calor de mil dimonis, tot el ramat el que vol és fer una bona capbussadeta a l'estany. Però abans que s'hi puguin banyar, la colla ha de fer fora una parell de drapaires que han estat omplint l'estany d'objectes de rebuig i no paren.1</desc>
-    <length units="seconds">360</length>
-    <episode-num system="onscreen">163</episode-num>
+  <programme start="20261130162138 +0100" stop="20261130162808 +0100" channel="sx3">
+    <title lang="ca">En Grizzy i els Lèmmings</title>
+    <sub-title lang="ca">Fira del llibre</sub-title>
+    <desc lang="ca">En Grizzy i els Lèmmings es barallen per unes postres enormes de gelatina. La persecució els duu fins a la biblioteca del castell, on els Lèmmings troben per accident l'entrada a una cambra secreta. Aquesta cambra amaga una gran quantitat de llibres de màgia. Quan s'obren, cada llibre fa que el contingut de la història o els seus personatges apareguin a la vida real. L'os i els rosegadors volen el mateix llibre: un amb receptes de postres!</desc>
+    <length units="seconds">390</length>
+    <episode-num system="onscreen">220</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -146,35 +146,33 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261130042828 +0100" stop="20261130051531 +0100" channel="c33">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">La cabina telefònica</sub-title>
-    <desc lang="ca">Som uns nostàlgics, per això sovint dediquem programes a objectes en desús, com la cabina telefònica. Tots hem entrat en una cabina per trucar, per fumar o per... Si sou joves, potser només heu vist les cabines vermelles de Londres, perquè aquí ja les han tret, o serveixen com a llibreria pública. Parlem amb la Bruna Dinarès, il·lustradora de dibuix científic que tant et pot dibuixar la flor més petita com el mamífer més gran. I anem amb en Mec, un gos de Rupit, fins al robatori de 'La Gioconda'. No té pèl, o sigui que no deixarem rastre.</desc>
-    <length units="seconds">2823</length>
-    <episode-num system="onscreen">54</episode-num>
+  <programme start="20261130160849 +0100" stop="20261130163905 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">Robots, millorant la natura.</sub-title>
+    <desc lang="ca">Un bisturí robotitzat de la UPC que s'adapta al batec del cor i fa que el cirurgià operi amb més precisió perquè té la sensació que opera un cor aturat. Un robot sumarí que pot rescatar una caixa negra a mig kilòmetre de fondària, el Girona 500, i un petit esclau que neteja el terra de casa. Com funcionen els robots? Com saben on son? Quins mecanismes els fan tant precisos? Arriben a millorar la natura?Robots quirúrgicsEl grup de robòtica de la UPC desenvolupa robots per fer cirurgia cardiaca i ortopèdica. El catedràtic emèrit Josep Amat explica que el robot és bàsicament un braç molt precís, un ordinador que fa de cervell i dues càmeres que fan d'ulls. El seu equip també treballa amb un robot dissenyat per fer laparoscòpies. En aquest cas, el robot està programat per operar el cor. Tant el robot que opera ossos com el que fa laparoscòpies són robots industrials reconvertits. Serveixen per posar a punt el software que posteriorment aplicaran a un nou robot. El Bitrak serà un robot quirúrgic que servirà per fer diferents tipus d'operacions. A més, serà més compacte i tindrà una mobilitat millor que la dels robots quirúrgics actuals pel fet que imita l'anatomia humana. Extirpació de pròstata afectada per un càncerEls robots cirurgians ja fa uns quants anys que han entrat als quiròfans. El Da Vinci és un robot amb aspecte d'aranya dissenyat per fer laparoscòpies. La laparoscòpia és una tècnica que permet veure i operar la cavitat pèlvica-abdominal. A través d'un petit orifici d'un centímetre s'introdueix un tub de fibra òptica que il·lumina l'interior i n'obté imatges ampliades amb l'ajuda d'una lent. Per altres orificis iguals s'introdueixen els instruments de cirurgia que subjecta el robot i que controla el cirurgià. El doctor Humberto Villavicencio, cirurgià Fundació Puigvert, manipula el Da Vinci en una intervenció per extirpar una pròstata afectada per un càncer. La pròstata se situa en una cruïlla anatòmica, entre la bufeta i el recte</desc>
+    <length units="seconds">1816</length>
+    <episode-num system="onscreen">177</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">ALTRES</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261130051531 +0100" stop="20261130053509 +0100" channel="c33">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Gossos</sub-title>
-    <desc lang="ca">Amb la gira 'A reviure', la formació manresana va cloure amb una desena de concerts especials una trajectòria de 30 anys. El quintet català ha destacat al llarg de la seva carrera per conrear un pop-rock basat en les harmonies vocals dels seus components, amb un repertori en què aborden les relacions sentimentals, les reflexions personals i, també, la crítica social. I amb cançons tan emblemàtiques com el senzill 'Corren', enregistrada originalment amb la col·laboració del músic barceloní Dani Macaco.  Juanjo Muñoz, guitarra i cors Roger Farré, baix i cors Santi Serratosa, bateria Natxo Tarrés, veu i guitarra Oriol Farré, guitarra i cors  'Tot és foc' 'Deixa't portar' 'Corren' 'Zenit'  Localització: Enregistrat a Manresa Dia: Dimecres, 15 de maig del 2024  </desc>
-    <length units="seconds">1178</length>
-    <episode-num system="onscreen">14</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261130163905 +0100" stop="20261130170943 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">El motor de bat a bat</sub-title>
+    <desc lang="ca">El motor de cotxe se sotmetrà a estudi, 'Quèquicom'. Amb el reportatge de Pere Renom i Cari Pardo 'El motor de bat a bat', el programa científic del 33 buscarà respostes a una sèrie de preguntes: Què és el que fa que un cotxe 'tingui nervi' com un Fórmula 1? ABS, ESP... Què signifiquen aquestes sigles? Quan es va fabricar el primer cotxe? Com és un motor per dins? Per trobar respostes, Pere Renom munta un motor peça a peça, visita el banc de proves de SEAT i rep una classe pràctica de conducció segura en un circuit. Al llarg del reportatge, el mecànic i expilot de ral·lis Cesc Vives ensenya al reporter Pere Renom com es munta un motor d'explosió de quatre temps peça per peça. Explica quina és la funció, el moviment i la finalitat de cada peça, com es refrigera i amb quines peces s'ha de tenir molta cura a l'hora de muntar-les, com el cigonyal, la junta de culata, l'eix de lleves o el volant d'inèrcia. Mostren quines són les peces clau per obtenir-ne un bon funcionament. A plató, Jaume Vilalta explica què és el parell motor. Un cilindre té un pistó a l'interior i quan fa l'explosió de mescla entre aire i combustible, el pistó baixa i transmet la força a través del cigonyal i altres mecanismes fins a les rodes. Un cotxe pot tenir més o menys parell motor segons la proporció dels cilindres.A més, aclareix què és el diàmetre per carrera. Aquest determina la 'personalitat' del motor ja, que depenent de la forma del pistó i els cilindres, presenta més o menys inèrcia. Quan el cilindre és estret i de carrera llarga té més inèrcia perquè té més recorregut i perd part de la seva potència per compensar aquestes inèrcies. En canvi, si el cilindre és ample i de carrera curta en té menys, d'inèrcia, per compensar i pot aconseguir més revolucions més ràpidament. Per tant, si volem un tractor, cilindres llargs i de carrera llarga, i si volem un Fórmula 1, cilindres curts i de carrera curta.L'electrònicaActualment, els motors de cotxe estan controlats p</desc>
+    <length units="seconds">1838</length>
+    <episode-num system="onscreen">178</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
