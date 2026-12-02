@@ -3,110 +3,100 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261201060000 +0100" stop="20261201080000 +0100" channel="tv3uhd">
+  <programme start="20261202001656 +0100" stop="20261202020059 +0100" channel="tv3uhd">
+    <title lang="ca">Mésnit</title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <length units="seconds">6243</length>
+    <episode-num system="onscreen">2209</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">DEBAT</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+  </programme>
+  <programme start="20261202020059 +0100" stop="20261202040000 +0100" channel="tv3uhd">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">11842</episode-num>
+    <length units="seconds">7141</length>
+    <episode-num system="onscreen">11850</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261201080000 +0100" stop="20261201103000 +0100" channel="tv3uhd">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">4724</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261201060000 +0100" stop="20261201080000 +0100" channel="tvi">
+  <programme start="20261202001656 +0100" stop="20261202020059 +0100" channel="tvi">
+    <title lang="ca">Mésnit</title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <length units="seconds">6243</length>
+    <episode-num system="onscreen">2209</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">DEBAT</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+  </programme>
+  <programme start="20261202020059 +0100" stop="20261202040000 +0100" channel="tvi">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">11842</episode-num>
+    <length units="seconds">7141</length>
+    <episode-num system="onscreen">11850</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261201080000 +0100" stop="20261201103000 +0100" channel="tvi">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">4724</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261201060000 +0100" stop="20261201080000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">11842</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261201080000 +0100" stop="20261201103000 +0100" channel="324">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">4724</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
-  </programme>
-  <channel id="esport3">
-    <display-name>ESPORT3</display-name>
-  </channel>
-  <programme start="20261201064011 +0100" stop="20261201065519 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">908</length>
-    <episode-num system="onscreen">5583</episode-num>
-    <category lang="ca">ESPORTS</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261201065519 +0100" stop="20261201082650 +0100" channel="esport3">
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261202010000 +0100" stop="20261202060000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">11850</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261202060000 +0100" stop="20261202080000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">11851</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <channel id="esport3">
+    <display-name>ESPORT3</display-name>
+  </channel>
+  <programme start="20261202004828 +0100" stop="20261202022013 +0100" channel="esport3">
     <title lang="ca">Onze</title>
-    <sub-title lang="ca">Superlíder; Mayola Academy i 'El colegiado'</sub-title>
-    <desc lang="ca">Carles Fité, Xavi Torres, Aina Cerdà, Jordi Martí i Joaquín Maroto comenten la jornada de lliga. En Marc Mayola analitza tàcticament el partit del Barça i en Joan Fàbregas repassa les jugades polèmiques de la jornada.</desc>
-    <length units="seconds">5491</length>
-    <episode-num system="onscreen">1297</episode-num>
+    <sub-title lang="ca">Mitja lliga en joc; Mourinho contraataca i 'Onzeclopèdia'</sub-title>
+    <desc lang="ca">Juvenal Edjogo, Fernando Polo, Gemma Mallorca i Ivan San Antonio pentinen la prèvia del Barça-Atlètic i amb el Raúl Varela comenten les paraules de Mourinho sobre els àrbitres. En Fran Domènech repassa les portades més curioses de la premsa esportiva.</desc>
+    <length units="seconds">5505</length>
+    <episode-num system="onscreen">1298</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">MAGAZINE</category>
     <rating>
@@ -116,15 +106,28 @@
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
   </programme>
+  <programme start="20261202022013 +0100" stop="20261202024425 +0100" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="seconds">1452</length>
+    <episode-num system="onscreen">5584</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+  </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261201064534 +0100" stop="20261201065747 +0100" channel="sx3">
-    <title lang="ca">L'abella Maia</title>
-    <sub-title lang="ca">La Maia no pot dormir</sub-title>
-    <desc lang="ca">Un grill s'ha passat tota la nit enviant un missatge i no ha deixat dormir ningú, ni al prat ni al rusc! La Maia i en Willi han descobert que al grill li costa una miqueta fer-se entendre. Ell volia enviar un missatge per convidar al ball la Lila, una grill molt guapa que sovint es passeja pel prat, però l'únic que ha aconseguit és tenir tothom desvetllat tota la nit. Com s'ho poden fer per ajudar-lo?!</desc>
-    <length units="seconds">733</length>
-    <episode-num system="onscreen">10</episode-num>
+  <programme start="20261202012018 +0100" stop="20261202013957 +0100" channel="sx3">
+    <title lang="ca">Viatges Pokémon</title>
+    <sub-title lang="ca">Per terra, per mar, i cap al futur!</sub-title>
+    <desc lang="ca">Se celebra la Cursa Atlètica Marina Pokémon. Quan hi arriben, els nostres herois es troben amb el Kiley, un amic de la Chrysa, perquè la Chloe i l'Eevee puguin aprendre més coses sobre el Vaporeon, el company del Kiley. El Kiley li confirma a la Chloe que, tot i que l'Eevee no és de tipus aigua, pot participar igualment en la cursa. L'Ash hi competeix amb el Dracovish, i el Goh tria el Dewgong, que acaba barallant-se amb un Huntail agressiu. El Huntail acorrala la Chloe, el Dewgong i l'Eevee en una cova submarina, però els nostres herois ajunten forces i el derroten. Després el Kiley li dona a la Chloe una pedra aigua com a opció per al futur, perquè l'Eevee pugui triar en què evoluciona quan arribi el moment adequat.</desc>
+    <length units="seconds">1179</length>
+    <episode-num system="onscreen">63</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -133,12 +136,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261201065747 +0100" stop="20261201070928 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla salva un os enorme</sub-title>
-    <desc lang="ca">El capità Turbot i en François troben un os de dinosaure fent una excavació, però una esllavissada els deixa atrapats dalt d'un cingle!</desc>
-    <length units="seconds">701</length>
-    <episode-num system="onscreen">84</episode-num>
+  <programme start="20261202013957 +0100" stop="20261202020104 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Lady Wifi</sub-title>
+    <desc lang="ca">L'Alya, que està decidida a desemmascarar com sigui Ladybug, és expulsada de l'escola. Esfinx aprofita el disgust i la ràbia de l'Alya per akumatitzar-la en Lady Wifi, una malvada que es mou per les xarxes i que té per únic objectiu saber qui s'amaga darrere de la màscara de Ladybug.</desc>
+    <length units="seconds">1267</length>
+    <episode-num system="onscreen">7</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -150,28 +153,28 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261201063624 +0100" stop="20261201070253 +0100" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Citrics: exprémer fins a la pell</sub-title>
-    <desc lang="ca">Cada cop que el consumidor tria taronges sense pinyols perjudica les abelles, ja que aquests insectes fecunden les varietats estèrils dels cítrics i, en conseqüència, els agricultors les foragiten. Obtenir mel de tarongina és cada cop més difícil. 'Quèquicom' va al País Valencià per veure quines en són les principals espècies i varietats, com se'n fa el suc i com se n'aprofita fins i tot la pell i la polpa per produir energia. També explica com la vitamina C combat els radicals lliures.De manera espontània, molts cítrics desenvolupen el fruit així que el pol·len toca a les portes de seva part femenina, sense donar temps que es produeixi la fecundació. Com que no hi ha hagut fecundació, no hi ha embrió, és a dir, no hi ha llavor o pinyol, però el fruit madura igualment. Aquest fenomen es diu partenogènesi.Els agricultors han anat seleccionant varietats de taronges i de mandarines que espontàniament no tenien pinyols. Ara bé, succeeix que les abelles pol·linitzen amb pol·len procedent d'una varietat fèrtil conreada en un camp veí. Aleshores es pot produir una veritable fecundació i apareixen inesperadament taronges o sobretot mandarines amb pinyols. Aquest fenomen s'anomena pinyolada i té conseqüències desastroses pel productor de cítrics, ja que els consumidors refusen els cítrics amb pinyols. La solució adoptada per l'Administració ha estat obligar a instal·lar els ruscos d'abelles a 5 km de distància dels camps de cítrics durant la primavera. A més, permet fumigar els arbres en flor per tal d'eliminar qualsevol insecte. Perjudicar les abelles va comportar una disminució de la pol·linització, que es va haver de resoldre amb l'addició artificial d'hormones vegetals que induïssin el desenvolupament partenogenètic dels fruits. Actualment, però, es tendeix a planificar amb molta cura el conreu de varietats compatibles de cítrics en camps adjacents, però les abelles continuen proscrites i la mel de taronger costa de trobar.</desc>
-    <length units="seconds">1589</length>
-    <episode-num system="onscreen">134</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261202013410 +0100" stop="20261202014828 +0100" channel="c33">
+    <title lang="ca">Asfalt</title>
+    <sub-title lang="ca">El sopar</sub-title>
+    <desc lang="ca">El Jaime i la Carme són una parella de jubilats plàcidament casats i ben avinguts que tornen a casa després d'una agradable vetllada amb uns amics. Durant el camí, una distracció fatídica convertirà el trajecte en un malson en el que la seva pau es veurà amenaçada per una maledicció vudú.Director: Roger Padilla Càsting: Marta Calvó i Xicu Masó</desc>
+    <length units="seconds">858</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DRAMÀTICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261201070253 +0100" stop="20261201073147 +0100" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Energia solar</sub-title>
-    <desc lang="ca">'Quèquicom' dedica el programa a explicar el funcionament de l'energia solar tèrmica i fotovoltaica. El programa de divulgació científica del 33 visita la Solar Decathlon, la competició més prestigiosa del món de cases solars i descobreix com les cuines solars redueixen la desforestació a l'Àfrica. 'Quèquicom' també col·labora amb 130 nens d'un escola de Valls en una rèplica d'una central termosolar. El model energètic actual, basat en els hidrocarburs, té un termini cada vegada més proper. L'esgotament dels recursos i la creixent contaminació ens obligaran a adoptar nous models energètics; en plural, ja que cap font alternativa d'energia no pot fer front, per separat, a l'actual demanda energètica. El futur és, doncs, ben clar: canviar de model energètic i reduir el consum d'energia. Un d'aquests models energètics alternatius és l'energia solar, en els seus dos vessants: fotovoltaic i tèrmic.Les plaques solars continuen sent relativament cares. En les grans instal·lacions fotovoltaiques s'assagen altres tecnologies per rebaixar costos, com les anomenades plaques solars de concentració. Joan Ignasi Rosell, de la Universitat de Lleida, explica en què consisteixen.</desc>
-    <length units="seconds">1734</length>
-    <episode-num system="onscreen">135</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261202014828 +0100" stop="20261202020636 +0100" channel="c33">
+    <title lang="ca">Asfalt</title>
+    <sub-title lang="ca">Amnèsia</sub-title>
+    <desc lang="ca">Una dona desperta emmanillada al volant d'un cotxe. No recorda qui és ni què hi fa dins el vehicle. Presa pel pànic i per la por, intentarà reconstruir la seva identitat i la història que la dut fins aquí, a través de diferents elements que anirà trobant dins el cotxe.Directora: Gemma Ferraté Càsting: Patrícia Bargalló i Jaume Madaula</desc>
+    <length units="seconds">1088</length>
+    <episode-num system="onscreen">4</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DRAMÀTICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
