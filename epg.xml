@@ -3,119 +3,131 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261205015311 +0100" stop="20261205040000 +0100" channel="tv3uhd">
+  <programme start="20261205100000 +0100" stop="20261205115634 +0100" channel="tv3uhd">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7609</length>
-    <episode-num system="onscreen">11877</episode-num>
+    <length units="seconds">6994</length>
+    <episode-num system="onscreen">11879</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
+    <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261205040000 +0100" stop="20261205050001 +0100" channel="tv3uhd">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">The Suitcase Brothers</sub-title>
-    <desc lang="ca">Sens dubte, els germans Puertas són el millor duo de blues acústic de tot l'estat. Influïts per duos mítics com els de Sonny Terry i Brownie McGhee o Paul Rishell i Annie Raines. Els Suitcase han desenvolupat un estil propi, ple de força i sentiment. Pere Puertas, a la guitarra i la veu, i Víctor Puertas, a l'harmònica i la veu, són els fantàstics Suitcase Brothers.</desc>
-    <length units="seconds">3601</length>
-    <episode-num system="onscreen">6</episode-num>
-    <category lang="ca">MUSICALS</category>
+  <programme start="20261205115634 +0100" stop="20261205131112 +0100" channel="tv3uhd">
+    <title lang="ca">Joc de cartes</title>
+    <sub-title lang="ca">El millor concursant amb caràcter de Lleida</sub-title>
+    <desc lang="ca"> Hi ha restauradors que destaquen per la seva cuina i d'altres que també ho fan pel seu caràcter. En aquest programa, Marc Ribas reuneix quatre concursants que ja han deixat empremta al Joc de cartes, però que fins ara no s'havien enfrontat mai entre ells. L'objectiu és descobrir qui és el concursant amb més caràcter de Lleida. Els protagonistes són el Bernat de La Brasa, a Bellpuig; la Mari Cruz de El Jardí d'Alguaire, a Alguaire; el Toni de La Nova Font Blanca, a Balaguer; i el Ramon de Lo Quiosc, a Talarn. Quatre restauradors veterans del programa que tornen disposats a demostrar que, a més d'una bona proposta gastronòmica, tenen prou personalitat per imposar-se als seus rivals. El retrobament amb l'univers del Joc de cartes farà aflorar comparacions, rivalitats i opinions sense filtres. Les visites, les valoracions i les puntuacions posaran a prova uns concursants que ja saben com funciona la competició.</desc>
+    <length units="seconds">4478</length>
+    <episode-num system="onscreen">184</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
     <category lang="ca">ALTRES</category>
     <rating>
-      <value>PÚBLIC ADULT</value>
+      <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/4/1722288466144.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261205015311 +0100" stop="20261205040000 +0100" channel="tvi">
+  <programme start="20261205100000 +0100" stop="20261205115634 +0100" channel="tvi">
     <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">7609</length>
-    <episode-num system="onscreen">11877</episode-num>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">6994</length>
+    <episode-num system="onscreen">11879</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261205040000 +0100" stop="20261205050001 +0100" channel="tvi">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">- The Suitcase Brothers</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">3601</length>
-    <episode-num system="onscreen">6</episode-num>
+  <programme start="20261205115625 +0100" stop="20261205131714 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">4849</length>
+    <episode-num system="onscreen">11880</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261205010000 +0100" stop="20261205060000 +0100" channel="324">
+  <programme start="20261205100000 +0100" stop="20261205120000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">11877</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">11879</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261205060000 +0100" stop="20261205070000 +0100" channel="324">
+  <programme start="20261205120000 +0100" stop="20261205143000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">11877</episode-num>
+    <length units="seconds">9000</length>
+    <episode-num system="onscreen">11880</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261205023155 +0100" stop="20261205034449 +0100" channel="esport3">
-    <title lang="ca">Futbol sala</title>
-    <sub-title lang="ca">Barça-Olmissum / Champions League / Vuitens tornada</sub-title>
-    <desc lang="ca">Els blaugranes han de confirmar la classificació per als quarts de final, després de l'1 a 5 que van aconseguir a l'anada.</desc>
-    <length units="seconds">4374</length>
-    <episode-num system="onscreen">16</episode-num>
+  <programme start="20261205102923 +0100" stop="20261205120100 +0100" channel="esport3">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">Prèvia del Barça-Celta; resum de l'Alabès-Espanyol, Delmàs, Fàbregas i Nin</sub-title>
+    <desc lang="ca">Fem tertúlia amb Anaïs Martí, Carme Lluveras, Albert Rogé i Juvenal Edjogo. Analitzem la prèvia del Barça-Celta de dissabte i repassem els partits que el Barça haurà d'afrontar sense Lamine Yamal. Jordi Gil ens porta el resum de l'Alabès-Espanyol. Àlex Delmàs ens porta la clau del Barça-Celta, Joan Fàbregas ens parla de José Maria Sánchez Martínez i acabem amb Les Golfes d'Òscar Nin.</desc>
+    <length units="seconds">5497</length>
+    <episode-num system="onscreen">1300</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <category lang="ca">MAGAZINE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/8/3/1793099713438.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
   </programme>
-  <programme start="20261205034449 +0100" stop="20261205035750 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">781</length>
-    <episode-num system="onscreen">5587</episode-num>
+  <programme start="20261205120100 +0100" stop="20261205132857 +0100" channel="esport3">
+    <title lang="ca">Pàdel</title>
+    <sub-title lang="ca">Pàdel FIP Tarragona / 1a semifinal femenina</sub-title>
+    <desc lang="ca">El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria femenina.</desc>
+    <length units="seconds">5277</length>
+    <episode-num system="onscreen">8173</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261205024726 +0100" stop="20261205030804 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Glaciator</sub-title>
-    <desc lang="ca">La Marinette surt amb els seus amics a prendre un gelat, però al final l'Adrien no pot venir, perquè el seu pare no el deixa sortir. L'André, el gelater dels enamorats li pronostica que acabarà trobant el seu amor, però la Marinette no ho veu clar. I aquesta desconfiança l'aprofitarà l'Esfinx per crear un altre dels seus supermalvats.</desc>
-    <length units="seconds">1238</length>
-    <episode-num system="onscreen">29</episode-num>
+  <programme start="20261205111919 +0100" stop="20261205114049 +0100" channel="sx3">
+    <title lang="ca">El carreró del misteri</title>
+    <sub-title lang="ca">El cavaller maligne</sub-title>
+    <desc lang="ca">Al Salat, un dels gats de la Guàrdia Reial, el paralitza un misteriós cavaller amb poders sobrenaturals.</desc>
+    <length units="seconds">1290</length>
+    <episode-num system="onscreen">2</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -124,12 +136,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261205030804 +0100" stop="20261205032904 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">L'osset de peluix malvat</sub-title>
-    <desc lang="ca">L'Adrien li diu a la Chloé que si vol que segueixin sent amics, ha d'apendre a ser amable amb els altres. Per això la Chloé organitza una festa a casa seva,però l'instint de criticar els altres és més fort que ella, i el seu majordom intenta ajudar-la fent servir un osset de peluix de quan era petita. El problema és quel'Esfinx també s'ha fixat en l'osset.</desc>
-    <length units="seconds">1260</length>
-    <episode-num system="onscreen">30</episode-num>
+  <programme start="20261205114049 +0100" stop="20261205120324 +0100" channel="sx3">
+    <title lang="ca">El carreró del misteri</title>
+    <sub-title lang="ca">Una gàbia buida a l'estadi de Wimbledon</sub-title>
+    <desc lang="ca">El Flash, un llebrer campió de pura raça, desapareix de la seva gàbia súper segura en unes circumstàncies incomprensibles la nit abans d'una cursa molt important.</desc>
+    <length units="seconds">1355</length>
+    <episode-num system="onscreen">3</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -141,28 +153,28 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261205024639 +0100" stop="20261205030659 +0100" channel="c33">
-    <title lang="ca">Roni</title>
-    <sub-title lang="ca">Vell per fora, jove per dins</sub-title>
-    <desc lang="ca">El Roni creu que s'ha fet gran i la vida se li escapa de les mans sense haver fet res que valgui la pena com a artista. En un intent desesperat per recuperar la seva joventut, decideix tornar a l'adolescència com a grafiter. El que havia de ser una simple missió per pintar els vagons del metro acaba en una gran aventura pel subsol de Barcelona. </desc>
-    <length units="seconds">1220</length>
-    <episode-num system="onscreen">2</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261205111915 +0100" stop="20261205115811 +0100" channel="c33">
+    <title lang="ca">km33</title>
+    <sub-title lang="ca">Camerun, cuiners sense fronteres</sub-title>
+    <desc lang="ca">En Flip busca pel Camerun els llocs on es van conèixer els seus pares. Marxa amb el Paco, un amic que també és cuiner. Descobreixen mercats, menjars exòtics i receptes. Recorren la selva i la sabana, i acaben remullant-se a la platja. I a més a més: El Camerun en dades, informacions útils per planificar un viatge; Allotjaments de religiosos, llocs econòmics on només s'hi dorm o també viure-hi experiències; moure's per l'Àfrica Occidental, els vols d'avió com a alternativa a les carreteres precàries i les llargues distàncies.</desc>
+    <length units="seconds">2336</length>
+    <episode-num system="onscreen">12</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261205030659 +0100" stop="20261205032904 +0100" channel="c33">
-    <title lang="ca">Roni</title>
-    <sub-title lang="ca">Entrepà de peus de porcí</sub-title>
-    <desc lang="ca">Aconsellat per la seva psicòloga després d'un esdeveniment molt traumàtic, el Roni intenta recuperar la seva amistat amb una antiga amiga de la universitat, que casualment és l'ajudant d'en Miquel Barceló. El que havia de ser una simple cita per recuperar una amistat acabarà sent una aventura dins el món de les subhastes per intentar recuperar la cotització milionària d'en Miquel Barceló. </desc>
-    <length units="seconds">1325</length>
-    <episode-num system="onscreen">3</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20261205115811 +0100" stop="20261205124108 +0100" channel="c33">
+    <title lang="ca">km33</title>
+    <sub-title lang="ca">Els souvenirs fantàstics del Japó</sub-title>
+    <desc lang="ca">En Juanra i la Zaide se'n van al Japó a comprar souvenirs originals per al seu basar. Els fascina el Tòquio més avantguardista i extravagant. Fan un onsen a la muntanya i es troben una geisha en els temples de Kyoto. El viatge s'acaba en un lloc 'kitsch:' Parque España. I a més a més: Coordenades japoneses, dades bàsiques i consells útils per anar al país del sol naixent; allotjaments atípics, llocs econòmics i alhora estranys per convertir el dormir en una experiència única; més enllà del Sushi, gastronomia japonesa per a tots els gustos.</desc>
+    <length units="seconds">2577</length>
+    <episode-num system="onscreen">13</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
