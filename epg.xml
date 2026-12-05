@@ -3,92 +3,87 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261204201520 +0100" stop="20261204210000 +0100" channel="tv3uhd">
-    <title lang="ca">Està passant</title>
-    <desc lang="ca">Els millors moments de la setmana</desc>
-    <length units="seconds">2680</length>
-    <episode-num system="onscreen">1866</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"/>
-  </programme>
-  <programme start="20261204210000 +0100" stop="20261204220522 +0100" channel="tv3uhd">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3922</length>
-    <episode-num system="onscreen">7407</episode-num>
+  <programme start="20261205015311 +0100" stop="20261205040000 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">7609</length>
+    <episode-num system="onscreen">11877</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261205040000 +0100" stop="20261205050001 +0100" channel="tv3uhd">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">The Suitcase Brothers</sub-title>
+    <desc lang="ca">Sens dubte, els germans Puertas són el millor duo de blues acústic de tot l'estat. Influïts per duos mítics com els de Sonny Terry i Brownie McGhee o Paul Rishell i Annie Raines. Els Suitcase han desenvolupat un estil propi, ple de força i sentiment. Pere Puertas, a la guitarra i la veu, i Víctor Puertas, a l'harmònica i la veu, són els fantàstics Suitcase Brothers.</desc>
+    <length units="seconds">3601</length>
+    <episode-num system="onscreen">6</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>PÚBLIC ADULT</value>
+    </rating>
+    <previously-shown/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261204201520 +0100" stop="20261204210000 +0100" channel="tvi">
-    <title lang="ca">Està passant</title>
-    <desc lang="ca">Els millors moments de la setmana</desc>
-    <length units="seconds">2680</length>
-    <episode-num system="onscreen">1866</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"/>
+  <programme start="20261205015311 +0100" stop="20261205040000 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">7609</length>
+    <episode-num system="onscreen">11877</episode-num>
   </programme>
-  <programme start="20261204210000 +0100" stop="20261204220522 +0100" channel="tvi">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3922</length>
-    <episode-num system="onscreen">7407</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+  <programme start="20261205040000 +0100" stop="20261205050001 +0100" channel="tvi">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">- The Suitcase Brothers</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">3601</length>
+    <episode-num system="onscreen">6</episode-num>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261204200000 +0100" stop="20261204210000 +0100" channel="324">
+  <programme start="20261205010000 +0100" stop="20261205060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">11875</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261204210000 +0100" stop="20261204220500 +0100" channel="324">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3900</length>
-    <episode-num system="onscreen">7407</episode-num>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">11877</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261205060000 +0100" stop="20261205070000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">11877</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261204202500 +0100" stop="20261204221359 +0100" channel="esport3">
+  <programme start="20261205023155 +0100" stop="20261205034449 +0100" channel="esport3">
     <title lang="ca">Futbol sala</title>
     <sub-title lang="ca">Barça-Olmissum / Champions League / Vuitens tornada</sub-title>
     <desc lang="ca">Els blaugranes han de confirmar la classificació per als quarts de final, després de l'1 a 5 que van aconseguir a l'anada.</desc>
-    <length units="seconds">6539</length>
+    <length units="seconds">4374</length>
     <episode-num system="onscreen">16</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
@@ -96,48 +91,47 @@
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/3/1793099713438.jpg"/>
   </programme>
-  <programme start="20261204221359 +0100" stop="20261204230000 +0100" channel="esport3">
-    <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel FIP Tarragona / 4t quarts de final masculí</sub-title>
-    <desc lang="ca">Ronda de quarts de final al torneig de màsters que tanca el CUPRA FIP Tour 2026 i que s'està disputant a Tarragona.</desc>
-    <length units="seconds">2761</length>
-    <episode-num system="onscreen">8172</episode-num>
+  <programme start="20261205034449 +0100" stop="20261205035750 +0100" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="seconds">781</length>
+    <episode-num system="onscreen">5587</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261204201521 +0100" stop="20261204203856 +0100" channel="sx3">
-    <title lang="ca">Henry Danger</title>
-    <sub-title lang="ca">Els jocs del perill (part 3)</sub-title>
-    <desc lang="ca">Després de descobrir la identitat secreta d'Henry, els seus amics afronten les conseqüències mentre una amenaça contra Doble G els porta fins a Nova York.</desc>
-    <length units="seconds">1415</length>
-    <episode-num system="onscreen">68</episode-num>
+  <programme start="20261205024726 +0100" stop="20261205030804 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Glaciator</sub-title>
+    <desc lang="ca">La Marinette surt amb els seus amics a prendre un gelat, però al final l'Adrien no pot venir, perquè el seu pare no el deixa sortir. L'André, el gelater dels enamorats li pronostica que acabarà trobant el seu amor, però la Marinette no ho veu clar. I aquesta desconfiança l'aprofitarà l'Esfinx per crear un altre dels seus supermalvats.</desc>
+    <length units="seconds">1238</length>
+    <episode-num system="onscreen">29</episode-num>
     <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DRAMÀTICA</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261204203856 +0100" stop="20261204205958 +0100" channel="sx3">
-    <title lang="ca">Henry Danger</title>
-    <sub-title lang="ca">Malalt i espiat</sub-title>
-    <desc lang="ca">Quan Henry es posa malalt i deixa de treballar, Ray sospita que l'està enganyant i decideix investigar-lo d'amagat.</desc>
-    <length units="seconds">1262</length>
-    <episode-num system="onscreen">69</episode-num>
+  <programme start="20261205030804 +0100" stop="20261205032904 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">L'osset de peluix malvat</sub-title>
+    <desc lang="ca">L'Adrien li diu a la Chloé que si vol que segueixin sent amics, ha d'apendre a ser amable amb els altres. Per això la Chloé organitza una festa a casa seva,però l'instint de criticar els altres és més fort que ella, i el seu majordom intenta ajudar-la fent servir un osset de peluix de quan era petita. El problema és quel'Esfinx també s'ha fixat en l'osset.</desc>
+    <length units="seconds">1260</length>
+    <episode-num system="onscreen">30</episode-num>
     <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DRAMÀTICA</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
@@ -147,24 +141,33 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261204200038 +0100" stop="20261204205941 +0100" channel="c33">
-    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title lang="ca">Cadis</sub-title>
-    <desc lang="ca">En Rick Stein aquesta vegada viatja a la ciutat andalusa de Cadis, on quedarà captivat per la llum i resseguirà el seu passat, recordant la petjada dels fenicis o la fascinant batalla de Trafalagar. I s'emocionarà amb la passió que transmet el flamenc. Tastarà, entre altres plats, peixet fregit, seitons, calamarsons o l'exquisida 'tortillita de camarones' (coca fregida de gambetes), sense oblidar el xerès. I cuinarà orada a la 'roteña', arròs verd i ous a la flamenca.</desc>
-    <length units="seconds">3543</length>
-    <episode-num system="onscreen">8</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261205024639 +0100" stop="20261205030659 +0100" channel="c33">
+    <title lang="ca">Roni</title>
+    <sub-title lang="ca">Vell per fora, jove per dins</sub-title>
+    <desc lang="ca">El Roni creu que s'ha fet gran i la vida se li escapa de les mans sense haver fet res que valgui la pena com a artista. En un intent desesperat per recuperar la seva joventut, decideix tornar a l'adolescència com a grafiter. El que havia de ser una simple missió per pintar els vagons del metro acaba en una gran aventura pel subsol de Barcelona. </desc>
+    <length units="seconds">1220</length>
+    <episode-num system="onscreen">2</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261204205941 +0100" stop="20261204210206 +0100" channel="c33">
-    <title lang="ca">SENSE FI CANAL 33</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">145</length>
+  <programme start="20261205030659 +0100" stop="20261205032904 +0100" channel="c33">
+    <title lang="ca">Roni</title>
+    <sub-title lang="ca">Entrepà de peus de porcí</sub-title>
+    <desc lang="ca">Aconsellat per la seva psicòloga després d'un esdeveniment molt traumàtic, el Roni intenta recuperar la seva amistat amb una antiga amiga de la universitat, que casualment és l'ajudant d'en Miquel Barceló. El que havia de ser una simple cita per recuperar una amistat acabarà sent una aventura dins el món de les subhastes per intentar recuperar la cotització milionària d'en Miquel Barceló. </desc>
+    <length units="seconds">1325</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
@@ -172,19 +175,6 @@
   <channel id="oca2">
     <display-name>OCA2</display-name>
   </channel>
-  <programme start="20261204200035 +0100" stop="20261204222030 +0100" channel="oca2">
-    <title lang="ca">E3D</title>
-    <sub-title lang="ca">- Pàdel FIP Tarragona / 4t quarts de final masculí</sub-title>
-    <desc lang="ca">Ronda de quarts de final al torneig de màsters que tanca el CUPRA FIP Tour 2026 i que s'està disputant a Tarragona.</desc>
-    <length units="seconds">8395</length>
-    <episode-num system="onscreen">8172</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"/>
-  </programme>
   <channel id="oca3">
     <display-name>OCA3</display-name>
   </channel>
