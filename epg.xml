@@ -3,70 +3,69 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261205100000 +0100" stop="20261205115634 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">6994</length>
-    <episode-num system="onscreen">11879</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261205192208 +0100" stop="20261205201038 +0100" channel="tv3uhd">
+    <title lang="ca">Tàndem</title>
+    <sub-title lang="ca">Últim vol</sub-title>
+    <desc lang="ca">Quan el propietari d'un aeròdrom apareix assassinat, la comandanta Soler i el seu equip investiguen un entorn ple de tensions, negocis en crisi i conflictes familiars. A mesura que surten a la llum un planador desaparegut, el sabotatge d'unes vinyes i un invent revolucionari, el cas pren un gir inesperat. Mentrestant, la tinenta Zaïdi mou discretament els fils perquè el Paul demani el trasllat a Lilla, però les seves maniobres no passen desapercebudes.</desc>
+    <length units="seconds">2910</length>
+    <episode-num system="onscreen">66</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261205115634 +0100" stop="20261205131112 +0100" channel="tv3uhd">
-    <title lang="ca">Joc de cartes</title>
-    <sub-title lang="ca">El millor concursant amb caràcter de Lleida</sub-title>
-    <desc lang="ca"> Hi ha restauradors que destaquen per la seva cuina i d'altres que també ho fan pel seu caràcter. En aquest programa, Marc Ribas reuneix quatre concursants que ja han deixat empremta al Joc de cartes, però que fins ara no s'havien enfrontat mai entre ells. L'objectiu és descobrir qui és el concursant amb més caràcter de Lleida. Els protagonistes són el Bernat de La Brasa, a Bellpuig; la Mari Cruz de El Jardí d'Alguaire, a Alguaire; el Toni de La Nova Font Blanca, a Balaguer; i el Ramon de Lo Quiosc, a Talarn. Quatre restauradors veterans del programa que tornen disposats a demostrar que, a més d'una bona proposta gastronòmica, tenen prou personalitat per imposar-se als seus rivals. El retrobament amb l'univers del Joc de cartes farà aflorar comparacions, rivalitats i opinions sense filtres. Les visites, les valoracions i les puntuacions posaran a prova uns concursants que ja saben com funciona la competició.</desc>
-    <length units="seconds">4478</length>
-    <episode-num system="onscreen">184</episode-num>
+  <programme start="20261205201038 +0100" stop="20261205201625 +0100" channel="tv3uhd">
+    <title lang="ca">Atrapa'm si pots. Els millors moments.</title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="seconds">347</length>
+    <episode-num system="onscreen">1008</episode-num>
     <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">CONCURS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261205191812 +0100" stop="20261205195224 +0100" channel="tvi">
+    <title lang="ca">33 Revolucions</title>
+    <sub-title lang="ca">Las Migas</sub-title>
+    <desc lang="ca">Si col·loquéssim Las Migas en un mirador, veuríem Catalunya, Sevilla, Alemanya i França. Diferents llocs de procedència per a quatre artistes que s'han trobat en un espai comú i amb un mateix repte: convertir la seva aproximació al flamenc en una suma lliure i creativa d'unes personalitats ben diferents, però molt complementàries.A la música de Las Migas no hi ha ni una mirada única, hi ha quatre mirades. I és en aquest treball en equip on sobresurt la singularitat de la seva proposta.</desc>
+    <length units="seconds">2052</length>
+    <episode-num system="onscreen">11</episode-num>
+    <category lang="ca">MUSICALS</category>
     <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/4/1722288466144.jpg"/>
   </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261205100000 +0100" stop="20261205115634 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">6994</length>
-    <episode-num system="onscreen">11879</episode-num>
+  <programme start="20261205195224 +0100" stop="20261205195541 +0100" channel="tvi">
+    <title lang="ca">Espai Internet</title>
+    <length units="seconds">197</length>
+    <episode-num system="onscreen">52</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261205115625 +0100" stop="20261205131714 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">4849</length>
-    <episode-num system="onscreen">11880</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">ESPECIALS INFORMATIUS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261205100000 +0100" stop="20261205120000 +0100" channel="324">
+  <programme start="20261205183000 +0100" stop="20261205200000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">11879</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11882</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -75,59 +74,57 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261205120000 +0100" stop="20261205143000 +0100" channel="324">
+  <programme start="20261205200000 +0100" stop="20261205210000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">11880</episode-num>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">11883</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261205102923 +0100" stop="20261205120100 +0100" channel="esport3">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Prèvia del Barça-Celta; resum de l'Alabès-Espanyol, Delmàs, Fàbregas i Nin</sub-title>
-    <desc lang="ca">Fem tertúlia amb Anaïs Martí, Carme Lluveras, Albert Rogé i Juvenal Edjogo. Analitzem la prèvia del Barça-Celta de dissabte i repassem els partits que el Barça haurà d'afrontar sense Lamine Yamal. Jordi Gil ens porta el resum de l'Alabès-Espanyol. Àlex Delmàs ens porta la clau del Barça-Celta, Joan Fàbregas ens parla de José Maria Sánchez Martínez i acabem amb Les Golfes d'Òscar Nin.</desc>
-    <length units="seconds">5497</length>
-    <episode-num system="onscreen">1300</episode-num>
+  <programme start="20261205193035 +0100" stop="20261205200000 +0100" channel="esport3">
+    <title lang="ca">Pàdel</title>
+    <sub-title lang="ca">Pàdel FIP Tarragona / 2a semifinal masculina</sub-title>
+    <desc lang="ca">El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria masculina.</desc>
+    <length units="seconds">1765</length>
+    <episode-num system="onscreen">8176</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"/>
+  </programme>
+  <programme start="20261205200000 +0100" stop="20261205205112 +0100" channel="esport3">
+    <title lang="ca">Gol a gol</title>
+    <sub-title lang="ca">Prèvia Barça-Celta / J15</sub-title>
+    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <length units="seconds">3072</length>
+    <episode-num system="onscreen">1812</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">MAGAZINE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
-  </programme>
-  <programme start="20261205120100 +0100" stop="20261205132857 +0100" channel="esport3">
-    <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel FIP Tarragona / 1a semifinal femenina</sub-title>
-    <desc lang="ca">El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria femenina.</desc>
-    <length units="seconds">5277</length>
-    <episode-num system="onscreen">8173</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261205111919 +0100" stop="20261205114049 +0100" channel="sx3">
-    <title lang="ca">El carreró del misteri</title>
-    <sub-title lang="ca">El cavaller maligne</sub-title>
-    <desc lang="ca">Al Salat, un dels gats de la Guàrdia Reial, el paralitza un misteriós cavaller amb poders sobrenaturals.</desc>
-    <length units="seconds">1290</length>
-    <episode-num system="onscreen">2</episode-num>
+  <programme start="20261205193439 +0100" stop="20261205195551 +0100" channel="sx3">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">L'ocell malparlat</sub-title>
+    <desc lang="ca">La Naoko Kokubo, una senyora gran que havia estat escriptora de contes infantils, apareix morta a casa seva. Els tres sospitosos són el seu nebot, la minyona i un llibreter. Tots tres tenen motius per haver comès el crim i, alhora, tenen coartada. En Conan resoldrà el cas gràcies a la pista que li donarà el minà de la víctima, un ocell molt intel·ligent que repeteix tot el que sent.</desc>
+    <length units="seconds">1272</length>
+    <episode-num system="onscreen">920</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -136,12 +133,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261205114049 +0100" stop="20261205120324 +0100" channel="sx3">
-    <title lang="ca">El carreró del misteri</title>
-    <sub-title lang="ca">Una gàbia buida a l'estadi de Wimbledon</sub-title>
-    <desc lang="ca">El Flash, un llebrer campió de pura raça, desapareix de la seva gàbia súper segura en unes circumstàncies incomprensibles la nit abans d'una cursa molt important.</desc>
-    <length units="seconds">1355</length>
-    <episode-num system="onscreen">3</episode-num>
+  <programme start="20261205195551 +0100" stop="20261205201637 +0100" channel="sx3">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">L'escenari de la traïció (1a part)</sub-title>
+    <desc lang="ca">La Sonoko i la Ran volen anar a veure l'assaig del famós músic Rokumichi Hado, que ha compost una cançó titulada 'Asaca'. Quan ho descobreixen, en Conan i en Subaru Okiya també hi volen anar. Un cop a l'auditori es troben en Toru Amuro i la seva companya Azusa, que en realitat és la Vermouth disfressada. Tot d'una, en Rokumichi Hado apareix mort, penjat dalt de l'escenari, i els detectius hauran de desemmascarar l'assassí.</desc>
+    <length units="seconds">1246</length>
+    <episode-num system="onscreen">921</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -153,28 +150,29 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261205111915 +0100" stop="20261205115811 +0100" channel="c33">
-    <title lang="ca">km33</title>
-    <sub-title lang="ca">Camerun, cuiners sense fronteres</sub-title>
-    <desc lang="ca">En Flip busca pel Camerun els llocs on es van conèixer els seus pares. Marxa amb el Paco, un amic que també és cuiner. Descobreixen mercats, menjars exòtics i receptes. Recorren la selva i la sabana, i acaben remullant-se a la platja. I a més a més: El Camerun en dades, informacions útils per planificar un viatge; Allotjaments de religiosos, llocs econòmics on només s'hi dorm o també viure-hi experiències; moure's per l'Àfrica Occidental, els vols d'avió com a alternativa a les carreteres precàries i les llargues distàncies.</desc>
-    <length units="seconds">2336</length>
-    <episode-num system="onscreen">12</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261205192243 +0100" stop="20261205200908 +0100" channel="c33">
+    <title lang="ca">Gaudí, l'arquitecte de Déu</title>
+    <sub-title lang="ca">Gaudí, l'arquitecte de Déu</sub-title>
+    <desc lang="ca">'GAUDÍ, L'ARQUITECTE DE DÉU' (2019), una producció de Karavan Productions Films, SL en coproducció amb Televisió de Catalunya, amb la col·laboració de l'ICEC.'Gaudí, l'arquitecte de Déu' és una història de fe, de superació, de cinc laics que van decidir crear una associació per demostrar que Gaudí és digne d'un dels títols més preuats de l'Església: la beatificació. L'Associació Pro Beatificació d'Antoni Gaudí fa més de 25 anys que treballa per aconseguir beatificar l'arquitecte reusenc, recollint els testimonis i les proves que demostren que Gaudí va viure com un beat i, el que és més difícil, esperant que succeeixi un miracle atribuït al mateix Gaudí, una condició indispensable per a la seva beatificació. En aquests moments, el Vaticà és molt a prop d'anomenar venerable Gaudí, un pas previ molt important perquè el beatifiquin i que faria accelerar tot el procés. El documental farà un seguiment del cas, des dels seus inicis fins a l'actualitat, donant a conèixer la vida i obra de l'arquitecte des d'una òptica nova, més íntima i lligada a l'espiritualitat i les creences de Gaudí, que són el principal argument per a la seva beatificació.</desc>
+    <length units="seconds">2785</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/png/3/5/1639567914453.png"/>
   </programme>
-  <programme start="20261205115811 +0100" stop="20261205124108 +0100" channel="c33">
-    <title lang="ca">km33</title>
-    <sub-title lang="ca">Els souvenirs fantàstics del Japó</sub-title>
-    <desc lang="ca">En Juanra i la Zaide se'n van al Japó a comprar souvenirs originals per al seu basar. Els fascina el Tòquio més avantguardista i extravagant. Fan un onsen a la muntanya i es troben una geisha en els temples de Kyoto. El viatge s'acaba en un lloc 'kitsch:' Parque España. I a més a més: Coordenades japoneses, dades bàsiques i consells útils per anar al país del sol naixent; allotjaments atípics, llocs econòmics i alhora estranys per convertir el dormir en una experiència única; més enllà del Sushi, gastronomia japonesa per a tots els gustos.</desc>
-    <length units="seconds">2577</length>
-    <episode-num system="onscreen">13</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261205200908 +0100" stop="20261205205951 +0100" channel="c33">
+    <title lang="ca">El gran camí</title>
+    <sub-title lang="ca">El Camí Inca - Perú</sub-title>
+    <desc lang="ca">Aquest episodi ens duu fins al Perú, a Sud-amèrica, per atènyer a peu una de les set meravelles del món: el Machu Picchu. Els camins de l'Inca és una ruta que els inques van mantenir en secret durant segles, i que ara s'ha rescatat per visitar el Machu Picchu caminant a través dels boscos subtropicals andins en un viatge inoblidable. </desc>
+    <length units="seconds">3043</length>
+    <episode-num system="onscreen">2</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
@@ -187,6 +185,19 @@
   <channel id="oca2">
     <display-name>OCA2</display-name>
   </channel>
+  <programme start="20261205180131 +0100" stop="20261205201126 +0100" channel="oca2">
+    <title lang="ca">E3D</title>
+    <sub-title lang="ca">- Pàdel FIP Tarragona / 2a semifinal masculina</sub-title>
+    <desc lang="ca">El torneig de màsters que tanca el CUPRA FIP Tour 2026, a Tarragona, arriba a les semifinals en categoria masculina.</desc>
+    <length units="seconds">7795</length>
+    <episode-num system="onscreen">8176</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/8/1795524794583.jpg"/>
+  </programme>
   <channel id="oca3">
     <display-name>OCA3</display-name>
   </channel>
