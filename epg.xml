@@ -3,27 +3,22 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261206070000 +0100" stop="20261206095729 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10649</length>
-    <episode-num system="onscreen">11886</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
+  <programme start="20261206170721 +0100" stop="20261206185639 +0100" channel="tv3uhd">
+    <title lang="ca">Tarda de cine</title>
+    <sub-title lang="ca">- Hores extres per Nadal</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">6558</length>
+    <episode-num system="onscreen">1</episode-num>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261206095729 +0100" stop="20261206102052 +0100" channel="tv3uhd">
-    <title lang="ca">Néixer de nou</title>
-    <sub-title lang="ca">Temps d'Advent</sub-title>
-    <desc lang="ca">Avui canviem radicalment la nostra temàtica, parlarem del temps d'Advent. Contestarem alguna d'aquestes preguntes i també d'altres: què és l'Advent? Per què és un temps per gaudir-lo en família? I ho farem de la mà de Daniel Banegas. </desc>
-    <length units="seconds">1403</length>
-    <episode-num system="onscreen">346</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261206185639 +0100" stop="20261206195008 +0100" channel="tv3uhd">
+    <title lang="ca">Tàndem</title>
+    <sub-title lang="ca">L'arca de Noè</sub-title>
+    <desc lang="ca">Un treballador del zoo de Montpeller troba la seva directora morta al tancat dels guepards, amb mossegades i esgarrapades. La directora volia practicar l'eutanàsia a un petit guepard, i la seva mort sembla un cas de justícia poètica, però la brigada de la Léa de seguida descobreix que ha mort d'un cop de pedra al cap. A poc a poc van sortint a la llum conflictes entre totes les persones relacionades amb el zoo.</desc>
+    <length units="seconds">3209</length>
+    <episode-num system="onscreen">67</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
@@ -32,38 +27,47 @@
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261206070000 +0100" stop="20261206095729 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10649</length>
-    <episode-num system="onscreen">11886</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261206174836 +0100" stop="20261206183817 +0100" channel="tvi">
+    <title lang="ca">Temps de silenci</title>
+    <sub-title lang="ca">Amenaces</sub-title>
+    <desc lang="ca">La ultradreta postfranquista es resisteix a perdre la seva influència, malgrat el referèndum que va aprovar la reforma política. Els nous demòcrates, com en Joaquim, són considerats traïdors. Institucions, com la mateixa policia, encara han de recórrer molt camí.Són temps d'una certa obertura. Temps millors per als presos polítics. Temps de recuperació de velles tradicions, com el 'Carnestoltes'. Però són també temps de venjances i de passar comptes. Temps de noves tragèdies...</desc>
+    <length units="seconds">2981</length>
+    <episode-num system="onscreen">30</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DRAMÀTICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
-  <programme start="20261206095729 +0100" stop="20261206102052 +0100" channel="tvi">
-    <title lang="ca">Néixer de nou</title>
-    <sub-title lang="ca">Temps d'Advent</sub-title>
-    <desc lang="ca">Avui canviem radicalment la nostra temàtica, parlarem del temps d'Advent. Contestarem alguna d'aquestes preguntes i també d'altres: què és l'Advent? Per què és un temps per gaudir-lo en família? I ho farem de la mà de Daniel Banegas. </desc>
-    <length units="seconds">1403</length>
-    <episode-num system="onscreen">346</episode-num>
+  <programme start="20261206183817 +0100" stop="20261206193026 +0100" channel="tvi">
+    <title lang="ca">Documental</title>
+    <sub-title lang="ca">Insostenible, rere la brossa</sub-title>
+    <desc lang="ca">'Insostenible, rere la brossa' (2023) una producció de Hokusai Films en coproducció amb Kinè, la participació de Televisió de Catalunya, Porta Enrere i el suport de la Diputació de Tarragona.El documental investiga el recorregut dels residus a través del Mediterrani i desvetlla una manca de control de l'administració que afavoreix pràctiques il·legals.EquipDirecció i realització: Christophe Sion Guió: Rafa Marrasé, Maria Roig, Christophe Sion Producció: Christophe Sion Productor executiu TVC: Jordi Ambròs Hortensi Productor delegat TVC: Daniel Barea Delgado Director fotografia: Christophe Sion Muntatge: Christophe Sion Director de producció: Maria Roig, Christophe Sion Música original: Gerard Marsal Norte Lingüista: Maria Roig, Annalisa Giostra </desc>
+    <credits>
+      <writer>Rafa Marrasé</writer>
+      <writer>Maria Roig</writer>
+      <writer>Christophe Sion</writer>
+    </credits>
+    <length units="seconds">3129</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261206070000 +0100" stop="20261206100000 +0100" channel="324">
+  <programme start="20261206163000 +0100" stop="20261206183000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">11886</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">11889</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -72,11 +76,11 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261206100000 +0100" stop="20261206120000 +0100" channel="324">
+  <programme start="20261206183000 +0100" stop="20261206200000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">11887</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11890</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -88,44 +92,41 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261206080002 +0100" stop="20261206105338 +0100" channel="esport3">
-    <title lang="ca">Atletisme</title>
-    <sub-title lang="ca">Marató de València</sub-title>
-    <desc lang="ca">46a edició de la Marató València Trinidad Alfonso Zurich. Una de les maratons més ràpides i reconegudes del món.</desc>
-    <length units="seconds">10416</length>
-    <episode-num system="onscreen">8179</episode-num>
+  <programme start="20261206172500 +0100" stop="20261206182057 +0100" channel="esport3">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">Reus FC Reddis-UD Barbastre / Segona Federació / J14</sub-title>
+    <desc lang="ca">Després de la classificació històrica a la Copa, els del Baix Camp volen els tres punts per mirar cap a la banda alta de la Lliga.</desc>
+    <length units="seconds">3357</length>
+    <episode-num system="onscreen">79</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/8/1769513581385.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"/>
   </programme>
-  <programme start="20261206105338 +0100" stop="20261206120100 +0100" channel="esport3">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Post Barça-Celta / J15</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">4042</length>
-    <episode-num system="onscreen">1813</episode-num>
+  <programme start="20261206182057 +0100" stop="20261206183006 +0100" channel="esport3">
+    <title lang="ca">Esport Club Cap de Setmana</title>
+    <sub-title lang="ca">Esport Club</sub-title>
+    <desc lang="ca">Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
+    <length units="seconds">549</length>
+    <episode-num system="onscreen">1430</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261206085735 +0100" stop="20261206091841 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">Un cadell nou</sub-title>
-    <desc lang="ca">La Patrulla Peluda estrena el Patrullabús per anar a salvar en Jake, que s'ha perdut al gel i coneix l'Everest, una gosseta que hi ha anat a donar un cop de pota!</desc>
-    <length units="seconds">1266</length>
-    <episode-num system="onscreen">59</episode-num>
+  <programme start="20261206174650 +0100" stop="20261206180544 +0100" channel="sx3">
+    <title lang="ca">Capità Tsubasa. Campions</title>
+    <sub-title lang="ca">El Nankatsu contra el Hanawa. La conclusió!</sub-title>
+    <desc lang="ca">Com que és impossible filtrar passades a través de la defensa fèrria del Hanawa, el Tsubasa decideix provar el Xut amb Efecte. A cinc minuts del final, els bessons Tachibana fan l'última Catapulta Infernal.</desc>
+    <length units="seconds">1134</length>
+    <episode-num system="onscreen">39</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -134,12 +135,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261206091841 +0100" stop="20261206093111 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla i la gran gelada</sub-title>
-    <desc lang="ca">Ha fet una gran glaçada a Badia Aventures, i la Patrulla Peluda ho aprofita per passar-s'ho bé patinant... fins que l'alcaldessa truca al Ryder per demanar ajuda!</desc>
-    <length units="seconds">750</length>
-    <episode-num system="onscreen">60</episode-num>
+  <programme start="20261206180544 +0100" stop="20261206182932 +0100" channel="sx3">
+    <title lang="ca">Capità Tsubasa. Campions</title>
+    <sub-title lang="ca">El Furano va a la guerra!</sub-title>
+    <desc lang="ca">A quarts de final, mentre que el Toho demostra el seu poder sense el Hyuga, el Furano, liderat pel Matsuyama, s'enfronta al Minamiuwa. Contra tot pronòstic, el Minamiuwa s'avança al marcador i fa passar maldecaps al Furano.</desc>
+    <length units="seconds">1428</length>
+    <episode-num system="onscreen">40</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -151,34 +152,33 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261206085119 +0100" stop="20261206091842 +0100" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">qui sóc jo?</sub-title>
-    <desc lang="ca">La família Renom es reuneix a Ripollet per compartir històries familiars i enllaçar les seves genealogies. Amb molt d'ajut i sort el reporter Pere Renom aprofita per fer recerques genealògiques, anàlisis facials i genètiques i aconsegueix reconstruir la història de la seva família al detall durant prop de 500 anys i de manera més general remuntar-se milers d'anys enrere.</desc>
-    <length units="seconds">1643</length>
-    <episode-num system="onscreen">164</episode-num>
+  <programme start="20261206171732 +0100" stop="20261206181635 +0100" channel="c33">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Bordeus</sub-title>
+    <desc lang="ca">En Rick visita Bordeus a l'època de la verema. Visita diferents restaurants on menja des d'un plat emblemàtic de la ciutat a un menú del dia en un modest restaurant de poble, passant per un menú sorpresa modern i innovador, una 'côte de bœuf' molt especial en una vinya, o un àpat de musclos a la vora del mar. Entre àpat i àpat, visita algunes vinyes del país, un mercat i fa un tast de vins.</desc>
+    <length units="seconds">3543</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261206091842 +0100" stop="20261206100624 +0100" channel="c33">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El pal de golf</sub-title>
-    <desc lang="ca">En Xuri i en Fel podrien ser els nostres Charlie Reixach i Johan Cruyff. Més pel fet de ser dos que no pas pel talent que puguin tenir jugant a futbol o a golf. Avui dediquem el capítol al pal de golf. Ens visita la Mar Pujol, amb qui parlem i sentim amb l'Arnau Tordera i la Laia Glück interpretant 'Per cada u'. A 'Històries per passejar el gos' continuem una història que vam començar fa unes setmanes: les aventures d'Anníbal i el seu exèrcit. Hi anem amb la Roma.</desc>
-    <length units="seconds">2862</length>
-    <episode-num system="onscreen">88</episode-num>
+  <programme start="20261206181635 +0100" stop="20261206191544 +0100" channel="c33">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Cadis</sub-title>
+    <desc lang="ca">En Rick Stein aquesta vegada viatja a la ciutat andalusa de Cadis, on quedarà captivat per la llum i resseguirà el seu passat, recordant la petjada dels fenicis o la fascinant batalla de Trafalagar. I s'emocionarà amb la passió que transmet el flamenc. Tastarà, entre altres plats, peixet fregit, seitons, calamarsons o l'exquisida 'tortillita de camarones' (coca fregida de gambetes), sense oblidar el xerès. I cuinarà orada a la 'roteña', arròs verd i ous a la flamenca.</desc>
+    <length units="seconds">3549</length>
+    <episode-num system="onscreen">8</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">ALTRES</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
