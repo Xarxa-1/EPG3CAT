@@ -3,71 +3,83 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261207045524 +0100" stop="20261207055447 +0100" channel="tv3uhd">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Joan Diaz</sub-title>
-    <desc lang="ca">Un dels pianistes de jazz més inquiets, que combina les seves actuacions amb la composició de bandes sonores per al cinema.</desc>
-    <length units="seconds">3563</length>
-    <episode-num system="onscreen">6</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">JAZZ</category>
+  <programme start="20261207163954 +0100" stop="20261207172546 +0100" channel="tv3uhd">
+    <title lang="ca">El paradís de les senyores</title>
+    <desc lang="ca">En aquest episodi, entre altres coses, en Matteo vol ajudar la Maria i se li acut de parlar amb en Vito per assumir ell tota la responsabilitat del que va passar. En Marcello l'avisa que és molt perillós, fer això, però en Matteo hi està decidit i... Les noies ja saben què voldrien fer per al Dia de la Dona: que al Paradís hi vagi el mestre Manzi, que fa un programa d'alfabetització per televisió que és útil per a moltes dones que no han tingut altres possibilitats de formació. La relació de la Irene i l'Alfredo es troba en molt mal moment, i l'Armando intenta fer reflexionar l'Alfredo.</desc>
+    <length units="seconds">2752</length>
+    <episode-num system="onscreen">980</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
+  </programme>
+  <programme start="20261207172546 +0100" stop="20261207191425 +0100" channel="tv3uhd">
+    <title lang="ca">La Selva</title>
+    <desc lang="ca">Xavier Grasset us convida a passar la tarda en una cafeteria on regna el bon ambient. El lloc on saps que sempre hi trobaràs cares conegudes i conversa interessant. A 'La selva' s'hi parla de tot i hi pot passar de tot. Amb la mirada posada a l'actualitat que marca el dia, però també a les curiositats més sorprenents. Des del recolliment d'un bar on t'hi trobes com a casa, però amb una finestra oberta al que passa en directe arreu de Catalunya i al món. Un programa amb vocació d'aparador cultural i gastronòmic del país.</desc>
+    <length units="seconds">6519</length>
+    <episode-num system="onscreen">466</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">MAGAZINE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/6/3/1725871608136.jpg"/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261207164137 +0100" stop="20261207171912 +0100" channel="tvi">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">Massa pressió sobre l'Arnau</sub-title>
+    <desc lang="ca">L'Estel està que trina i es decideix a pressionar l'Arnau. L'home està delicat del cor... A la fonda, sembla que la tàctica per apaivagar l'Ona està donant resultats positius. L'Albert diu a l'Oriol que ho sap tot. Ara ha de decidir què fa amb el que ha descobert. Mentrestant, la Nora, per fugir endavant, explica una veritat que ningú es creu.</desc>
+    <length units="seconds">2255</length>
+    <episode-num system="onscreen">177</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELENOVEL·LA</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261207055447 +0100" stop="20261207055729 +0100" channel="tv3uhd">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">Vienna &amp; Roserona - El bany</sub-title>
-    <length units="seconds">162</length>
-    <episode-num system="onscreen">1710</episode-num>
-    <category lang="ca">MUSICALS</category>
+  <programme start="20261207171912 +0100" stop="20261207172546 +0100" channel="tvi">
+    <title lang="ca">Xarxa Natura</title>
+    <sub-title lang="ca">Delta de l''Ebre</sub-title>
+    <desc lang="ca">En la llista d'espais inclosos a la Xarxa Natura 2000 hi ha tots els parcs naturals, però també molts altres espais emblemàtics com ara les Guilleries, l'estany de Banyoles, l'Alta Garrotxa, la serra del Montsec o les Gavarres. La majoria d'aquests espais són autèntics desconeguts i els seus valors naturals i culturals no han estat mai objecte de cap divulgació específica. Aquesta sèrie vol donar a conèixer aquest patrimoni.</desc>
+    <length units="seconds">394</length>
+    <episode-num system="onscreen">14</episode-num>
     <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261207045524 +0100" stop="20261207055447 +0100" channel="tvi">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">- Joan Diaz</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">3563</length>
-    <episode-num system="onscreen">6</episode-num>
-  </programme>
-  <programme start="20261207055447 +0100" stop="20261207055729 +0100" channel="tvi">
-    <title lang="ca">Videoclips catalans</title>
-    <sub-title lang="ca">- Vienna &amp; Roserona - El bany</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">162</length>
-    <episode-num system="onscreen">1710</episode-num>
+    <icon src="https://img.ccma.cat/multimedia/jpg/4/1/1721308939614.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261207010000 +0100" stop="20261207060000 +0100" channel="324">
+  <programme start="20261207153000 +0100" stop="20261207170000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">11893</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11897</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261207060000 +0100" stop="20261207080000 +0100" channel="324">
+  <programme start="20261207170000 +0100" stop="20261207183000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">11894</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11898</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -79,44 +91,44 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261207044541 +0100" stop="20261207062933 +0100" channel="esport3">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">UD Eivissa-Gimnàstic de Tarragona / Primera Federació / J15</sub-title>
-    <desc lang="ca">Després de 5 jornades consecutives sense guanyar, una victòria a Can Misses permetria als granes no despenjar-se de la lluita per l'ascens. Els eivissencs volen consolidar la plaça de play-off.</desc>
-    <length units="seconds">6232</length>
-    <episode-num system="onscreen">212</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"/>
-  </programme>
-  <programme start="20261207062933 +0100" stop="20261207080311 +0100" channel="esport3">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Anàlisi de la jornada / J15 / Diumenge</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">5618</length>
-    <episode-num system="onscreen">1814</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
+  <programme start="20261207161646 +0100" stop="20261207171703 +0100" channel="esport3">
+    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
+    <sub-title lang="ca">Palerm</sub-title>
+    <desc lang="ca">A l'últim capítol d'aquesta sèrie, en Rick Stein va a Palerm, la capital de Sicília, on tastarà el menjar boníssim que fan a les parades del carrer: pop, 'mangia e bevi', 'panelle', 'cazilli', 'crocchè'... Gaudirà d'una ciutat que estat dominada per una llarga llista de pobles al llarg de la història, amb tocs de barroc, escenaris d''El padrí', palaus i un mar amb un peix fresquíssim. I cuinarà un pesto 'allà trapanese' i un pollastre amb salsa de vi marsala.</desc>
+    <length units="seconds">3617</length>
+    <episode-num system="onscreen">10</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
+  </programme>
+  <programme start="20261207171703 +0100" stop="20261207182615 +0100" channel="esport3">
+    <title lang="ca">Esport Club</title>
+    <sub-title lang="ca">Rodri, Flick i tertúlia</sub-title>
+    <desc lang="ca">Les rodes de premsa de Rodri i Flick en la prèvia del Barça-City de demà al Camp Nou. A la tertúlia ens acompanyen Maria Josep Hostalrich, Orfeo Suárez i Pichi Alonso. </desc>
+    <length units="seconds">4152</length>
+    <episode-num system="onscreen">3300</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261207051609 +0100" stop="20261207052209 +0100" channel="sx3">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Una habitació amb dades</sub-title>
-    <desc lang="ca">El granger ha fet fora el Shaun i la resta del ramat del graner per arreglar-lo i llogar-lo a visitants. Tanmateix, quan arriben els primers hostes, tenen més interès a tenir una bona connexió a internet que no pas intentar viure una experiència campestre a la granja amb els animals. Haurem de veure si el Shaun i el ramat poden recuperar casa seva i fer fora aquests nòmades digitals.</desc>
-    <length units="seconds">360</length>
-    <episode-num system="onscreen">165</episode-num>
+  <programme start="20261207163726 +0100" stop="20261207164401 +0100" channel="sx3">
+    <title lang="ca">En Grizzy i els Lèmmings</title>
+    <sub-title lang="ca">Grizzy de gel</sub-title>
+    <desc lang="ca">Els Lèmmings s'ho passen d'allò més bé destruint grans blocs de gel. En Grizzy, en veure'ls, s'inspira a esculpir estàtues de gel d'ell mateix, però els Lèmmings no poden resistir la temptació de destruir-li les estàtues. En Grizzy farà tots els possibles per protegir-les.</desc>
+    <length units="seconds">395</length>
+    <episode-num system="onscreen">258</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -124,51 +136,50 @@
     </rating>
     <previously-shown/>
   </programme>
-  <programme start="20261207052209 +0100" stop="20261207052808 +0100" channel="sx3">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Entrega urgent</sub-title>
-    <desc lang="ca">El granger cada dia té la vista pitjor i això són males notícies pel Bitzer que ha de fer la feina de la granja però bones notícies pel Shaun i el ramat que poden fer tota mena de trapelleries als nassos del granger. El Bitzer decideix que el granger necessita unes ulleres noves i en demana unes per internet però el Shaun, que veu que així se li acabaria la moma, intenta evitar amb dents i ungles que la repartidora li entregui les ulleres.1</desc>
-    <length units="seconds">359</length>
-    <episode-num system="onscreen">166</episode-num>
+  <programme start="20261207164401 +0100" stop="20261207165050 +0100" channel="sx3">
+    <title lang="ca">Jasmine &amp; Jambo</title>
+    <sub-title lang="ca">Agafa la batuta</sub-title>
+    <desc lang="ca">La JASMINE ha fet una cançó i la vol cantar amb les LALALÀS, però el conjunt sona molt malament. La JASMINE intenta donar-los les ordres correctes, però no se'n surt i es desespera. No és fins que dona instruccions al JAMBO per penjar un quadre que s'adona que potser ha de renunciar a cantar i dirigir. En el fons, saber portar la batuta també forma part de la música.</desc>
+    <length units="seconds">409</length>
+    <episode-num system="onscreen">23</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261207043006 +0100" stop="20261207051742 +0100" channel="c33">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El mirall</sub-title>
-    <desc lang="ca">Trencar un mirall són 7 anys de mala sort. Algú ens pot confirmar si aquesta superstició és certa perquè ho ha viscut en primera persona? També pots tenir mala sort per defecte, sense haver trencat res. Dediquem aquest capítol al mirall. Ens visita la Regina Rodríguez Sirvent, autora de 'Les calces al sol': ens fa espòilers sobre la seva següent novel·la, i també parlem de diners. I sortim a passejar en Plum, un gos de Cornudella de Montsant, per la Conspiració de la Pólvora del 1606</desc>
-    <length units="seconds">2856</length>
-    <episode-num system="onscreen">61</episode-num>
+  <programme start="20261207162911 +0100" stop="20261207165515 +0100" channel="c33">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">El mont Fuji. Una tradició japonesa</sub-title>
+    <desc lang="ca">El mont Fuji és molt més que un volcà: és el símbol del Japó, de la religió i de la cultura dels japonesos. Malgrat el perill, els japonesos viuen en harmonia amb aquest gegant. És la il·lustració perfecte de la mentalitat japonesa, sempre conscient de la caducitat d'un món alhora bonic i destructiu. Des de temps immemorials, el mont Fuji i el país del Sol ixent estan lligats per aquest terrible destí.</desc>
+    <length units="seconds">1564</length>
+    <episode-num system="onscreen">23</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">ALTRES</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261207051742 +0100" stop="20261207053726 +0100" channel="c33">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Gossos</sub-title>
-    <desc lang="ca">Amb la gira 'A reviure', la formació manresana va cloure amb una desena de concerts especials una trajectòria de 30 anys. El quintet català ha destacat al llarg de la seva carrera per conrear un pop-rock basat en les harmonies vocals dels seus components, amb un repertori en què aborden les relacions sentimentals, les reflexions personals i, també, la crítica social. I amb cançons tan emblemàtiques com el senzill 'Corren', enregistrada originalment amb la col·laboració del músic barceloní Dani Macaco.  Juanjo Muñoz, guitarra i cors Roger Farré, baix i cors Santi Serratosa, bateria Natxo Tarrés, veu i guitarra Oriol Farré, guitarra i cors  'Tot és foc' 'Deixa't portar' 'Corren' 'Zenit'  Localització: Enregistrat a Manresa Dia: Dimecres, 15 de maig del 2024  </desc>
-    <length units="seconds">1184</length>
-    <episode-num system="onscreen">14</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261207165515 +0100" stop="20261207172102 +0100" channel="c33">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Aogashima. Els secrets de l'illa perduda</sub-title>
+    <desc lang="ca">L'illa japonesa d'Aogashima, al bell mig de l'oceà Pacífic, és una de les illes volcàniques habitades més remotes del planeta. A finals del segle XVIII, les erupcions volcàniques van causar una gran mortaldat i l'illa va quedar deshabitada, però al cap de cinquanta anys la van repoblar. Els habitants actuals d'Aogashima se senten molt units a l'illa i estan especialment agraïts pels beneficis que es deriven del seu tresor: l'energia geotèrmica.Página 1 de 1</desc>
+    <length units="seconds">1547</length>
+    <episode-num system="onscreen">24</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
