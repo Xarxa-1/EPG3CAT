@@ -3,23 +3,56 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261207000947 +0100" stop="20261207004539 +0100" channel="tv3uhd">
-    <title lang="ca">Gent amb DO</title>
-    <sub-title lang="ca">DO Tarragona. 'Els romans ja ho sabien; Macabeus i vins de licor'</sub-title>
-    <desc lang="ca">La història dels vins de Tarragona va començar molt abans que existissin les denominacions d'origen. Empar Moliner recorre un territori on els romans ja elaboraven vins admirats arreu de l'Imperi i on els vins de licor continuen explicant aquest llegat mil·lenari. Del patrimoni romà a les cooperatives, passant per un futur que parla en macabeu. Quin és el do de la DO Tarragona?</desc>
-    <length units="seconds">2152</length>
+  <programme start="20261207045524 +0100" stop="20261207055447 +0100" channel="tv3uhd">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Joan Diaz</sub-title>
+    <desc lang="ca">Un dels pianistes de jazz més inquiets, que combina les seves actuacions amb la composició de bandes sonores per al cinema.</desc>
+    <length units="seconds">3563</length>
     <episode-num system="onscreen">6</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">SÈRIE DOCUMENTAL</category>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
     <rating>
-      <value>PÚBLIC ADULT</value>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+  </programme>
+  <programme start="20261207055447 +0100" stop="20261207055729 +0100" channel="tv3uhd">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Vienna &amp; Roserona - El bany</sub-title>
+    <length units="seconds">162</length>
+    <episode-num system="onscreen">1710</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
-  <programme start="20261207004539 +0100" stop="20261207040000 +0100" channel="tv3uhd">
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261207045524 +0100" stop="20261207055447 +0100" channel="tvi">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">- Joan Diaz</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">3563</length>
+    <episode-num system="onscreen">6</episode-num>
+  </programme>
+  <programme start="20261207055447 +0100" stop="20261207055729 +0100" channel="tvi">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">- Vienna &amp; Roserona - El bany</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">162</length>
+    <episode-num system="onscreen">1710</episode-num>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261207010000 +0100" stop="20261207060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">11661</length>
+    <length units="seconds">18000</length>
     <episode-num system="onscreen">11893</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
@@ -30,43 +63,11 @@
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261207000947 +0100" stop="20261207004539 +0100" channel="tvi">
-    <title lang="ca">Gent amb DO</title>
-    <sub-title lang="ca">- DO Tarragona. 'Els romans ja ho sabien; Macabeus i vins de licor'</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">2152</length>
-    <episode-num system="onscreen">6</episode-num>
-  </programme>
-  <programme start="20261207004539 +0100" stop="20261207040000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">11661</length>
-    <episode-num system="onscreen">11893</episode-num>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261206230000 +0100" stop="20261207003000 +0100" channel="324">
+  <programme start="20261207060000 +0100" stop="20261207080000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">11892</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261207003000 +0100" stop="20261207010000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">11893</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">11894</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -78,11 +79,25 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261206230105 +0100" stop="20261207003203 +0100" channel="esport3">
+  <programme start="20261207044541 +0100" stop="20261207062933 +0100" channel="esport3">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">UD Eivissa-Gimnàstic de Tarragona / Primera Federació / J15</sub-title>
+    <desc lang="ca">Després de 5 jornades consecutives sense guanyar, una victòria a Can Misses permetria als granes no despenjar-se de la lluita per l'ascens. Els eivissencs volen consolidar la plaça de play-off.</desc>
+    <length units="seconds">6232</length>
+    <episode-num system="onscreen">212</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"/>
+  </programme>
+  <programme start="20261207062933 +0100" stop="20261207080311 +0100" channel="esport3">
     <title lang="ca">Gol a gol</title>
     <sub-title lang="ca">Anàlisi de la jornada / J15 / Diumenge</sub-title>
     <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">5458</length>
+    <length units="seconds">5618</length>
     <episode-num system="onscreen">1814</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">MAGAZINE</category>
@@ -90,81 +105,70 @@
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
-  </programme>
-  <programme start="20261207003203 +0100" stop="20261207004859 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">1016</length>
-    <episode-num system="onscreen">5589</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261207001053 +0100" stop="20261207002112 +0100" channel="sx3">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">El Malotaure</sub-title>
-    <desc lang="ca">La Felicity perd la seva joguina favorita, el senyor Belluguet, dins del laberint d'un temible minotaure. La gateta demana ajuda als seus amics per entrar-hi a recuperar la joguina, però el minotaure no els ho posarà gens fàcil.</desc>
-    <length units="seconds">619</length>
-    <episode-num system="onscreen">22</episode-num>
+  <programme start="20261207051609 +0100" stop="20261207052209 +0100" channel="sx3">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">Una habitació amb dades</sub-title>
+    <desc lang="ca">El granger ha fet fora el Shaun i la resta del ramat del graner per arreglar-lo i llogar-lo a visitants. Tanmateix, quan arriben els primers hostes, tenen més interès a tenir una bona connexió a internet que no pas intentar viure una experiència campestre a la granja amb els animals. Haurem de veure si el Shaun i el ramat poden recuperar casa seva i fer fora aquests nòmades digitals.</desc>
+    <length units="seconds">360</length>
+    <episode-num system="onscreen">165</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261207002112 +0100" stop="20261207003131 +0100" channel="sx3">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">El palau dels sensepoder</sub-title>
-    <desc lang="ca">La Felicity i el Miguel assistiran a una festa de disfresses al Palau del Perfecte. El que no saben és que també hi anirà el Kraken Timmy, que ha convençut el Rudy perquè l'hi coli i així robarà els poders a tots els convidats.</desc>
-    <length units="seconds">619</length>
-    <episode-num system="onscreen">23</episode-num>
+  <programme start="20261207052209 +0100" stop="20261207052808 +0100" channel="sx3">
+    <title lang="ca">El xai Shaun</title>
+    <sub-title lang="ca">Entrega urgent</sub-title>
+    <desc lang="ca">El granger cada dia té la vista pitjor i això són males notícies pel Bitzer que ha de fer la feina de la granja però bones notícies pel Shaun i el ramat que poden fer tota mena de trapelleries als nassos del granger. El Bitzer decideix que el granger necessita unes ulleres noves i en demana unes per internet però el Shaun, que veu que així se li acabaria la moma, intenta evitar amb dents i ungles que la repartidora li entregui les ulleres.1</desc>
+    <length units="seconds">359</length>
+    <episode-num system="onscreen">166</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261207000127 +0100" stop="20261207005202 +0100" channel="c33">
-    <title lang="ca">El gran camí</title>
-    <sub-title lang="ca">El Camí del Kumano</sub-title>
-    <desc lang="ca">Viatgem est enllà per descobrir el Kumano Kodo, una antiga ruta de pelegrinatge que travessa les muntanyes sagrades i els temples de Kumano, a la península de Kii, i que ens porta pel Japó antic i rural mitjançant un camí espiritual de purificació.</desc>
-    <length units="seconds">3035</length>
-    <episode-num system="onscreen">3</episode-num>
+  <programme start="20261207043006 +0100" stop="20261207051742 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El mirall</sub-title>
+    <desc lang="ca">Trencar un mirall són 7 anys de mala sort. Algú ens pot confirmar si aquesta superstició és certa perquè ho ha viscut en primera persona? També pots tenir mala sort per defecte, sense haver trencat res. Dediquem aquest capítol al mirall. Ens visita la Regina Rodríguez Sirvent, autora de 'Les calces al sol': ens fa espòilers sobre la seva següent novel·la, i també parlem de diners. I sortim a passejar en Plum, un gos de Cornudella de Montsant, per la Conspiració de la Pólvora del 1606</desc>
+    <length units="seconds">2856</length>
+    <episode-num system="onscreen">61</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261207005202 +0100" stop="20261207011740 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Les illes Canàries. Els prodigis de l'enginy</sub-title>
-    <desc lang="ca">A les Canàries s'ha entrellaçat un fèrtil diàleg al llarg dels segles entre els illencs i els volcans. Les muntanyes de foc engendren, canvien i afaiçonen aquest territori en moviment perpetu, però els illencs domestiquen les forces tel·lúriques i en treuen el millor profit. En aquest arxipèlag escombrat pels vents, els illencs i els volcans canten a cor la història que els uneix.</desc>
-    <length units="seconds">1538</length>
-    <episode-num system="onscreen">21</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261207051742 +0100" stop="20261207053726 +0100" channel="c33">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Gossos</sub-title>
+    <desc lang="ca">Amb la gira 'A reviure', la formació manresana va cloure amb una desena de concerts especials una trajectòria de 30 anys. El quintet català ha destacat al llarg de la seva carrera per conrear un pop-rock basat en les harmonies vocals dels seus components, amb un repertori en què aborden les relacions sentimentals, les reflexions personals i, també, la crítica social. I amb cançons tan emblemàtiques com el senzill 'Corren', enregistrada originalment amb la col·laboració del músic barceloní Dani Macaco.  Juanjo Muñoz, guitarra i cors Roger Farré, baix i cors Santi Serratosa, bateria Natxo Tarrés, veu i guitarra Oriol Farré, guitarra i cors  'Tot és foc' 'Deixa't portar' 'Corren' 'Zenit'  Localització: Enregistrat a Manresa Dia: Dimecres, 15 de maig del 2024  </desc>
+    <length units="seconds">1184</length>
+    <episode-num system="onscreen">14</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
