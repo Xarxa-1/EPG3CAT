@@ -3,126 +3,124 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261210210000 +0100" stop="20261210220524 +0100" channel="tv3uhd">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3924</length>
-    <episode-num system="onscreen">7413</episode-num>
+  <programme start="20261211102952 +0100" stop="20261211135500 +0100" channel="tv3uhd">
+    <title lang="ca">Tot es mou</title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="seconds">12308</length>
+    <episode-num system="onscreen">1868</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">MAGAZINE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+  </programme>
+  <programme start="20261211135500 +0100" stop="20261211143000 +0100" channel="tv3uhd">
+    <title lang="ca">Telenotícies comarques</title>
+    <length units="seconds">2100</length>
+    <episode-num system="onscreen">7094</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
-  </programme>
-  <programme start="20261210220524 +0100" stop="20261210224654 +0100" channel="tv3uhd">
-    <title lang="ca">Polònia</title>
-    <sub-title lang="ca">Salvador Illa torna a culpar Espanya, a 'Polònia'</sub-title>
-    <desc lang="ca">Ara que el PSOE ja no mana a Madrid, Albert Dalmau (Ivan Labanda) recomana a Salvador Illa (Queco Novell) un nou truc per excusar-se de qualsevol problema: tornar a culpar Espanya.Els pactes entre PP i Vox després de guanyar les eleccions no seran senzills. Per això Santiago Abascal (Noé Blancafort), José María Figaredo (Ivan Labanda) i Jorge Buxadé (Xavi Espinosa) expliquen a Alberto Núñez Feijóo (David Marcé) la diferència entre ser dins o fora del govern amb un vídeo a l'estil 'Barri Sèsam'.Pedro Sánchez (Pep Plaza) comença una nova vida lluny de La Moncloa i decideix buscar pis a Barcelona però no compta que Carles Puigdemont (Queco Novell) també vol establir-se a la capital catalana els pròxims dies.Al PSOE continuen buscant el substitut de Pedro Sánchez. Francina Armengol (Agnès Busquets) i Fèlix Bolaños (Xavi Serrano) busquen el successor de l'expresident. I només ho podrà ser aquell militant a qui li encaixi perfectament la flor al cul que va deixar en Pedro.A Esquerra, Oriol Junqueras (Cesc Casanovas) desconfia dels acords amb el PSC i demana explicacions a Albert Dalmau (Ivan Labanda), però el conseller de la Presidència truca a Gabriel Rufián (Xavi Espinosa) perquè calmi el líder d'ERC.Si encara no heu fet la carta als Reis, heu de saber que ja és aquí 'Divertrèn Rodalies', la joguina que desesperarà grans i petits aquest Nadal. I aquestes festes també s'estrena una nova criatura mitològica: el tió de l'UCO, que espia i caga sentències contra Pedro Sánchez.Mentrestant, Quim Monzó (Pep Plaza), Pere Gimferrer (Cesc Casanovas) i Empar Moliner (Agnès Busquets) denuncien que l'Ajuntament de Barcelona bequi amb més diners les propostes literàries en castellà que en català. I reben la visita d'una convidada molt especial: Isabel Díaz Ayuso (Lara Díez), per presentar el seu nou llibre.I, finalment, descobrim qui s'ha presentat al càsting per substituir en Queco Novell a 'Polònia'.</desc>
-    <length units="seconds">2490</length>
-    <episode-num system="onscreen">834</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/4/4/1665652336244.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261210210000 +0100" stop="20261210220524 +0100" channel="tvi">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3924</length>
-    <episode-num system="onscreen">7413</episode-num>
+  <programme start="20261211102952 +0100" stop="20261211135500 +0100" channel="tvi">
+    <title lang="ca">Tot es mou</title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="seconds">12308</length>
+    <episode-num system="onscreen">1868</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">MAGAZINE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+  </programme>
+  <programme start="20261211135500 +0100" stop="20261211142956 +0100" channel="tvi">
+    <title lang="ca">Telenotícies comarques</title>
+    <length units="seconds">2096</length>
+    <episode-num system="onscreen">7094</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
-  </programme>
-  <programme start="20261210220524 +0100" stop="20261210224654 +0100" channel="tvi">
-    <title lang="ca">Polònia</title>
-    <sub-title lang="ca">Salvador Illa torna a culpar Espanya, a 'Polònia'</sub-title>
-    <desc lang="ca">Ara que el PSOE ja no mana a Madrid, Albert Dalmau (Ivan Labanda) recomana a Salvador Illa (Queco Novell) un nou truc per excusar-se de qualsevol problema: tornar a culpar Espanya.Els pactes entre PP i Vox després de guanyar les eleccions no seran senzills. Per això Santiago Abascal (Noé Blancafort), José María Figaredo (Ivan Labanda) i Jorge Buxadé (Xavi Espinosa) expliquen a Alberto Núñez Feijóo (David Marcé) la diferència entre ser dins o fora del govern amb un vídeo a l'estil 'Barri Sèsam'.Pedro Sánchez (Pep Plaza) comença una nova vida lluny de La Moncloa i decideix buscar pis a Barcelona però no compta que Carles Puigdemont (Queco Novell) també vol establir-se a la capital catalana els pròxims dies.Al PSOE continuen buscant el substitut de Pedro Sánchez. Francina Armengol (Agnès Busquets) i Fèlix Bolaños (Xavi Serrano) busquen el successor de l'expresident. I només ho podrà ser aquell militant a qui li encaixi perfectament la flor al cul que va deixar en Pedro.A Esquerra, Oriol Junqueras (Cesc Casanovas) desconfia dels acords amb el PSC i demana explicacions a Albert Dalmau (Ivan Labanda), però el conseller de la Presidència truca a Gabriel Rufián (Xavi Espinosa) perquè calmi el líder d'ERC.Si encara no heu fet la carta als Reis, heu de saber que ja és aquí 'Divertrèn Rodalies', la joguina que desesperarà grans i petits aquest Nadal. I aquestes festes també s'estrena una nova criatura mitològica: el tió de l'UCO, que espia i caga sentències contra Pedro Sánchez.Mentrestant, Quim Monzó (Pep Plaza), Pere Gimferrer (Cesc Casanovas) i Empar Moliner (Agnès Busquets) denuncien que l'Ajuntament de Barcelona bequi amb més diners les propostes literàries en castellà que en català. I reben la visita d'una convidada molt especial: Isabel Díaz Ayuso (Lara Díez), per presentar el seu nou llibre.I, finalment, descobrim qui s'ha presentat al càsting per substituir en Queco Novell a 'Polònia'.</desc>
-    <length units="seconds">2490</length>
-    <episode-num system="onscreen">834</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/4/4/1665652336244.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261210210000 +0100" stop="20261210220500 +0100" channel="324">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3900</length>
-    <episode-num system="onscreen">7413</episode-num>
+  <programme start="20261211103000 +0100" stop="20261211120000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11931</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261210220500 +0100" stop="20261211000000 +0100" channel="324">
-    <title lang="ca">Mésnit</title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+  <programme start="20261211120000 +0100" stop="20261211135500 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="seconds">6900</length>
-    <episode-num system="onscreen">2215</episode-num>
+    <episode-num system="onscreen">11932</episode-num>
     <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">DEBAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261210201835 +0100" stop="20261210221901 +0100" channel="esport3">
-    <title lang="ca">Tot Costa</title>
-    <sub-title lang="ca">Laporta confirma que no es fitxarà al mercat d'hivern</sub-title>
-    <desc lang="ca">El president del Barça passa pel 'Tot costa' al sopar de Nadal del club amb la premsa. Laporta també ha explicat què ha passat amb la decisió, rectificada, de cedir un espai a Dani Alves per fer una roda de premsa. Ho analitzem amb Sergi Solé, Mireia Vera i Oriol Domènech. També entrevistem Éric Cantona. </desc>
-    <length units="seconds">7226</length>
-    <episode-num system="onscreen">1048</episode-num>
+  <programme start="20261211105828 +0100" stop="20261211123000 +0100" channel="esport3">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">Laporta contesta Mou; què passa amb Vinicius? 'El consultori'</sub-title>
+    <desc lang="ca">Juvenal Edjogo, Fernando Polo, Aina Cerdà, David Bernabeu i Joaquín Maroto comenten les declaracions del president del Barça contestant les insinuacions de Mourinho sobre els àrbitres i la situació de Vinicius al Madrid. En Sergi Ferrer respon els dubtes dels espectadors de l'Onze.</desc>
+    <length units="seconds">5492</length>
+    <episode-num system="onscreen">1303</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"/>
-  </programme>
-  <programme start="20261210221901 +0100" stop="20261210233629 +0100" channel="esport3">
-    <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel Premier Sant Jordi / 2n quarts de final masculí</sub-title>
-    <desc lang="ca">El castellà Arturo Coello i l'argentí Agustín Tapia juguen contra el sevillà Paquito Navarro i l'argentí Martín Di Nenno amb l'objectiu de passar a la semifinal.</desc>
-    <length units="seconds">4648</length>
-    <episode-num system="onscreen">8185</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <category lang="ca">MAGAZINE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
+  </programme>
+  <programme start="20261211123000 +0100" stop="20261211130000 +0100" channel="esport3">
+    <title lang="ca">Esport Club</title>
+    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
+    <length units="seconds">1800</length>
+    <episode-num system="onscreen">3303</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261210210037 +0100" stop="20261210212321 +0100" channel="sx3">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">La força de la ràbia! L'estratègia més potent d'en Ruffy i en Law!</sub-title>
-    <desc lang="ca">Comença l'enfrontament final contra en Doflamingo, que encara es guarda algun as a la màniga... com ara posar-los en contra un vell conegut d'en Ruffy! Mentrestant, en Franky i en Señor Pink continuen el seu combat per veure qui dels dos és millor.</desc>
-    <length units="seconds">1364</length>
-    <episode-num system="onscreen">695</episode-num>
+  <programme start="20261211105745 +0100" stop="20261211110818 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla i el balenó</sub-title>
+    <desc lang="ca">Un balenó es queda encallat al gel i la Patrulla Peluda l'haurà d'ajudar a tornar a mar obert amb la seva mare.</desc>
+    <length units="seconds">633</length>
+    <episode-num system="onscreen">130</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -131,12 +129,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261210212321 +0100" stop="20261210214145 +0100" channel="sx3">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">Una família noble! La veritable identitat d'en Doflamingo!</sub-title>
-    <desc lang="ca">En Ruffy i en Law seran capaços de derrotar en Doflamingo ara que per fi han arribat fins a ell? Durant el combat, en Doflamingo els revela la seva veritable i sorprenent història. Mentrestant, en Sabo descobreix la intenció amagada de l'almirall Fujitora...</desc>
-    <length units="seconds">1104</length>
-    <episode-num system="onscreen">696</episode-num>
+  <programme start="20261211110818 +0100" stop="20261211111851 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla fa el lloro</sub-title>
+    <desc lang="ca">La Patrulla Peluda ha quedat a la selva amb en Carlos i la Matea per veure com neixen unes cries de serp.</desc>
+    <length units="seconds">633</length>
+    <episode-num system="onscreen">131</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -148,28 +146,28 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261210210250 +0100" stop="20261210213953 +0100" channel="c33">
-    <title lang="ca">Jet lag</title>
-    <sub-title lang="ca">El germanet</sub-title>
-    <desc lang="ca">La Sílvia se'n va a fer un curset de preparació del part a Andorra però al seu lloc arriba el seu germà per passar uns dies a Barcelona. El germà en qüestió és un guaperas brutal que farà ballar el cap a totes les noies.</desc>
-    <length units="seconds">2223</length>
-    <episode-num system="onscreen">55</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TELESÈRIE</category>
+  <programme start="20261211110233 +0100" stop="20261211113002 +0100" channel="c33">
+    <title lang="ca">Òpera en texans</title>
+    <sub-title lang="ca">El barber de Sevilla</sub-title>
+    <desc lang="ca">Fet al 100% a Sabadell i amb la col·laboració d'Els Amics de les Arts. Rossini és el compositor del bon humor, de les òperes més entretingudes del repertori, el mestre de la diversió. I amb 'El barber de Sevilla', la diversió està garantida. Seguirem de prop la producció d''El barber' de la temporada 2010-2011 d'Els Amics de l'Òpera de Sabadell. I no us perdeu el Dani Alegret d'Els Amics de les Arts fent de director d'orquestra per un dia. I com a artista invitat, el perruquer més famós. Bon humor i bona música. Així és Rossini.'Il barbiere di Siviglia', de Gioacchino Rossini (1816).</desc>
+    <length units="seconds">1649</length>
+    <episode-num system="onscreen">11</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ÒPERA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261210213953 +0100" stop="20261210220645 +0100" channel="c33">
-    <title lang="ca">Jet lag</title>
-    <sub-title lang="ca">Quin pal em fotrà hisenda</sub-title>
-    <desc lang="ca">L'Esther rep una carta d'Hisenda en la qual l'avisen que han trobat irregularitats en la seva darrera declaració. El que no s'espera és que la inspectora que l'atendrà és una antiga companya de classe a qui ella sempre escarnia. La Diana, dins la seva dinàmica de provar coses noves, decideix passar a la història fent un rècord Guinness, mentre la Carla perd sobtadament l'oïda però no ho vol acceptar.</desc>
-    <length units="seconds">1612</length>
-    <episode-num system="onscreen">56</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TELESÈRIE</category>
+  <programme start="20261211113002 +0100" stop="20261211115452 +0100" channel="c33">
+    <title lang="ca">Boscos</title>
+    <sub-title lang="ca">Retalls de Bosc (Els Ports)</sub-title>
+    <desc lang="ca">En Martí Boada recorrerà el massís d'Els Ports per descobrir què són els retalls de bosc i els tipus d'arbres que els formen: el teix, la blada i el boix grèvol, i presentarà l'animal que hi habita: la fagina. En aquesta zona en Salvador Miralles ha reintroduït la cabra de Rasquera i ha recuperat receptes tradicionals amb la carn d'aquesta cabra. La Teresa Pallarès, una antiga cuinera que va deixar el seu restaurant de Barcelona per venir a viure entre les tranquil·les muntanyes dels Ports, mostrarà com fer artesanalment espelmes amb cera d'abella. En Martí presentarà la serp més comuna a Catalunya: laserp d'Esculapi. I Marisa Huguet, experta en tints ecològics, explicarà com d'una planta que es troba als marges dels boscos, la Rubia Peregrina, se'n poden fer tints naturals.</desc>
+    <length units="seconds">1490</length>
+    <episode-num system="onscreen">9</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
