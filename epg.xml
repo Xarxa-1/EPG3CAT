@@ -3,52 +3,11 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261212175732 +0100" stop="20261212192950 +0100" channel="tv3uhd">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">- Aniré on vagis tu</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">5538</length>
-    <episode-num system="onscreen">1</episode-num>
-    <subtitles type="teletext"/>
-  </programme>
-  <programme start="20261212192950 +0100" stop="20261212195205 +0100" channel="tv3uhd">
-    <title lang="ca">Atrapa'm si pots. Els millors moments.</title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="seconds">1335</length>
-    <episode-num system="onscreen">1012</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">CONCURS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261212191516 +0100" stop="20261212192952 +0100" channel="tvi">
-    <title lang="ca">Talent creatiu</title>
-    <sub-title lang="ca">Ramon Mirabet, músic</sub-title>
-    <desc lang="ca">Ramon Mirabet va començar fent de músic de carrer. Ens explica com va superar la por de cantar davant del públic fins a convertir-se en un dels músics més inspiradors del país. Estima el que fa amb bogeria.</desc>
-    <length units="seconds">876</length>
-    <episode-num system="onscreen">11</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261212183000 +0100" stop="20261212200000 +0100" channel="324">
+  <programme start="20261213070000 +0100" stop="20261213093000 +0100" channel="tv3uhd">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">11943</episode-num>
+    <length units="seconds">9000</length>
+    <episode-num system="onscreen">11947</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -57,11 +16,69 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261212200000 +0100" stop="20261212210000 +0100" channel="324">
+  <programme start="20261213093000 +0100" stop="20261213143000 +0100" channel="tv3uhd">
+    <title lang="ca">La Marató de 3Cat</title>
+    <sub-title lang="ca">La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
+    <desc lang="ca">Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.</desc>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">32</episode-num>
+    <category lang="ca">ALTRES</category>
+    <category lang="ca">ESPECIALS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.3cat.cat/multimedia//jpg/6/8/1794311523986.jpg"/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261213070000 +0100" stop="20261213093001 +0100" channel="tvi">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">11944</episode-num>
+    <length units="seconds">9001</length>
+    <episode-num system="onscreen">11947</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261213093001 +0100" stop="20261213143000 +0100" channel="tvi">
+    <title lang="ca">La Marató de 3Cat</title>
+    <sub-title lang="ca">La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
+    <desc lang="ca">Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.</desc>
+    <length units="seconds">17999</length>
+    <episode-num system="onscreen">32</episode-num>
+    <category lang="ca">ALTRES</category>
+    <category lang="ca">ESPECIALS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.3cat.cat/multimedia//jpg/6/8/1794311523986.jpg"/>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261213070000 +0100" stop="20261213100000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">11947</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261213100000 +0100" stop="20261213120000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">11948</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -73,55 +90,56 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261212182624 +0100" stop="20261212202500 +0100" channel="esport3">
-    <title lang="ca">Un dia de partit</title>
-    <sub-title lang="ca">Màlaga-Barça</sub-title>
-    <desc lang="ca">A 'Un dia de partit' arreglem el Barça. O no. A cada partit, sis culers hi diuen la seva. Famosos i anònims. Cadascun a casa seva. Davant del televisor. Tot a base de videotrucades, en format Twitch i en rigorós directe. Ah! I a la mitja part no aturem màquines. Amb els jugadors als vestidors, nosaltres seguim fent bullir l'olla! Només sis culers? Negatiu. Durant el partit van apareixent els Jimmy Jump: els espontanis que demanen saltar a 'Un dia de partit' via WhatsApp.</desc>
-    <length units="seconds">7116</length>
-    <episode-num system="onscreen">266</episode-num>
+  <programme start="20261213082234 +0100" stop="20261213084412 +0100" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="seconds">1298</length>
+    <episode-num system="onscreen">5595</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+  </programme>
+  <programme start="20261213084412 +0100" stop="20261213101317 +0100" channel="esport3">
+    <title lang="ca">Futbol sala</title>
+    <sub-title lang="ca">Palma Futsal-Barça / Primera Divisió / J12</sub-title>
+    <desc lang="ca">Els blaugranes, segons a la classificació, visiten la pista del líder. El conjunt mallorquí ha guanyat els 11 partits que ha disputat.</desc>
+    <length units="seconds">5345</length>
+    <episode-num system="onscreen">489</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/7/1678885232972.jpg"/>
-  </programme>
-  <programme start="20261212202500 +0100" stop="20261212212732 +0100" channel="esport3">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Post Màlaga-Barça / J16</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">3752</length>
-    <episode-num system="onscreen">1816</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261212192609 +0100" stop="20261212193305 +0100" channel="sx3">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Enganxat</sub-title>
-    <desc lang="ca">En Bitzer, que és molt manetes, ha enganxat les ulleres trencades del granger amb cola. En Shaun i companyia s'han quedat de pedra! La cola és màgica! I deu ser molt divertit jugar-hi! T'imagines què són capaces de fer, les nostres amigues, amb un pot de cola? Doncs no t'ho perdis, que avui més d'una s'hi enganxarà les potes!</desc>
-    <length units="seconds">416</length>
-    <episode-num system="onscreen">33</episode-num>
+  <programme start="20261213083854 +0100" stop="20261213085006 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva la collita de blat de moro</sub-title>
+    <desc lang="ca">La Chickaletta es perd en un laberint d'un camp de blat de moro i la Patrulla Peluda l'ha d'anar a rescatar urgentment!</desc>
+    <length units="seconds">672</length>
+    <episode-num system="onscreen">65</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261212193305 +0100" stop="20261212195533 +0100" channel="sx3">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">El cas Nobunaga, 450è aniversari</sub-title>
-    <desc lang="ca">El doctor Agasa i la Lliga de Detectius Júnior se'n van a Gifu convidats per un amic del doctor. Allà visiten els principals monuments de la ciutat. Després de veure un espectacle de superherois, els Nobuna Gaizers, en Mitsuhiko s'adona que s'ha descuidat de demanar-los els autògrafs i hi torna corrents per veure si encara els troba. La resta l'esperen, però en Mitsuhiko no torna. Ell i els Nobuna Gaizers han desaparegut.</desc>
-    <length units="seconds">1348</length>
-    <episode-num system="onscreen">926</episode-num>
+  <programme start="20261213085006 +0100" stop="20261213090039 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla deixa en Marshall sol a casa</sub-title>
+    <desc lang="ca">Mentre els altres cadells van a fer pràctiques de paracaigudisme, en Marshall ha de trobar ell sol uns gatets que s'han perdut. Però té l'ajuda de les motxilles dels altres!</desc>
+    <length units="seconds">633</length>
+    <episode-num system="onscreen">66</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -133,33 +151,35 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261212191555 +0100" stop="20261212194209 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Les Açores. L'energia dels volcans</sub-title>
-    <desc lang="ca">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
-    <length units="seconds">1574</length>
-    <episode-num system="onscreen">33</episode-num>
+  <programme start="20261213082138 +0100" stop="20261213090826 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Millors moments - setmana 18</sub-title>
+    <desc lang="ca">Hem parlat del flotador, de la clau, del pal de golf i de la paella. Quatre objectes que aparentment no tenen cap relació, i és que no la tenen. Per això són 4 capítols separats que us hem deixat aquí juntets perquè els pugueu recordar. També hi trobareu les xerrades amb els qui han vingut a seure al nostre escó: en Dídac Costa, la Maria Jesús Puerta, la Mar Pujol i en David Repullés.</desc>
+    <length units="seconds">2808</length>
+    <episode-num system="onscreen">90</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261212194209 +0100" stop="20261212200754 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">El Santiaguito. Volcans en terra Maia</sub-title>
-    <desc lang="ca">En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, on hi ha un volcà molt jove, de només 90 anys, el Santiaguito. Entre d'altres coses, l'acompanyarem en la seva visita al volcà Santa María, que és l'únic lloc des d'on els científics poden observar el Santiaguito. També visitarem El Palmar, una ciutat destruïda per les colades de fang, i assistirem al llac Atitlan, i acompanyats d'un xaman, a una cerimònia per rebre l'any nou de tradició maia, que duen a terme els seus descendents, els quitxés. </desc>
-    <length units="seconds">1545</length>
-    <episode-num system="onscreen">15</episode-num>
+  <programme start="20261213090826 +0100" stop="20261213095425 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Els mitjons</sub-title>
+    <desc lang="ca">Encetem la segona setmana de 'La Renaixença' parlant sobre els mitjons. Qui no ha perdut un mitjó en el temps que passa entre que te'l treus fins que l'estens després de la rentadora? On han anat a parar tots aquests mitjons? Ho intentem descobrir. Parlem amb en Manel Alías, que no vol que se'l recordi com el corresponsal que va cobrir la guerra de Rússia i Ucraïna. Li hem demanat que ens expliqui com vol que el recordem. Acabem el programa passejant en Crus Baldiri, un gos de Sabadell, per la compra de Manhattan per 24 dòlars.</desc>
+    <length units="seconds">2759</length>
+    <episode-num system="onscreen">6</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
@@ -170,19 +190,6 @@
   <channel id="oca3">
     <display-name>OCA3</display-name>
   </channel>
-  <programme start="20261212183320 +0100" stop="20261212203315 +0100" channel="oca3">
-    <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">- Pàdel Premier Sant Jordi / 2a semifinal masculina</sub-title>
-    <desc lang="ca">Semifinal masculina del torneig barceloní, que posa el punt final al circuit de Premier Padel 2026. </desc>
-    <length units="seconds">7195</length>
-    <episode-num system="onscreen">8190</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/4/1760541482549.jpg"/>
-  </programme>
   <channel id="oca4">
     <display-name>OCA4</display-name>
   </channel>
