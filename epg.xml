@@ -3,89 +3,75 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261213220901 +0100" stop="20261214014421 +0100" channel="tv3uhd">
-    <title lang="ca">La Marató de 3Cat</title>
-    <sub-title lang="ca">La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
-    <desc lang="ca">Aquest any se celebra la 35a edició de La Marató de 3Cat, dedicada a les malalties neurodegeneratives i neuromusculars, un grup heterogeni de patologies que afecten el cervell, el sistema nerviós i la musculatura.Són més de 750 malalties amb afectacions i causes molt diverses, però totes tenen en comú que provoquen una gran discapacitat i dependència.A Catalunya hi ha més de 300.000 persones afectades i l'any 2025 va causar la mort de 31.500 persones.Al llarg del dia, coneixerem testimonis de persones afectades, metges, investigadors i també persones cuidadores, a qui La Marató d'enguany també vol posar una mirada molt especial.La Marató, presentada per Raquel Sans i Miki Núñez, s'emetrà al matí des de la torre de Collserola, a Barcelona, i connectarà per tot el territori amb les diferents activitats que s'organitzen per recaptar fons per a la investigació de les malalties neurodegeneratives i neuromusculars.</desc>
-    <length units="seconds">12920</length>
-    <episode-num system="onscreen">32</episode-num>
-    <category lang="ca">ALTRES</category>
-    <category lang="ca">ESPECIALS</category>
+  <programme start="20261214103834 +0100" stop="20261214135500 +0100" channel="tv3uhd">
+    <title lang="ca">Tot es mou</title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="seconds">11786</length>
+    <episode-num system="onscreen">1869</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">MAGAZINE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia//jpg/6/8/1794311523986.jpg"/>
   </programme>
-  <programme start="20261214014421 +0100" stop="20261214031528 +0100" channel="tv3uhd">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Ho sabia</sub-title>
-    <desc lang="ca">HO SABIA 'Ik wist het'Direcció: Jamel AattacheGuió: Rene MolenaarProducció: Greenfield Film Productions, Brabant FilmsAny: 2022Durada: 95País: Països BaixosMúsica: Pieter Perquin, SliderincFotografia: Christiaan CatsIntèrprets: Sigrid ten Napel, Steef de Bot, Tarikh Janssen, Rob Dekay, Melissa Drost, Javier Guzman, Victoria Koblenko, Loes Luca, Allard Warnas, Toprak YalcinerUna noia obre la seva pròpia floristeria i acaba coneixent l'home dels seus somnis. Està convençuda que és el propietari del camió de menjar, a l'altra banda del carrer, i que han d'estar junts. Però també coneix un altre home que s'ajusta al seu ideal.</desc>
-    <credits>
-      <director>Jamel Aattache</director>
-      <writer>Rene Molenaar</writer>
-      <actor>Sigrid ten Napel</actor>
-      <actor>Steef de Bot</actor>
-      <actor>Tarikh Janssen</actor>
-      <actor>Rob Dekay</actor>
-      <actor>Melissa Drost</actor>
-      <actor>Javier Guzman</actor>
-      <actor>Victoria Koblenko</actor>
-      <actor>Loes Luca</actor>
-      <actor>Allard Warnas</actor>
-      <actor>Toprak YalcinerUna noia obre la seva pròpia floristeria</actor>
-      <actor>acaba coneixent l'home dels seus somnis. Està convençuda que és el propietari del camió de menjar</actor>
-      <actor>a l'altra banda del carrer</actor>
-      <actor>que han d'estar junts. Però també coneix un altre home que s'ajusta al seu ideal.</actor>
-    </credits>
-    <length units="seconds">5467</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/3/1796890070634.jpg"/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261213220901 +0100" stop="20261214014427 +0100" channel="tvi">
-    <title lang="ca">La Marató de 3Cat</title>
-    <sub-title lang="ca">- La Marató de 3Cat 2026 - Malalties neurodegeneratives i neuromusculars</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">12926</length>
-    <episode-num system="onscreen">32</episode-num>
-  </programme>
-  <programme start="20261214014427 +0100" stop="20261214033000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3/24</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">6333</length>
-    <episode-num system="onscreen">7386</episode-num>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261213230000 +0100" stop="20261214003000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">11953</episode-num>
+  <programme start="20261214135500 +0100" stop="20261214143000 +0100" channel="tv3uhd">
+    <title lang="ca">Telenotícies comarques</title>
+    <length units="seconds">2100</length>
+    <episode-num system="onscreen">7095</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"/>
   </programme>
-  <programme start="20261214003000 +0100" stop="20261214010000 +0100" channel="324">
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261214103834 +0100" stop="20261214135500 +0100" channel="tvi">
+    <title lang="ca">Tot es mou</title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="seconds">11786</length>
+    <episode-num system="onscreen">1869</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">MAGAZINE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+  </programme>
+  <programme start="20261214135500 +0100" stop="20261214143000 +0100" channel="tvi">
+    <title lang="ca">Telenotícies comarques</title>
+    <length units="seconds">2100</length>
+    <episode-num system="onscreen">7095</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"/>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261214103000 +0100" stop="20261214120000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">11954</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11956</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261214120000 +0100" stop="20261214135500 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">6900</length>
+    <episode-num system="onscreen">11957</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -96,25 +82,11 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261213225655 +0100" stop="20261214003308 +0100" channel="esport3">
+  <programme start="20261214111259 +0100" stop="20261214125700 +0100" channel="esport3">
     <title lang="ca">Gol a gol</title>
     <sub-title lang="ca">Anàlisi de la jornada / J16 / Diumenge</sub-title>
     <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">5773</length>
-    <episode-num system="onscreen">1818</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
-  </programme>
-  <programme start="20261214003308 +0100" stop="20261214023343 +0100" channel="esport3">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Anàlisi de la jornada / J16 / Diumenge</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">7235</length>
+    <length units="seconds">6241</length>
     <episode-num system="onscreen">1818</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">MAGAZINE</category>
@@ -125,15 +97,28 @@
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
   </programme>
+  <programme start="20261214125700 +0100" stop="20261214140153 +0100" channel="esport3">
+    <title lang="ca">Esport Club</title>
+    <desc lang="ca">En Jordi Sanuy i Víctor Patsi us expliquen l'última hora esportiva i l'analitzen amb el seu equip de col·laboradors. El programa és molt actiu a les xarxes socials. L''Esport Club' té presència a Twitter, a Facebook i a Instagram. L'espai dirigeix moltes accions de participació amb l'audiència a través de les xarxes socials.</desc>
+    <length units="seconds">3893</length>
+    <episode-num system="onscreen">3304</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"/>
+  </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261213235959 +0100" stop="20261214001018 +0100" channel="sx3">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">El buguiman</sub-title>
-    <desc lang="ca">Falta poc perquè la Felicity participi a la final del Concurs de Ball de Mitelàndia, però està molt nerviosa i no pot dormir com cal. A més, en somnis se li apareix un ésser misteriós que la ridiculitza dalt de l'escenari en plena actuació.</desc>
-    <length units="seconds">619</length>
-    <episode-num system="onscreen">33</episode-num>
+  <programme start="20261214113451 +0100" stop="20261214114551 +0100" channel="sx3">
+    <title lang="ca">Els barrufets (3D)</title>
+    <sub-title lang="ca">El barrufet que va perdre l'ombra</sub-title>
+    <desc lang="ca">El Periodista està fent un reportatge fotogràfic al Forçut i, quan se li acaba el flaix, agafa unes pólvores del laboratori del Gran Barrufet per carregar-lo. Però s'equivoca de pot i el flaix provoca que l'ombra del Forçut cobri vida pròpia i s'independitzi. L'ombra està cansada de fer sempre exercici i vol provar coses noves. Però viure separats pot tenir conseqüències nefastes tant per a l'ombra com per al Forçut.</desc>
+    <length units="seconds">660</length>
+    <episode-num system="onscreen">100</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -142,12 +127,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261214001018 +0100" stop="20261214002036 +0100" channel="sx3">
-    <title lang="ca">La gateta Arc iris papallona unicorn</title>
-    <sub-title lang="ca">El monstre de la sopa</sub-title>
-    <desc lang="ca">El Miguel participa al Concurs de Sopes de Mitelàndia i està ben decidit a guanyar-lo. La Felicity el vol ajudar a endur-se el gran premi i li busca un ingredient molt especial: unes mongetes màgiques que tenen, però, un greu efecte secundari.</desc>
-    <length units="seconds">618</length>
-    <episode-num system="onscreen">34</episode-num>
+  <programme start="20261214114551 +0100" stop="20261214115735 +0100" channel="sx3">
+    <title lang="ca">Els barrufets (3D)</title>
+    <sub-title lang="ca">La Lucrècia confisca el poder</sub-title>
+    <desc lang="ca">El Gargamel captura la Barrutempesta i el Gran Barrufet i encanta la nina de la Rowena, la Lucrècia, perquè els faci d'implacable carcellera. Però la Lucrècia té massa poder i converteix en nina de drap tot aquell que no acata les seves ordres. A canvi de la llibertat, el Gran Barrufet s'alia amb el Gargamel per aconseguir les pólvores màgiques i el llibre que necessita el bruixot per revertir l'encanteri.</desc>
+    <length units="seconds">704</length>
+    <episode-num system="onscreen">101</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -159,12 +144,12 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261213235815 +0100" stop="20261214002258 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Mèxic. Els secrets del Popocatépetl</sub-title>
-    <desc lang="ca">A setanta quilòmetres de la Ciutat de Mèxic, el misteriós Popocatépetl, 'la muntanya que fumeja' en nàhuatl, ha afaiçonat la història de les persones i encara en forja el destí. Avui, el perill d'erupció és alt i l'amenaça plana sobre els habitants de la gran conurbació. Tant si es recolzen en la ciència com en les tradicions ancestrals, els mexicans no tenen més remei que interpretar-ne els missatges, siguin més bons o més dolents.</desc>
-    <length units="seconds">1483</length>
-    <episode-num system="onscreen">27</episode-num>
+  <programme start="20261214112808 +0100" stop="20261214115444 +0100" channel="c33">
+    <title lang="ca">Boscos</title>
+    <sub-title lang="ca">Oliverars (Delta de l'Ebre)</sub-title>
+    <desc lang="ca">A les Terres de l'Ebre el productor d'oli Lluís Porta, ens guiarà per les extensions d'oliveres més importants de Catalunya. Coneixerem en Mariano Cebolla, un fotògraf especialista en natura, que ensenyarà quins són els millors angles per immortalitzar oliveres mil·lenàries. Descobrirem un habitant comú d'aquesta zona: el teixó. Antonio Altés, un dels últims recol·lectors de palma de la zona, recollirà branques de margalló i veurem en quins objectes les converteixen les artesanes locals, com l'Asunción Cardona.</desc>
+    <length units="seconds">1596</length>
+    <episode-num system="onscreen">11</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
@@ -173,14 +158,14 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261214002258 +0100" stop="20261214004754 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Martinica. A l'ombra del mont Pelée</sub-title>
-    <desc lang="ca">Al cor del Carib, a Martinica, els homes conviuen amb un dels nombrosos volcans actius de les Petites Antilles. El 1902, una erupció del mont Pelée va provocar el desastre volcànic més mortífer del segle XX. En pocs minuts, l'erupció va causar prop de 30.000 morts. Els habitants dels pobles que hi ha al peu del volcà tenen molt present el que va passar i són conscients dels perills que els amenacen, per això fan tot el possible perquè les noves generacions no hagin de viure el trauma que va marcar el passat recent de l'illa.Página 1 de 1</desc>
-    <length units="seconds">1496</length>
-    <episode-num system="onscreen">28</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261214115444 +0100" stop="20261214122922 +0100" channel="c33">
+    <title lang="ca">QuèQui</title>
+    <sub-title lang="ca">Merda d'Humanitat</sub-title>
+    <desc lang="ca">El caganer, fer cagar el tió, estar cagat de por, enviar algú a cagar... els catalans ens encanta l'escatologia. Transplantament de caca, banc de caques, anàlisis forenses a través de la caca, seguiment d'espècies amenaçades estudiant els seus excrements, reconstruccions ambientals a partir dels excrements fòssils dels dinosaures... La ciència de l'escatologia mereix ser treta més enllà del lavabo.</desc>
+    <length units="seconds">2078</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
