@@ -3,77 +3,83 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261215080004 +0100" stop="20261215103000 +0100" channel="tv3uhd">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">8996</length>
-    <episode-num system="onscreen">4733</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261216040000 +0100" stop="20261216050004 +0100" channel="tv3uhd">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">David Giorcelli</sub-title>
+    <desc lang="ca">Amb un estil enèrgic i desenfadat, Giorcelli repassa el seu repertori, que evoca l'ambient dels Honky Tonks i Barrelhouse a l'Amèrica dels anys 50. Avui ens presenta una formació molt original, amb Llorenç Barceló a l'orgue Hammond; Jordi Llaurens a la guitarra, veu i harmònica; Reginal Vilardell a la bateria i la presència de la seductora Ster Wax.</desc>
+    <length units="seconds">3604</length>
+    <episode-num system="onscreen">17</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
     <rating>
-      <value>TOTS ELS PÚBLICS</value>
+      <value>PÚBLIC ADULT</value>
     </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
+    <previously-shown/>
   </programme>
-  <programme start="20261215103000 +0100" stop="20261215135500 +0100" channel="tv3uhd">
-    <title lang="ca">Tot es mou</title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="seconds">12300</length>
-    <episode-num system="onscreen">1870</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">MAGAZINE</category>
+  <programme start="20261216050004 +0100" stop="20261216060000 +0100" channel="tv3uhd">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Clara Luna</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
+    <length units="seconds">3596</length>
+    <episode-num system="onscreen">15</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261215080004 +0100" stop="20261215103012 +0100" channel="tvi">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9008</length>
-    <episode-num system="onscreen">4733</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261216040000 +0100" stop="20261216050004 +0100" channel="tvi">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">David Giorcelli</sub-title>
+    <desc lang="ca">Amb un estil enèrgic i desenfadat, Giorcelli repassa el seu repertori, que evoca l'ambient dels Honky Tonks i Barrelhouse a l'Amèrica dels anys 50. Avui ens presenta una formació molt original, amb Llorenç Barceló a l'orgue Hammond; Jordi Llaurens a la guitarra, veu i harmònica; Reginal Vilardell a la bateria i la presència de la seductora Ster Wax.</desc>
+    <length units="seconds">3604</length>
+    <episode-num system="onscreen">17</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
     <rating>
-      <value>TOTS ELS PÚBLICS</value>
+      <value>PÚBLIC ADULT</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
+    <previously-shown/>
   </programme>
-  <programme start="20261215103012 +0100" stop="20261215135542 +0100" channel="tvi">
-    <title lang="ca">Tot es mou</title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="seconds">12330</length>
-    <episode-num system="onscreen">1870</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">MAGAZINE</category>
+  <programme start="20261216050004 +0100" stop="20261216055940 +0100" channel="tvi">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Clara Luna</sub-title>
+    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
+    <length units="seconds">3576</length>
+    <episode-num system="onscreen">15</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261215080000 +0100" stop="20261215103000 +0100" channel="324">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">4733</episode-num>
+  <programme start="20261216010000 +0100" stop="20261216060000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">11972</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261215103000 +0100" stop="20261215123000 +0100" channel="324">
+  <programme start="20261216060000 +0100" stop="20261216080000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="seconds">7200</length>
-    <episode-num system="onscreen">11965</episode-num>
+    <episode-num system="onscreen">11973</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -85,43 +91,42 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261215084654 +0100" stop="20261215092547 +0100" channel="esport3">
-    <title lang="ca">Aire Lliure</title>
-    <sub-title lang="ca">Ramon Mirabet</sub-title>
-    <desc lang="ca">Núria Picas portarà el cantant Ramon Mirabet a fer un bivac sota les estrelles en un dels cims de la vall de Núria, compartint l'experiència amb dos convidats més que es dediquen a ajudar gent sense sostre i joves amb un alt risc d'exclusió social. Ramon Mirabet va començar la seva carrera cantant al carrer i avui farà el mateix en acabar el programa 'Aire lliure'. </desc>
-    <length units="seconds">2333</length>
-    <episode-num system="onscreen">29</episode-num>
+  <programme start="20261216032906 +0100" stop="20261216052545 +0100" channel="esport3">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Kids&amp;Us Manresa-Bahçesehir / Eurocup / J10</sub-title>
+    <desc lang="ca">Els del Bages, 5 victòries i 4 derrotes, afronten el repte de jugar contra el líder del grup. Els turcs, 8 victòries i 1 derrota, es van imposar en el precedent d'Istanbul per 100 a 88.</desc>
+    <length units="seconds">6999</length>
+    <episode-num system="onscreen">105</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">REPORTATGES</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"/>
   </programme>
-  <programme start="20261215092547 +0100" stop="20261215100105 +0100" channel="esport3">
-    <title lang="ca">Aire Lliure</title>
-    <sub-title lang="ca">Laia Sanz</sub-title>
-    <desc lang="ca">La pilot catalana més guardonada de la història dels esports de motor a Catalunya, Laia Sanz, serà la convidada del quart capítol d''Aire lliure'. La Laia i la Núria, molt ben acompanyades per David Palmada, 'Pelut', escalaran una de les parets del Salt del Molí Bernat als cingles de Tavertet, a la comarca d'Osona, i hi dormiran durant tota una nit.</desc>
-    <length units="seconds">2118</length>
-    <episode-num system="onscreen">30</episode-num>
+  <programme start="20261216052545 +0100" stop="20261216060524 +0100" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="seconds">2379</length>
+    <episode-num system="onscreen">5598</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">REPORTATGES</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261215084909 +0100" stop="20261215085916 +0100" channel="sx3">
-    <title lang="ca">El Mic i els seus amics</title>
-    <sub-title lang="ca">Les taronges del camí de Nadal</sub-title>
-    <desc lang="ca">'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
-    <length units="seconds">607</length>
-    <episode-num system="onscreen">456</episode-num>
+  <programme start="20261216042646 +0100" stop="20261216043816 +0100" channel="sx3">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">En família</sub-title>
+    <desc lang="ca">En Pico té ganes d'anar-se a banyar, però les seves mares volen descansar sota un arbre. Al mateix temps, la Guineta es vol quedar al llit sense fer res, però l'Edmond ha organitzat una sortida per anar collir castanyes amb els bessons. La solució és molt fàcil: la Guineta passarà el dia amb les mares d'en Pico, i en Pico se n'anirà d'excursió amb els teixons. I tots contents!</desc>
+    <length units="seconds">690</length>
+    <episode-num system="onscreen">14</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -130,12 +135,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261215085916 +0100" stop="20261215090945 +0100" channel="sx3">
-    <title lang="ca">El Mic i els seus amics</title>
-    <sub-title lang="ca">El Mic prepara Nadal</sub-title>
-    <desc lang="ca">Els preparatius per celebrar els dies de Nadal a casa poden convertir-se en un seguit d'activitats familiars entretingudes i entranyables per a grans i petits. Fer garlandes, recollir pedres i pintar-les, dibuixar coses per penjar a l'arbre, preparar el pessebre, cuinar menjar especial... Són només algunes de les moltes coses que es poden fer amb l'ajuda de nens i nenes, tot compartint uns dies bonics en família.</desc>
-    <length units="seconds">629</length>
-    <episode-num system="onscreen">602</episode-num>
+  <programme start="20261216043816 +0100" stop="20261216044946 +0100" channel="sx3">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">El papa o la Castina</sub-title>
+    <desc lang="ca">El vent s'ha emportat el dibuix que la Castina li havia fet al seu pare pel seu aniversari. La Guineta s'ofereix a recuperar-lo, però la Castina no creu que tingui temps d'anar-lo a buscar, perquè avui ve en Basile, el pare de la petita guineu. Però la Guineta, que és tossuda com ella sola, està convençuda que ho podrà fer tot. I llavors entren en escena en Gatmoix i en Gatmoll.</desc>
+    <length units="seconds">690</length>
+    <episode-num system="onscreen">15</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -147,33 +152,35 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261215081756 +0100" stop="20261215091059 +0100" channel="c33">
-    <title lang="ca">Katalonski</title>
-    <sub-title lang="ca">Madrid</sub-title>
-    <desc lang="ca">El Halldor arriba a Madrid i ho fa en tren, on coneixerà l'hoste Arturo Rodríguez, que li ensenyarà el seu ofici; escoltarà la bonica història d'Alejandro Molina, que ha après ara el català en homenatge a la seva mare, que va morir fa uns quants anys; amb ell farà pilates, assistirà a una classe de català a Blanquerna i acabarà al seu barri, Carabanchel, menjant els típics entresijos amb el seu pare, un militar retirat; aprendrà a fer ioga polonesa i tastarà el menjar polonès amb Klaudia Matysiak; el Halldor ensenyarà com Silvia Nuere i els seus companys, vestits amb una samarreta amb els pronoms febles, aprenen català assajant una obra de teatre; acompanyarà a un càsting l'actor Adrián Expósito i, a la nit, anirà amb ell a dues estrenes de pel·lícules, en què aprendrà a posar per a un 'photocall'.</desc>
-    <length units="seconds">3183</length>
-    <episode-num system="onscreen">18</episode-num>
+  <programme start="20261216041152 +0100" stop="20261216045902 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">La medalla</sub-title>
+    <desc lang="ca">Els esportistes, quan guanyen medalles, molt sovint es fan fotos mossegant-les. Sabeu que això es va començar a fer amb l'objectiu de comprovar si la medalla era d'or real? Si quan la mossegues és tova, vol dir que és or verdader. Heu de saber que no són d'or, només n'estan recobertes. Dediquem aquest capítol a la medalla. Ens visita l'Anna Barrachina, amb qui repassem la seva carrera com a actriu i els seus personatges més recordats. A 'Històries per passejar el gos' sortim amb la Neula pel descobriment del tresor de Hoxne, el 1992.</desc>
+    <length units="seconds">2830</length>
+    <episode-num system="onscreen">71</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">Docu-Entreteniment</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261215091059 +0100" stop="20261215093716 +0100" channel="c33">
-    <title lang="ca">Viure als Pirineus</title>
-    <sub-title lang="ca">Una enòloga dels Pirineus (Tardor - Hivern)</sub-title>
-    <desc lang="ca">Fa fred i la tramuntana bufa de valent al cap de Creus, però això no espanta Anna Espelt, que aprofita l'hivern per promocionar els vins que elabora i la terra que els produeix. Aquest hivern, l'Anna ha de prendre una decisió molt important: com a empresària, pot elaborar tota la producció de vins ecològicament? El primer pas, però, és explicar-ho i convèncer la seva família aprofitant una petita festa insòlita a la vora del mar. Finalment, l'Anna ha preferit gaudir del mar i deixar per a més endavant oficialitzar el pas al cent per cent ecològic. Mentrestant, és al celler on l'Anna i el seu equip calibren el que comportaria passar la totalitat del cultiu de la vinya i l'elaboració de vins a ecològic. Malgrat les dificultats seria una decisió en harmonia amb el que ella creu, i l'Anna demana consell i complicitat a altres membres de la família.La sensibilitat per la terra de l'Anna la porta al peu de les vinyes per prendre la decisió més important de la seva vida com a empresària.</desc>
-    <length units="seconds">1577</length>
-    <episode-num system="onscreen">23</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261216045902 +0100" stop="20261216051945 +0100" channel="c33">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Félix Rossy Sextet</sub-title>
+    <desc lang="ca">Fill del reconegut bateria, pianista i vibrafonista Jorge Rossy, Félix Rossy va créixer en un ambient familiar molt musical. Així, amb 8 anys va enregistrar el seu primer disc de jazz i amb 17 el seu primer disc com a líder d'una formació. A banda d'haver-se forjat com a destacat trompetista en nombrosos locals de Nova York, Espanya, Itàlia, Suïssa o Alemanya. El projecte que capitaneja sota el seu nom, Félix Rossy Sextet, és una agrupació de músics i amics que destaca per la seva expressiva i versàtil musicalitat.  Félix Rossy - trompeta Ben Solomon - saxo tenor Tomeu Garcías - trombó Miguel Ángel García 'Wiwi' - piano Ben Tiberio - contrabaix Andreu Pitarch - bateria  'Florissant' 'Generalife' 'Godzilla theme'  Localització: Sala Jamboree, Barcelona Dia: 16 de maig del 2024 </desc>
+    <length units="seconds">1243</length>
+    <episode-num system="onscreen">22</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
