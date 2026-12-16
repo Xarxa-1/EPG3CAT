@@ -3,83 +3,80 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261216040000 +0100" stop="20261216050004 +0100" channel="tv3uhd">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">David Giorcelli</sub-title>
-    <desc lang="ca">Amb un estil enèrgic i desenfadat, Giorcelli repassa el seu repertori, que evoca l'ambient dels Honky Tonks i Barrelhouse a l'Amèrica dels anys 50. Avui ens presenta una formació molt original, amb Llorenç Barceló a l'orgue Hammond; Jordi Llaurens a la guitarra, veu i harmònica; Reginal Vilardell a la bateria i la presència de la seductora Ster Wax.</desc>
-    <length units="seconds">3604</length>
-    <episode-num system="onscreen">17</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>PÚBLIC ADULT</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <programme start="20261216050004 +0100" stop="20261216060000 +0100" channel="tv3uhd">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Clara Luna</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
-    <length units="seconds">3596</length>
-    <episode-num system="onscreen">15</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">JAZZ</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261216040000 +0100" stop="20261216050004 +0100" channel="tvi">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">David Giorcelli</sub-title>
-    <desc lang="ca">Amb un estil enèrgic i desenfadat, Giorcelli repassa el seu repertori, que evoca l'ambient dels Honky Tonks i Barrelhouse a l'Amèrica dels anys 50. Avui ens presenta una formació molt original, amb Llorenç Barceló a l'orgue Hammond; Jordi Llaurens a la guitarra, veu i harmònica; Reginal Vilardell a la bateria i la presència de la seductora Ster Wax.</desc>
-    <length units="seconds">3604</length>
-    <episode-num system="onscreen">17</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>PÚBLIC ADULT</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <programme start="20261216050004 +0100" stop="20261216055940 +0100" channel="tvi">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Clara Luna</sub-title>
-    <desc lang="ca">Durant el segle XX el jazz s'ha convertit en un llenguatge musical universal. Gèneres com el be bop, el blues o el swing han trencat fronteres geogràfiques i racials per esdevenir una música popular, que músics d'arreu del món han adaptat a la seva manera de fer. Jazz a l'estudi és un programa de seixanta minuts de durada dedicat al gènere musical jazzístic per on passen músics arrelats a Catalunya. Des d'aquest espai es proposa fer un cop d'ull al panorama del jazz i les seves variants al nostre país.I ho fa d'una manera diferent, perquè el programa ofereix la possibilitat de veure els artistes en un dels seus àmbits naturals: l'estudi de gravació on s'enregistren les sessions, com una instantània sonora, i on es couen les millors receptes musicals del jazz a Catalunya. </desc>
-    <length units="seconds">3576</length>
-    <episode-num system="onscreen">15</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">JAZZ</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261216010000 +0100" stop="20261216060000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">11972</episode-num>
+  <programme start="20261216143000 +0100" stop="20261216153009 +0100" channel="tv3uhd">
+    <title lang="ca">Telenotícies migdia</title>
+    <length units="seconds">3609</length>
+    <episode-num system="onscreen">7421</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
   </programme>
-  <programme start="20261216060000 +0100" stop="20261216080000 +0100" channel="324">
+  <programme start="20261216153009 +0100" stop="20261216155154 +0100" channel="tv3uhd">
+    <title lang="ca">Cuines</title>
+    <sub-title lang="ca">Espaguetis amb llagostins i fonoll</sub-title>
+    <desc lang="ca">Avui, Marc Ribas ens proposa un plat absolutament guanyador. Aquests espaguetis de pasta fresca, acompanyats de llagostins i una salsa de fonoll i ametlles torrades són un èxit rotund. Un èxit en temps de preparació, en senzillesa i, sobretot, en sabor! Un plat de festa brutal!</desc>
+    <length units="seconds">1305</length>
+    <episode-num system="onscreen">2505</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">CUINA</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261216143000 +0100" stop="20261216153009 +0100" channel="tvi">
+    <title lang="ca">Telenotícies migdia</title>
+    <length units="seconds">3609</length>
+    <episode-num system="onscreen">7421</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
+  </programme>
+  <programme start="20261216153009 +0100" stop="20261216155154 +0100" channel="tvi">
+    <title lang="ca">Cuines</title>
+    <sub-title lang="ca">Espaguetis amb llagostins i fonoll</sub-title>
+    <desc lang="ca">Avui, Marc Ribas ens proposa un plat absolutament guanyador. Aquests espaguetis de pasta fresca, acompanyats de llagostins i una salsa de fonoll i ametlles torrades són un èxit rotund. Un èxit en temps de preparació, en senzillesa i, sobretot, en sabor! Un plat de festa brutal!</desc>
+    <length units="seconds">1305</length>
+    <episode-num system="onscreen">2505</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">CUINA</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/5/1653464509252.jpg"/>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261216153000 +0100" stop="20261216160000 +0100" channel="324">
+    <title lang="ca">3CatInfo en aranès</title>
+    <desc lang="ca">Informatiu de continguts generalistes en llengua aranesa, presentat per Ares Riu, en emissió per a tot Catalunya.</desc>
+    <length units="seconds">1800</length>
+    <episode-num system="onscreen">2602</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/png/5/8/1758125433085.png"/>
+  </programme>
+  <programme start="20261216160000 +0100" stop="20261216170000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">11973</episode-num>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">11976</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -91,60 +88,61 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261216032906 +0100" stop="20261216052545 +0100" channel="esport3">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">Kids&amp;Us Manresa-Bahçesehir / Eurocup / J10</sub-title>
-    <desc lang="ca">Els del Bages, 5 victòries i 4 derrotes, afronten el repte de jugar contra el líder del grup. Els turcs, 8 victòries i 1 derrota, es van imposar en el precedent d'Istanbul per 100 a 88.</desc>
-    <length units="seconds">6999</length>
-    <episode-num system="onscreen">105</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261216152950 +0100" stop="20261216155515 +0100" channel="esport3">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Nàpols. Un volcà en pot amagar un altre</sub-title>
+    <desc lang="ca">En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Nàpols, a Itàlia. Entre d'altres coses, l'acompanyarem en la seva visita al Vesuvi, que, en realitat, no és l'autèntic culpable de la destrucció de Pompeia, Stabia i Herculà, veurem les explicacions de vulcanòlegs sobre els núvols roents i visitarem els Camps Flegreus i la Solfatara, per conèixer de prop el fenomen del bradisisme, que l'any 1970 va obligar a l'evacuació i l'abandó de tot un barri de Pozzuoli.</desc>
+    <length units="seconds">1525</length>
+    <episode-num system="onscreen">9</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/6/1759922947765.jpg"/>
-  </programme>
-  <programme start="20261216052545 +0100" stop="20261216060524 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">2379</length>
-    <episode-num system="onscreen">5598</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
-  </programme>
-  <channel id="sx3">
-    <display-name>SX3</display-name>
-  </channel>
-  <programme start="20261216042646 +0100" stop="20261216043816 +0100" channel="sx3">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">En família</sub-title>
-    <desc lang="ca">En Pico té ganes d'anar-se a banyar, però les seves mares volen descansar sota un arbre. Al mateix temps, la Guineta es vol quedar al llit sense fer res, però l'Edmond ha organitzat una sortida per anar collir castanyes amb els bessons. La solució és molt fàcil: la Guineta passarà el dia amb les mares d'en Pico, i en Pico se n'anirà d'excursió amb els teixons. I tots contents!</desc>
-    <length units="seconds">690</length>
-    <episode-num system="onscreen">14</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
-    <rating>
-      <value>INFANTIL</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261216043816 +0100" stop="20261216044946 +0100" channel="sx3">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">El papa o la Castina</sub-title>
-    <desc lang="ca">El vent s'ha emportat el dibuix que la Castina li havia fet al seu pare pel seu aniversari. La Guineta s'ofereix a recuperar-lo, però la Castina no creu que tingui temps d'anar-lo a buscar, perquè avui ve en Basile, el pare de la petita guineu. Però la Guineta, que és tossuda com ella sola, està convençuda que ho podrà fer tot. I llavors entren en escena en Gatmoix i en Gatmoll.</desc>
-    <length units="seconds">690</length>
-    <episode-num system="onscreen">15</episode-num>
+  <programme start="20261216155515 +0100" stop="20261216162003 +0100" channel="esport3">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Les illes Eòlies. De l'infern al paradís</sub-title>
+    <desc lang="ca">En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Itàlia, a les illes Eòlies. Entre d'altres coses, l'acompanyarem en la seva visita a Stromboli, on hi ha el volcà del mateix nom, amb la famosa Sciara del Fuoco, i on es manté viu el record de la famosa pel·lícula que hi van rodar Ingrid Bergman i Roberto Rossellini. També l'acompanyarem a l'illa de Lipari, on hi ha el volcà Vulcano i on veurem com es va explotar durant molt de temps la pedra tosca del Monte Pelato i el sofre del Vulcano en unes condicions molt dramàtiques. </desc>
+    <length units="seconds">1488</length>
+    <episode-num system="onscreen">10</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+  </programme>
+  <channel id="sx3">
+    <display-name>SX3</display-name>
+  </channel>
+  <programme start="20261216153433 +0100" stop="20261216155504 +0100" channel="sx3">
+    <title lang="ca">Bola de drac</title>
+    <sub-title lang="ca">Cap al gran Torneig Mundial d'Arts Marcials</sub-title>
+    <desc lang="ca">Han passat tres anys des que el Follet Tortuga va enviar en Son Goku a aprendre del mestre més gran que hi pot haver: la vida. Aviat comença el 22è Torneig Mundial d'Arts Marcials, però el nostre heroi encara ha d'aprendre una lliçó molt important sobre la traïció amb en Konkixi, un noi amb un secret que podria fer que en Goku no arribés a temps al gran torneig.</desc>
+    <length units="seconds">1231</length>
+    <episode-num system="onscreen">83</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
-      <value>INFANTIL</value>
+      <value>JUVENIL</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+  </programme>
+  <programme start="20261216155504 +0100" stop="20261216161806 +0100" channel="sx3">
+    <title lang="ca">Bola de drac</title>
+    <sub-title lang="ca">Bulma i Son Goku</sub-title>
+    <desc lang="ca">Presentació d'en Son Goku, protagonista de les sèries Bola de drac, Bola de drac Z i Bola de drac GT. En Son Goku és un nen normal i corrent que viu al peu del pic de Paozu. No té ni idea que la seva vida experimentarà un canvi radical en qüestió de poques hores. Quan es disposa a cruspir-se el dinar, que consisteix en un enorme peix, topa amb la Bulma, una noia que busca Boles de Drac i que ja n'ha trobat tres. A part del seu avi, que ja és mort, en Son Goku no havia vist mai cap altra persona i, per a ell, la Bulma és com un extraterrestre. La Bulma li explica que és una noia i que l'ha de tractar amb respecte. Tot anant cap a la cabana d'en Son Goku, la Bulma descobreix que en Son Goku té una Bola de Drac. En Son Goku li explica que era del seu avi, i que és l'últim record que en té. La Bulma explica a en Son Goku que, quan totes set boles de drac estiguin juntes, al seu posseïdor se li concedirà el compliment d'un desig. Vol que en Son Goku li doni la seva, però ell s'hi nega, ja que és una de les poques coses que li va deixar el seu avi. Però la Bulma, almenys, convenç en Son Goku que l'acompanyi en la recerca, amb la promesa que s'ho passaran molt bé. La Bulma crea una moto amb una càpsula. En Son Goku es queda de pedra. Ja en ruta, la Bulma decideix aturar-se a fer un riu. En Son Goku, de sobte, sent un xiscle i es pensa que la Bulma s'ha pessigat la 'coseta' amb la cremallera. Sí, tots sabem que les nenes no en tenen, però en Son Goku, per raons que descobrirem més endavant, es pensa que a la Terra només hi ha nens. El que passa, en realitat, és que Bulma ha estat capturada per un pterànodon. En Son Goku llança un atac amb la moto, colpeja l'ocellot prehistòric amb el seu bastó màgic, i aconsegueix salvar la Bulma. Aquesta, que ja no pot més, es fa pipí a les faldilles i en Son Goku es trenca de riure. </desc>
+    <length units="seconds">1382</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+    <rating>
+      <value>JUVENIL</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
@@ -152,12 +150,12 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261216041152 +0100" stop="20261216045902 +0100" channel="c33">
+  <programme start="20261216151745 +0100" stop="20261216160350 +0100" channel="c33">
     <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">La medalla</sub-title>
-    <desc lang="ca">Els esportistes, quan guanyen medalles, molt sovint es fan fotos mossegant-les. Sabeu que això es va començar a fer amb l'objectiu de comprovar si la medalla era d'or real? Si quan la mossegues és tova, vol dir que és or verdader. Heu de saber que no són d'or, només n'estan recobertes. Dediquem aquest capítol a la medalla. Ens visita l'Anna Barrachina, amb qui repassem la seva carrera com a actriu i els seus personatges més recordats. A 'Històries per passejar el gos' sortim amb la Neula pel descobriment del tresor de Hoxne, el 1992.</desc>
-    <length units="seconds">2830</length>
-    <episode-num system="onscreen">71</episode-num>
+    <sub-title lang="ca">La videoconsola</sub-title>
+    <desc lang="ca">Siguis de la generació que siguis, tots hem tingut una videoconsola a les mans. Ara, potser la discussió vindria en el moment en què s'hagi de decidir quina és la millor videoconsola de tots els temps. Estigueu alerta, perquè els catalans vam tenir un pes important a la primera videoconsola europea. Li dediquem el capítol. Rebem la visita d'en Piti Español. És guionista, i tothom es podria creure que ha escrit un guió sobre la seva vida, perquè és ben bé una pel·lícula. A 'Històries per passejar el gos', anem amb l'Alfy per la Venècia del 1666.</desc>
+    <length units="seconds">2765</length>
+    <episode-num system="onscreen">137</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">ALTRES</category>
     <rating>
@@ -167,20 +165,19 @@
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261216045902 +0100" stop="20261216051945 +0100" channel="c33">
-    <title lang="ca">Les Feres</title>
-    <sub-title lang="ca">Félix Rossy Sextet</sub-title>
-    <desc lang="ca">Fill del reconegut bateria, pianista i vibrafonista Jorge Rossy, Félix Rossy va créixer en un ambient familiar molt musical. Així, amb 8 anys va enregistrar el seu primer disc de jazz i amb 17 el seu primer disc com a líder d'una formació. A banda d'haver-se forjat com a destacat trompetista en nombrosos locals de Nova York, Espanya, Itàlia, Suïssa o Alemanya. El projecte que capitaneja sota el seu nom, Félix Rossy Sextet, és una agrupació de músics i amics que destaca per la seva expressiva i versàtil musicalitat.  Félix Rossy - trompeta Ben Solomon - saxo tenor Tomeu Garcías - trombó Miguel Ángel García 'Wiwi' - piano Ben Tiberio - contrabaix Andreu Pitarch - bateria  'Florissant' 'Generalife' 'Godzilla theme'  Localització: Sala Jamboree, Barcelona Dia: 16 de maig del 2024 </desc>
-    <length units="seconds">1243</length>
-    <episode-num system="onscreen">22</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261216160350 +0100" stop="20261216163333 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">Som els bacteris que mengem</sub-title>
+    <desc lang="ca">Els aliments probiòtics, com el iogurt, poblen els intestins de bacteris que possibiliten la digestió i estimulen el sistema immunitari. Visitem els laboratoris on els seleccionen com a aliments funcionals i com a factors terapèutics.De bacteris intestinals en tenim tants milions que arriben a pesar fins a un quilo i mig, com el fetge d'un adult. I ens donen un 10% de l'energia que necessitem per viure. Alguns científics l'han batejat com l'òrgan invisible. S'alimenten de la fibra que contenen la verdura, els cereals, la fruita seca o el llegum. Un reportatge de: Georgina Pujol i Lluís de BaldomeroHi participen el cap del Servei de Gastroenterologia, Hepatologia i Nutrició Pediàtrica de l'Hospital Sant Joan de Déu, Vicente Varea; Jordi Cuñé, cap d'investigació de Microbiologia d'AB-Biòtics; José Antonio Moreno, responsable d'investigació bàsica dels Laboratoris Ordesa; Carme Vidal, catedràtica de Nutrició i Bromatologia del campus de l'Alimentació de Torribera de la Universitat de Barcelona; Montserrat Andreu, investigadora de bacteris làctics del centre d'I+D de Danone Barcelona, i Hugo Fernández, veterinari en cap del Zoo de Barcelona.</desc>
+    <length units="seconds">1783</length>
+    <episode-num system="onscreen">208</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
@@ -191,6 +188,17 @@
   <channel id="oca3">
     <display-name>OCA3</display-name>
   </channel>
+  <programme start="20261216085412 +0100" stop="20261216185412 +0100" channel="oca3">
+    <title lang="ca">Capella ardent del president Maragall</title>
+    <length units="seconds">36000</length>
+    <episode-num system="onscreen">4262</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">RETRANSMISSIONS ACTUALITAT</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/5/1797359899553.jpg"/>
+  </programme>
   <channel id="oca4">
     <display-name>OCA4</display-name>
   </channel>
