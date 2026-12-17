@@ -3,139 +3,136 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261217201505 +0100" stop="20261217210000 +0100" channel="tv3uhd">
-    <title lang="ca">Està passant</title>
-    <desc lang="ca">La Núria i el Jair parlen del comiat a Pasqual Maragall. L'Òscar Dalmau ens parla de ciència i l'Oye Sherman ens porta coses meravelloses de la televisió.</desc>
-    <length units="seconds">2695</length>
-    <episode-num system="onscreen">1873</episode-num>
+  <programme start="20261217235042 +0100" stop="20261218003630 +0100" channel="tv3uhd">
+    <title lang="ca">Nervi</title>
+    <sub-title lang="ca">El pitjor i millor de l'any, amb Marc Sarrats</sub-title>
+    <desc lang="ca">Últim Nervi de l'any, toca fer una mica de balanç. Amb l'humorista Marc Sarrats li traiem suc al millor i pitjor del 2026 i radiografiem l'escena de l'stand up en català. És tan pròspera com sembla? Les tradicions nadalenques passen millor si te les explica (i canta) Maria Rovira. Erik Harley ens revela quin parell de reconeguts arquitectes fa més de 30 anys que no es feliciten ni les festes. Repassem el més sucós que ens ha donat el nostre safareig cultural i acabem amb Les feres del pianista i crooner solsoní Eduard Gener. Fins a l'any que ve!</desc>
+    <length units="seconds">2748</length>
+    <episode-num system="onscreen">97</episode-num>
     <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"/>
-  </programme>
-  <programme start="20261217210000 +0100" stop="20261217220006 +0100" channel="tv3uhd">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3606</length>
-    <episode-num system="onscreen">7420</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261217201505 +0100" stop="20261217210000 +0100" channel="tvi">
-    <title lang="ca">Està passant</title>
-    <desc lang="ca">La Núria i el Jair parlen del comiat a Pasqual Maragall. L'Òscar Dalmau ens parla de ciència i l'Oye Sherman ens porta coses meravelloses de la televisió.</desc>
-    <length units="seconds">2695</length>
-    <episode-num system="onscreen">1873</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"/>
-  </programme>
-  <programme start="20261217210000 +0100" stop="20261217220006 +0100" channel="tvi">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3606</length>
-    <episode-num system="onscreen">7420</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261217200000 +0100" stop="20261217210000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">11988</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261217210000 +0100" stop="20261217220500 +0100" channel="324">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3900</length>
-    <episode-num system="onscreen">7420</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
-  </programme>
-  <channel id="esport3">
-    <display-name>ESPORT3</display-name>
-  </channel>
-  <programme start="20261217203043 +0100" stop="20261217210431 +0100" channel="esport3">
-    <title lang="ca">Esport Club</title>
-    <sub-title lang="ca">La Copa, derrota del Barça a Múnic i tertúlia</sub-title>
-    <desc lang="ca">Sant Andreu, Reus i Girona, eliminats de la Copa. El Barça femení acaba la fase de grups de la Champions quart després de perdre al camp del Bayern de Múnic (4-2). En parlem amb Mireia Vera. 'Històries del futbol' amb Marc Mayola i tertúlia. Ens acompanyen Joanjo Pallàs, Laia Cervelló i Raúl Fuentes</desc>
-    <length units="seconds">2028</length>
-    <episode-num system="onscreen">3308</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"/>
   </programme>
-  <programme start="20261217210431 +0100" stop="20261217213009 +0100" channel="esport3">
-    <title lang="ca">E3</title>
-    <sub-title lang="ca">Matchday Champions Women J6</sub-title>
-    <desc lang="ca">El desenllaç de la fase lliga a la Champions femenina de futbol.</desc>
-    <length units="seconds">1538</length>
-    <episode-num system="onscreen">2409</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">REPORTATGES</category>
+  <programme start="20261218003630 +0100" stop="20261218051645 +0100" channel="tv3uhd">
+    <title lang="ca">Mésnit</title>
+    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
+    <length units="seconds">16815</length>
+    <episode-num system="onscreen">2219</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">DEBAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/7/1765293437977.jpg"/>
+    <previously-shown/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261217235042 +0100" stop="20261218003630 +0100" channel="tvi">
+    <title lang="ca">Nervi</title>
+    <sub-title lang="ca">El pitjor i millor de l'any, amb Marc Sarrats</sub-title>
+    <desc lang="ca">Últim Nervi de l'any, toca fer una mica de balanç. Amb l'humorista Marc Sarrats li traiem suc al millor i pitjor del 2026 i radiografiem l'escena de l'stand up en català. És tan pròspera com sembla? Les tradicions nadalenques passen millor si te les explica (i canta) Maria Rovira. Erik Harley ens revela quin parell de reconeguts arquitectes fa més de 30 anys que no es feliciten ni les festes. Repassem el més sucós que ens ha donat el nostre safareig cultural i acabem amb Les feres del pianista i crooner solsoní Eduard Gener. Fins a l'any que ve!</desc>
+    <length units="seconds">2748</length>
+    <episode-num system="onscreen">97</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+  </programme>
+  <programme start="20261218003630 +0100" stop="20261218051645 +0100" channel="tvi">
+    <title lang="ca">Mésnit</title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">16815</length>
+    <episode-num system="onscreen">2219</episode-num>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261218000000 +0100" stop="20261218003000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">1800</length>
+    <episode-num system="onscreen">11989</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261218003000 +0100" stop="20261218010000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">1800</length>
+    <episode-num system="onscreen">11990</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <channel id="esport3">
+    <display-name>ESPORT3</display-name>
+  </channel>
+  <programme start="20261217230000 +0100" stop="20261218003054 +0100" channel="esport3">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">Balde, futur incert; pendents de la copa</sub-title>
+    <desc lang="ca">Juvenal Edjogo, Víctor Lozano, Irati Vidal i Fernando Polo comenten el futur de Balde i els partits de copa, especialment l'eliminatòria entre l'Àvila i el Reial Madrid.</desc>
+    <length units="seconds">5454</length>
+    <episode-num system="onscreen">1307</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">MAGAZINE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
+  </programme>
+  <programme start="20261218003054 +0100" stop="20261218005133 +0100" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="seconds">1239</length>
+    <episode-num system="onscreen">5600</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261217203913 +0100" stop="20261217210005 +0100" channel="sx3">
-    <title lang="ca">Henry Danger</title>
-    <sub-title lang="ca">Escales amunt!</sub-title>
-    <desc lang="ca">En Henry i en Ray intenten superar una interminable pujada d'escales per arribar a temps a un programa de cuina que s'està gravant a Andròmines i Més.</desc>
-    <length units="seconds">1252</length>
-    <episode-num system="onscreen">87</episode-num>
+  <programme start="20261218000545 +0100" stop="20261218002644 +0100" channel="sx3">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Un elefant a casa</sub-title>
+    <desc lang="ca">En Chris i en Martin s'han trobat una cria d'elefant i l'han dut a la nau Tortuga perquè estigui fora de perill fins que trobin la seva manada. Aviat descobriran que les cries d'elefant poden arribar a ser molt trapelles, i que, si no troben aviat la mare, es poden quedar sense nau Tortuga! Sort que també n'aprendran moltes coses, dels elefants! Sobretot de la trompa! No t'ho perdis!</desc>
+    <length units="seconds">1259</length>
+    <episode-num system="onscreen">17</episode-num>
     <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DRAMÀTICA</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261217210005 +0100" stop="20261217212253 +0100" channel="sx3">
-    <title lang="ca">One piece</title>
-    <sub-title lang="ca">La princesa guaridora! Salveu la Manchérie!</sub-title>
-    <desc lang="ca">Cauen els oficials de la família Donquixote, però la Giolla posa en marxa un pla secret que els ajudarà a recuperar-se ben aviat. En Leo s'envalenteix i es prepara per parar-li els peus!</desc>
-    <length units="seconds">1368</length>
-    <episode-num system="onscreen">711</episode-num>
+  <programme start="20261218002644 +0100" stop="20261218004744 +0100" channel="sx3">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">A la càrrega, rinoceronts!</sub-title>
+    <desc lang="ca">Avui, els germans Kratt han anat de missió a la sabana africana a descobrir com és que estan desapareixent tants rinoceronts. Aviat descobriran que és cosa d'en Zach, que els està segrestant per construir l'invent més genial de tots: el rinodòzer! Però també descobriran com es defensen els rinoceronts... i potser fins i tot ho faran servir! T'ho perdràs?!</desc>
+    <length units="seconds">1260</length>
+    <episode-num system="onscreen">18</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -147,24 +144,37 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261217200904 +0100" stop="20261217205950 +0100" channel="c33">
-    <title lang="ca">El gran camí</title>
-    <sub-title lang="ca">El Camí de Sant Jaume</sub-title>
-    <desc lang="ca">El camí de Santiago és la ruta de pelegrinatge més important d'Europa. L'han fet milions de persones durant segles per arribar fins a Santiago de Compostel·la i Fisterra (la fi del món), a Espanya. </desc>
-    <length units="seconds">3046</length>
-    <episode-num system="onscreen">4</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261217234013 +0100" stop="20261218010631 +0100" channel="c33">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Un per a tots</sub-title>
+    <desc lang="ca">UN PER A TOTSProductora: Inicia Films, Fasten Films, A Contracorriente Films, Bolo Audiovisual i Uno para todos AIE i Amalur AIE, 2020Direcció: David IlundainGuionistes: Coral Cruz i Valentina VisoDirectora de fotografia: Bet RourichIntèrprets: David Verdaguer (Áleix), Patricia López (Ana), Ana Labordeta (Carmen), Clara Segura (Clara) i Betsy Túrnez (Marta)Un professor interí assumeix la tasca de tutor de sisè de primària en un poble desconegut per a ell. Quan descobreix que ha d'integrar un alumne malalt a l'aula, es troba amb un problema més gran: cap dels seus companys no vol que torni a classe.</desc>
+    <credits>
+      <director>David Ilundain</director>
+      <actor>David Verdaguer (Áleix)</actor>
+      <actor>Patricia López (Ana)</actor>
+      <actor>Ana Labordeta (Carmen)</actor>
+      <actor>Clara Segura (Clara)</actor>
+      <actor>Betsy Túrnez (Marta)Un professor interí assumeix la tasca de tutor de sisè de primària en un poble desconegut per a ell. Quan descobreix que ha d'integrar un alumne malalt a l'aula</actor>
+      <actor>es troba amb un problema més gran: cap dels seus companys no vol que torni a classe.</actor>
+    </credits>
+    <length units="seconds">5178</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
     <rating>
-      <value>TOTS ELS PÚBLICS</value>
+      <value>PÚBLIC ADULT</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/0/1796891174605.jpg"/>
   </programme>
-  <programme start="20261217205950 +0100" stop="20261217210207 +0100" channel="c33">
-    <title lang="ca">SENSE FI CANAL 33</title>
+  <programme start="20261218010631 +0100" stop="20261218030438 +0100" channel="c33">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">- Viudes</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">137</length>
+    <length units="seconds">7087</length>
+    <episode-num system="onscreen">1</episode-num>
+    <subtitles type="teletext"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
