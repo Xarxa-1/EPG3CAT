@@ -3,76 +3,83 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261217235042 +0100" stop="20261218003630 +0100" channel="tv3uhd">
-    <title lang="ca">Nervi</title>
-    <sub-title lang="ca">El pitjor i millor de l'any, amb Marc Sarrats</sub-title>
-    <desc lang="ca">Últim Nervi de l'any, toca fer una mica de balanç. Amb l'humorista Marc Sarrats li traiem suc al millor i pitjor del 2026 i radiografiem l'escena de l'stand up en català. És tan pròspera com sembla? Les tradicions nadalenques passen millor si te les explica (i canta) Maria Rovira. Erik Harley ens revela quin parell de reconeguts arquitectes fa més de 30 anys que no es feliciten ni les festes. Repassem el més sucós que ens ha donat el nostre safareig cultural i acabem amb Les feres del pianista i crooner solsoní Eduard Gener. Fins a l'any que ve!</desc>
-    <length units="seconds">2748</length>
-    <episode-num system="onscreen">97</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
+  <programme start="20261218023000 +0100" stop="20261218040000 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11990</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261218040000 +0100" stop="20261218050012 +0100" channel="tv3uhd">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Quico Pi de la Serra</sub-title>
+    <desc lang="ca">Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.</desc>
+    <length units="seconds">3612</length>
+    <episode-num system="onscreen">19</episode-num>
+    <category lang="ca">MUSICALS</category>
     <category lang="ca">ALTRES</category>
     <rating>
-      <value>TOTS ELS PÚBLICS</value>
+      <value>PÚBLIC ADULT</value>
     </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261218003630 +0100" stop="20261218051645 +0100" channel="tv3uhd">
-    <title lang="ca">Mésnit</title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="seconds">16815</length>
-    <episode-num system="onscreen">2219</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">DEBAT</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261217235042 +0100" stop="20261218003630 +0100" channel="tvi">
-    <title lang="ca">Nervi</title>
-    <sub-title lang="ca">El pitjor i millor de l'any, amb Marc Sarrats</sub-title>
-    <desc lang="ca">Últim Nervi de l'any, toca fer una mica de balanç. Amb l'humorista Marc Sarrats li traiem suc al millor i pitjor del 2026 i radiografiem l'escena de l'stand up en català. És tan pròspera com sembla? Les tradicions nadalenques passen millor si te les explica (i canta) Maria Rovira. Erik Harley ens revela quin parell de reconeguts arquitectes fa més de 30 anys que no es feliciten ni les festes. Repassem el més sucós que ens ha donat el nostre safareig cultural i acabem amb Les feres del pianista i crooner solsoní Eduard Gener. Fins a l'any que ve!</desc>
-    <length units="seconds">2748</length>
-    <episode-num system="onscreen">97</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261218023000 +0100" stop="20261218040000 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">11990</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261218003630 +0100" stop="20261218051645 +0100" channel="tvi">
-    <title lang="ca">Mésnit</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">16815</length>
-    <episode-num system="onscreen">2219</episode-num>
+  <programme start="20261218040000 +0100" stop="20261218050012 +0100" channel="tvi">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Quico Pi de la Serra</sub-title>
+    <desc lang="ca">Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas, es perden en un món de cordes i harmonies per presentar un repertori inspirat en els antics blues de Chicago i en els colors del blues del Delta i del blues de Louisiana. Els tres músics es reuneixen per presentar metafòricament la concepció que Pi de la Serra té del blues. Amadeu Casas a la guitarra, mandolina i el 'lap steel'; Joan Pau Cumelles, a l'harmònica, i el mateix Pi de la Serra, a la veu i la guitarra.</desc>
+    <length units="seconds">3612</length>
+    <episode-num system="onscreen">19</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>PÚBLIC ADULT</value>
+    </rating>
+    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261218000000 +0100" stop="20261218003000 +0100" channel="324">
+  <programme start="20261218010000 +0100" stop="20261218060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">11989</episode-num>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">11990</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261218003000 +0100" stop="20261218010000 +0100" channel="324">
+  <programme start="20261218060000 +0100" stop="20261218080000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">11990</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">11991</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -84,41 +91,43 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261217230000 +0100" stop="20261218003054 +0100" channel="esport3">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Balde, futur incert; pendents de la copa</sub-title>
-    <desc lang="ca">Juvenal Edjogo, Víctor Lozano, Irati Vidal i Fernando Polo comenten el futur de Balde i els partits de copa, especialment l'eliminatòria entre l'Àvila i el Reial Madrid.</desc>
+  <programme start="20261218022647 +0100" stop="20261218035741 +0100" channel="esport3">
+    <title lang="ca">Tot Costa</title>
+    <sub-title lang="ca">Naufragi a Múnic</sub-title>
+    <desc lang="ca">El Barça femení és derrotat pel Bayern de Múnic a la Champions. Què ha passat? Repassem el partit amb Ramon Salmurri i ho analitzem amb Jordi Grau, Santi Giménez i Mireia Vera. També expliquem l'última hora del Barça masculí. Flick recupera Pedri? En parlarem amb Meho Kodro, exjugador del Barça i la Reial Societat.</desc>
     <length units="seconds">5454</length>
-    <episode-num system="onscreen">1307</episode-num>
+    <episode-num system="onscreen">1052</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"/>
   </programme>
-  <programme start="20261218003054 +0100" stop="20261218005133 +0100" channel="esport3">
+  <programme start="20261218035741 +0100" stop="20261218040909 +0100" channel="esport3">
     <title lang="ca">3CatInfo Esports</title>
     <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">1239</length>
+    <length units="seconds">688</length>
     <episode-num system="onscreen">5600</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261218000545 +0100" stop="20261218002644 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Un elefant a casa</sub-title>
-    <desc lang="ca">En Chris i en Martin s'han trobat una cria d'elefant i l'han dut a la nau Tortuga perquè estigui fora de perill fins que trobin la seva manada. Aviat descobriran que les cries d'elefant poden arribar a ser molt trapelles, i que, si no troben aviat la mare, es poden quedar sense nau Tortuga! Sort que també n'aprendran moltes coses, dels elefants! Sobretot de la trompa! No t'ho perdis!</desc>
-    <length units="seconds">1259</length>
-    <episode-num system="onscreen">17</episode-num>
+  <programme start="20261218031123 +0100" stop="20261218033217 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Complidor</sub-title>
+    <desc lang="ca">La Marinette és una adolescent molt normal que està enamorada de l'Adrien, un company de classe. Però sense que ells dos en siguin conscients, tots dos es converteixen en superherois quan hi ha problemes a París, normalment provocats per l'odi del súpermalvat Esfinx. Aleshores, la Marinette es converteix en Ladybug i l'Adrien en el Gat Negre, dos herois capaços de fer tornar la normalitat a la ciutat.</desc>
+    <length units="seconds">1254</length>
+    <episode-num system="onscreen">96</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -127,12 +136,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261218002644 +0100" stop="20261218004744 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">A la càrrega, rinoceronts!</sub-title>
-    <desc lang="ca">Avui, els germans Kratt han anat de missió a la sabana africana a descobrir com és que estan desapareixent tants rinoceronts. Aviat descobriran que és cosa d'en Zach, que els està segrestant per construir l'invent més genial de tots: el rinodòzer! Però també descobriran com es defensen els rinoceronts... i potser fins i tot ho faran servir! T'ho perdràs?!</desc>
-    <length units="seconds">1260</length>
-    <episode-num system="onscreen">18</episode-num>
+  <programme start="20261218033217 +0100" stop="20261218035259 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Simplificador</sub-title>
+    <desc lang="ca">La Marinette és una adolescent molt normal que està enamorada de l'Adrien, un company de classe. Però sense que ells dos en siguin conscients, tots dos es converteixen en superherois quan hi ha problemes a París, normalment provocats per l'odi del súpermalvat Esfinx. Aleshores, la Marinette es converteix en Ladybug i l'Adrien en el Gat Negre, dos herois capaços de fer tornar la normalitat a la ciutat.</desc>
+    <length units="seconds">1242</length>
+    <episode-num system="onscreen">97</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -144,37 +153,33 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261217234013 +0100" stop="20261218010631 +0100" channel="c33">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Un per a tots</sub-title>
-    <desc lang="ca">UN PER A TOTSProductora: Inicia Films, Fasten Films, A Contracorriente Films, Bolo Audiovisual i Uno para todos AIE i Amalur AIE, 2020Direcció: David IlundainGuionistes: Coral Cruz i Valentina VisoDirectora de fotografia: Bet RourichIntèrprets: David Verdaguer (Áleix), Patricia López (Ana), Ana Labordeta (Carmen), Clara Segura (Clara) i Betsy Túrnez (Marta)Un professor interí assumeix la tasca de tutor de sisè de primària en un poble desconegut per a ell. Quan descobreix que ha d'integrar un alumne malalt a l'aula, es troba amb un problema més gran: cap dels seus companys no vol que torni a classe.</desc>
-    <credits>
-      <director>David Ilundain</director>
-      <actor>David Verdaguer (Áleix)</actor>
-      <actor>Patricia López (Ana)</actor>
-      <actor>Ana Labordeta (Carmen)</actor>
-      <actor>Clara Segura (Clara)</actor>
-      <actor>Betsy Túrnez (Marta)Un professor interí assumeix la tasca de tutor de sisè de primària en un poble desconegut per a ell. Quan descobreix que ha d'integrar un alumne malalt a l'aula</actor>
-      <actor>es troba amb un problema més gran: cap dels seus companys no vol que torni a classe.</actor>
-    </credits>
-    <length units="seconds">5178</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261218030441 +0100" stop="20261218035641 +0100" channel="c33">
+    <title lang="ca">La Camarga, salvatge i fràgil</title>
+    <sub-title lang="ca">El regne de l'aigua dolça</sub-title>
+    <desc lang="ca">L'Alta Camarga és el regne de l'aigua dolça, amb una densa xarxa de canals que abasteixen cultius, i zones protegides amb la seva fauna i flora. Al delta del Roine hi fan escala moltes aus migratòries, que conviuen amb espècies amenaçades que pateixen els efectes de la contaminació ambiental i de les espècies invasores. El futur de la Camarga d'aigua dolça depèn, doncs, de l'equilibri entre l'activitat humana i la conservació de la natura.</desc>
+    <length units="seconds">3120</length>
+    <episode-num system="onscreen">2</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
-      <value>PÚBLIC ADULT</value>
+      <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/0/1796891174605.jpg"/>
   </programme>
-  <programme start="20261218010631 +0100" stop="20261218030438 +0100" channel="c33">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">- Viudes</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">7087</length>
-    <episode-num system="onscreen">1</episode-num>
+  <programme start="20261218035641 +0100" stop="20261218044057 +0100" channel="c33">
+    <title lang="ca">Els habitants de la fi del món</title>
+    <sub-title lang="ca">Sri Lanka</sub-title>
+    <desc lang="ca">En Ben Fogle es dirigeix a la joia de l'oceà Índic, Sri Lanka, per conviure amb en Naveen i l'Anke, que han instal·lat la seva llar a les terres altes del país. Allà, descobrirà per què van canviar una de les ciutats del món per una existència autosuficient a quilòmetres de la civilització. Aprendrà els problemes que van tenir per establir-se a la seva nova vida, i veurà si volen trencar del tot els seus vincles amb el món exterior per apropar-se més a la natura.Els amfitrions d'en Ben s'han establert a les silencioses ruïnes d'una plantació de te. Les cabines de vidre, que són del tot autosuficients, ofereixen als viatgers que 's'allunyen del circuit turístic' un lloc únic per dormir. En Ben hi arregla una canonada trencada, construeix parets amb fems de vaca, baixa a la ciutat a carregar provisions i s'uneix a una petita empresa que sustenta la comunitat local. També descobreix que, tot i els anys complicats, els seus amfitrions ara aprofiten aquest nou equilibri entre la vida laboral i la vida personal que els aporta calma i satisfacció.</desc>
+    <length units="seconds">2656</length>
+    <episode-num system="onscreen">74</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
