@@ -3,130 +3,127 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261219020707 +0100" stop="20261219033000 +0100" channel="tv3uhd">
-    <title lang="ca">Mésnit</title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="seconds">4973</length>
-    <episode-num system="onscreen">2221</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">DEBAT</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-  </programme>
-  <programme start="20261219033000 +0100" stop="20261219050000 +0100" channel="tv3uhd">
+  <programme start="20261219070000 +0100" stop="20261219100000 +0100" channel="tv3uhd">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">11999</episode-num>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12000</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261219100000 +0100" stop="20261219115212 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">6732</length>
+    <episode-num system="onscreen">12001</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261219020707 +0100" stop="20261219033000 +0100" channel="tvi">
-    <title lang="ca">Mésnit</title>
-    <desc lang="ca">El 'Mésnit' arriba a la desena temporada, amb Marina Romero al capdavant de l'espai i amb la voluntat de continuar sent un centre de debat d'idees i d'anàlisi de l'activitat política.</desc>
-    <length units="seconds">4973</length>
-    <episode-num system="onscreen">2220</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">DEBAT</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <programme start="20261219033000 +0100" stop="20261219050000 +0100" channel="tvi">
+  <programme start="20261219070000 +0100" stop="20261219100000 +0100" channel="tvi">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">11999</episode-num>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12000</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261219100000 +0100" stop="20261219115212 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">6732</length>
+    <episode-num system="onscreen">12001</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261219010000 +0100" stop="20261219060000 +0100" channel="324">
+  <programme start="20261219070000 +0100" stop="20261219100000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">11999</episode-num>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12000</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261219060000 +0100" stop="20261219070000 +0100" channel="324">
+  <programme start="20261219100000 +0100" stop="20261219120000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">11999</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12001</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261219024215 +0100" stop="20261219043830 +0100" channel="esport3">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">FC Badalona Women-Sevilla FC / Copa de la Reina / Vuitens de final</sub-title>
-    <desc lang="ca">Eliminatòria dels vuitens de final, a un sol partit. En l'últim precedent, disputat a Sevilla i en partit de la Lliga 26-27, van empatar (3-3).</desc>
-    <length units="seconds">6975</length>
-    <episode-num system="onscreen">73</episode-num>
+  <programme start="20261219083912 +0100" stop="20261219090445 +0100" channel="esport3">
+    <title lang="ca">Espòiler</title>
+    <sub-title lang="ca">El Cupra Raval Endurance, els pneumàtics AllSeasonContact 2 de Continental, la Pilote  CV505BC Evidence i la Ducati Streetfighter V2 S</sub-title>
+    <desc lang="ca">En aquest capítol provem un dels models més esperats de la marca catalana Cupra, el nou Raval en la seva versió Endurance. També gaudim d'una de les millors motos del mercat, la Ducati Streetfighter V2 S, i analitzem en profunditat els nous pneumàtics AllSeasonContact 2 del fabricant alemany Continental. A més, a la secció del caravaning visitem el concessionari M3 Caravaning per provar una de les campers més interessants de la marca francesa Pilote, la CV505BC Evidence.</desc>
+    <length units="seconds">1533</length>
+    <episode-num system="onscreen">66</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <category lang="ca">REPORTATGES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"/>
   </programme>
-  <programme start="20261219043830 +0100" stop="20261219045500 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">990</length>
-    <episode-num system="onscreen">5601</episode-num>
+  <programme start="20261219090445 +0100" stop="20261219091704 +0100" channel="esport3">
+    <title lang="ca">Pitch&amp;Cat</title>
+    <sub-title lang="ca">El pitch&amp;putt davant del repte del canvi climàtic</sub-title>
+    <desc lang="ca">Els forts aiguats de principis d'octubre van posar a prova els camps de Pitch &amp; Putt de Sant Cebrià i Vallromanes amb importants destrosses a les instal·lacions. A través dels testimonis dels seus responsables, descobrim com van afrontar els treballs de recuperació i els reptes que planteja el canvi climàtic per garantir el futur i la sostenibilitat d'aquestes instal·lacions esportives.</desc>
+    <length units="seconds">739</length>
+    <episode-num system="onscreen">119</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">REPORTATGES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/6/8/1727969229786.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261219025201 +0100" stop="20261219031305 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Kuro Neko</sub-title>
-    <desc lang="ca">Vespèria, Escurçó, Cuirassa, Pigella, Tigressa Porpra, Pegàs... Ladybug ha convocat un equip de superherois impressionant... sense el Gat Noir! Últimament el superheroi se sent una mica oblidat. Convençut que Ladybug ja no el considera important perquè té molts d'altres superherois, acaba tornant-li el seu prodigi. Ladybug no l'hi pot impedir i es troba perduda sense la seva mixeta. Sort que el Plagg l'animarà i l'ajudarà a trobar una solució: li proposa aprofitar l'oportunitat per reclutar un nou Gat Noir.</desc>
-    <length units="seconds">1264</length>
-    <episode-num system="onscreen">101</episode-num>
+  <programme start="20261219083914 +0100" stop="20261219085328 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva l'abella reina</sub-title>
+    <desc lang="ca">El capità Turbot descobreix un rusc d'abelles al far i demana ajuda a la Patrulla Peluda perquè l'ajudin a buscar-los un altre lloc per viure.</desc>
+    <length units="seconds">854</length>
+    <episode-num system="onscreen">69</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -135,12 +132,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261219031305 +0100" stop="20261219033400 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Penal</sub-title>
-    <desc lang="ca">La senyoreta Bustier organitza un partit de futbol perquè els seus alumnes descobreixin els valors de l'esport i de jugar junts. A la Marinette li encanta el futbol i lluitarà per salvar el partit, encara que la Chloé estigui disposada a fer el que calgui per esguerrar-lo. La Chloé no suporta el futbol, però en topar amb una Marinette molt decidida que la inclou en el joc encara que ella no ho vulgui, la còlera de la Chloé arriba a extrems exagerats. I només espera una cosa: que l'akumatitzin per poder-se venjar.</desc>
-    <length units="seconds">1255</length>
-    <episode-num system="onscreen">102</episode-num>
+  <programme start="20261219085328 +0100" stop="20261219091434 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva la gossa sirena</sub-title>
+    <desc lang="ca">La Patrulla Peluda i el capità Turbot acampen sota la lluna sirena màgica i comencen a passar tot de coses fantàstiques. Atrets per la melodiosa cançó de la gossa sirena, els cadells també acaben transformats en gossos sirena!</desc>
+    <length units="seconds">1266</length>
+    <episode-num system="onscreen">70</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -152,28 +149,29 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261219023135 +0100" stop="20261219031409 +0100" channel="c33">
-    <title lang="ca">Ben Fogle: Retorn a la fi del món</title>
-    <sub-title lang="ca">Bulgària</sub-title>
-    <desc lang="ca">Ben torna a visitar els nòmades Miriam i Peter als boscos de les muntanyes Ròdopes a Bulgària, després d'haver conegut la parella el 2016. Se'ls uneix a la seva casa de camp fora de la xarxa i escolta com van fer front quan en Peter va patir una insuficiència renal aguda.</desc>
-    <length units="seconds">2554</length>
-    <episode-num system="onscreen">17</episode-num>
+  <programme start="20261219080104 +0100" stop="20261219084736 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">La guardiola</sub-title>
+    <desc lang="ca">Tots hem tingut una guardiola amb forma de porquet i heu de saber que té aquesta forma per una confusió lingüística: a Anglaterra s'anomenava 'pygg' un tipus d'argila i algú va entendre 'pig' (porc en anglès). 'Apreneu idiomes', deien. I així es va confondre tota la humanitat. Ens visita la Maria Nicolau, que esmorza tres tasses de cafè. Potser això té molt a veure amb l'energia que porta a sobre sempre la que veiem. Sortim a passejar en Winter, un gos d'Irlanda, per l'accident de la plataforma Byford Dolphin, el novembre del 1983.</desc>
+    <length units="seconds">2792</length>
+    <episode-num system="onscreen">91</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
-  <programme start="20261219031409 +0100" stop="20261219035719 +0100" channel="c33">
-    <title lang="ca">Ben Fogle: Retorn a la fi del món</title>
-    <sub-title lang="ca">Tailàndia</sub-title>
-    <desc lang="ca">En Ben viatja a Tailàndia per retrobar-se amb en Paul i en Sao, a qui va conèixer a Cambodja.</desc>
-    <length units="seconds">2590</length>
-    <episode-num system="onscreen">18</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261219084736 +0100" stop="20261219092850 +0100" channel="c33">
+    <title lang="ca">Estàs igual!</title>
+    <sub-title lang="ca">Matrimoni olímpic</sub-title>
+    <desc lang="ca">'Estàs igual!', un espai de televisió original, emotiu i sorprenent, en què els protagonistes tindran l'oportunitat de retrobar-se amb el seu passat.Presentat per l'actriu Cristina Brondo, l'objectiu de cada capítol és repetir una fotografia de grup que es va fer anys enrere. Les persones que protagonitzen el programa es van perdre la pista fa molt de temps, i per aconseguir reunir-les, ha calgut investigar, viatjar i convèncer-les.Pel camí, 'Estàs igual!' descobrirà com han canviat les vides dels protagonistes, comprovarà si tots afrontem amb la mateixa il·lusió la retrobada i també retirarà l'època en què es va fer la fotografia.</desc>
+    <length units="seconds">2474</length>
+    <episode-num system="onscreen">7</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
