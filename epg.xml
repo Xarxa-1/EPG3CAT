@@ -3,79 +3,75 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261219181640 +0100" stop="20261219195709 +0100" channel="tv3uhd">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">- Pau amb xocolata</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">6029</length>
-    <episode-num system="onscreen">1</episode-num>
-    <subtitles type="teletext"/>
-  </programme>
-  <programme start="20261219195709 +0100" stop="20261219202257 +0100" channel="tv3uhd">
-    <title lang="ca">Atrapa'm si pots. Els millors moments.</title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="seconds">1548</length>
-    <episode-num system="onscreen">1015</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">CONCURS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261219182535 +0100" stop="20261219185307 +0100" channel="tvi">
-    <title lang="ca">Jet lag</title>
-    <sub-title lang="ca">TIBIDABO</sub-title>
-    <desc lang="ca">La Carla surt amb un home separat que té un fill i comença a descobrir que els nens li agraden més del que ella es pensava. Per la seva banda la Mariona vol convèncer a la Sílvia de posar-se les dues un piercing.</desc>
-    <length units="seconds">1652</length>
-    <episode-num system="onscreen">35</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TELESÈRIE</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261219185307 +0100" stop="20261219194538 +0100" channel="tvi">
-    <title lang="ca">Sota terra</title>
-    <sub-title lang="ca">Drassanes de Barcelona: Una joia gòtica?</sub-title>
-    <desc lang="ca">De quina època són, realment, les Drassanes?En diferents gravats històrics, les Drassanes gòtiques de Barcelona apareixen representades de manera diferent a l'actual. Fins i tot en una situació diferent de l'actual. L'equip de 'Sota terra' treballarà per tal de saber si les actuals Drassanes són les que va construir Pere el Gran -com sempre s'ha dit- o si han patit alguna modificació important al llarg dels anys. Es tracta, com diuen tots els manuals, de l'edifici estendard del gòtic civil català, i el millor conservat del món? En tres dies intentarem esbrinar tota la veritat sobre les Drassanes reials de Barcelona.A mig programa, l'aparició d'enterraments romans ens farà replantejar una altra veritat històrica establerta fa anys: la línia de costa de la ciutat en temps dels romans.</desc>
-    <length units="seconds">3151</length>
-    <episode-num system="onscreen">20</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261219183000 +0100" stop="20261219200000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12004</episode-num>
+  <programme start="20261219210000 +0100" stop="20261219221000 +0100" channel="tv3uhd">
+    <title lang="ca">Telenotícies vespre</title>
+    <length units="seconds">4200</length>
+    <episode-num system="onscreen">7422</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
   </programme>
-  <programme start="20261219200000 +0100" stop="20261219210000 +0100" channel="324">
+  <programme start="20261219221000 +0100" stop="20261220003606 +0100" channel="tv3uhd">
+    <title lang="ca">Col·lapse</title>
+    <desc lang="ca">Amb la Pilar Eyre repassem com passaran les festes de Nadal les diferents monarquies europees.El xef Jordi Cruz visita el programa just abans de festes per parlar d'àpats nadalencs, de les seves 3 renovades estrelles Michelin, de conciliació familiar, de cuina i televisió i de gastronomia catalana. Una conversa familiar i divertida a plató amb sorpreses incloses. Juguem a l'amic invisible amb Àngel Llàcer i Carlos Latre. Regals imprevisibles i esbojarrats. Nova dosi de la secció 'El retrovisor' amb Darío Porras. Aquest cop repassem els llibres amb Sergi Pàmies, fem periodisme nadalenc amb Albert Montagut i encarem un repte, també nadalenc, de l'Anna Callís.I per tancar un programa tan divertit com solemne, ens visita la coral Messies Participatiu en directe amb el seu director, Marc Díaz, i 93 cantaires per interpretar 'El Messies' de Händel. Col·lapse, dissabte a la nit a les 22:10, amb Jordi González. </desc>
+    <length units="seconds">8766</length>
+    <episode-num system="onscreen">166</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">TALK-SHOW</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261219210000 +0100" stop="20261219221000 +0100" channel="tvi">
+    <title lang="ca">Telenotícies vespre</title>
+    <length units="seconds">4200</length>
+    <episode-num system="onscreen">7422</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+  </programme>
+  <programme start="20261219221000 +0100" stop="20261220003606 +0100" channel="tvi">
+    <title lang="ca">Col·lapse</title>
+    <desc lang="ca">Amb la Pilar Eyre repassem com passaran les festes de Nadal les diferents monarquies europees.El xef Jordi Cruz visita el programa just abans de festes per parlar d'àpats nadalencs, de les seves 3 renovades estrelles Michelin, de conciliació familiar, de cuina i televisió i de gastronomia catalana. Una conversa familiar i divertida a plató amb sorpreses incloses. Juguem a l'amic invisible amb Àngel Llàcer i Carlos Latre. Regals imprevisibles i esbojarrats. Nova dosi de la secció 'El retrovisor' amb Darío Porras. Aquest cop repassem els llibres amb Sergi Pàmies, fem periodisme nadalenc amb Albert Montagut i encarem un repte, també nadalenc, de l'Anna Callís.I per tancar un programa tan divertit com solemne, ens visita la coral Messies Participatiu en directe amb el seu director, Marc Díaz, i 93 cantaires per interpretar 'El Messies' de Händel. Col·lapse, dissabte a la nit a les 22:10, amb Jordi González. </desc>
+    <length units="seconds">8766</length>
+    <episode-num system="onscreen">166</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">TALK-SHOW</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261219210000 +0100" stop="20261219230000 +0100" channel="324">
+    <title lang="ca">Telenotícies vespre</title>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">7422</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+  </programme>
+  <programme start="20261219230000 +0100" stop="20261220003000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12005</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12006</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -87,91 +83,93 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261219181100 +0100" stop="20261219185427 +0100" channel="esport3">
-    <title lang="ca">Handbol</title>
-    <sub-title lang="ca">Barça-Ademar / Lliga Asobal / J14</sub-title>
-    <desc lang="ca">El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
-    <length units="seconds">2607</length>
-    <episode-num system="onscreen">202</episode-num>
+  <programme start="20261219205705 +0100" stop="20261219225500 +0100" channel="esport3">
+    <title lang="ca">Un dia de partit</title>
+    <sub-title lang="ca">Barça-R. Societat</sub-title>
+    <desc lang="ca">A 'Un dia de partit' arreglem el Barça. O no. A cada partit, sis culers hi diuen la seva. Famosos i anònims. Cadascun a casa seva. Davant del televisor. Tot a base de videotrucades, en format Twitch i en rigorós directe. Ah! I a la mitja part no aturem màquines. Amb els jugadors als vestidors, nosaltres seguim fent bullir l'olla! Només sis culers? Negatiu. Durant el partit van apareixent els Jimmy Jump: els espontanis que demanen saltar a 'Un dia de partit' via WhatsApp.</desc>
+    <length units="seconds">7075</length>
+    <episode-num system="onscreen">267</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/1/1700215879019.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/7/1678885232972.jpg"/>
   </programme>
-  <programme start="20261219185427 +0100" stop="20261219190242 +0100" channel="esport3">
-    <title lang="ca">Esport Club Cap de Setmana</title>
-    <sub-title lang="ca">Esport Club</sub-title>
-    <desc lang="ca">Magazín amb tota l'actualitat esportiva del cap de setmana, amb atenció especial a la jornada de futbol i les principals competicions del nostre esport.</desc>
-    <length units="seconds">495</length>
-    <episode-num system="onscreen">1434</episode-num>
+  <programme start="20261219225500 +0100" stop="20261220003117 +0100" channel="esport3">
+    <title lang="ca">Gol a gol</title>
+    <sub-title lang="ca">Post Barça-R. Societat / J17</sub-title>
+    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
+    <length units="seconds">5777</length>
+    <episode-num system="onscreen">1820</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">MAGAZINE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/3/1698145091337.jpg"/>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261219184832 +0100" stop="20261219185432 +0100" channel="sx3">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Seguint línea</sub-title>
-    <desc lang="ca">En Shaun i companyia han 'agafat' una màquina de pintar línies a la carretera i han començat a fer obres d'art gegants pel camp. Unes obres que ben aviat portaran cua... I de la llarga! Com s'acabarà tot plegat?!</desc>
-    <length units="seconds">360</length>
-    <episode-num system="onscreen">42</episode-num>
+  <programme start="20261219212104 +0100" stop="20261219214113 +0100" channel="sx3">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">El viatge de l'heroïna (2a part)</sub-title>
+    <desc lang="ca">L'equip dels germans Kratt continua el seu viatge riu amunt seguint l'Heroïna i el salmó que té el propulsor temporal en el seu trajecte cap al lloc on van néixer. Però no sembla que hagi de ser gens fàcil, el riu és ple de perills i només hi arriba un salmó de cada mil. L'equip dels germans Kratt haurà de recórrer a uns quants poders animals per ajudar-los i mirar de recuperar el propulsor temporal. </desc>
+    <length units="seconds">1209</length>
+    <episode-num system="onscreen">133</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261219185432 +0100" stop="20261219190222 +0100" channel="sx3">
-    <title lang="ca">El xai Shaun</title>
-    <sub-title lang="ca">Nit en blanc</sub-title>
-    <desc lang="ca">Per culpa d'unes goteres al corral, el ramat haurà d'anar a passar la nit a la cort de porcs. El problema és que els porcs no estan disposats a compartir l'espai i de seguida ha començat una batalla de fang i coixins que ningú sap com s'acabarà. De sobte, en Shaun ha tingut una idea genial... Te la imagines?!</desc>
-    <length units="seconds">470</length>
-    <episode-num system="onscreen">43</episode-num>
+  <programme start="20261219214113 +0100" stop="20261219220123 +0100" channel="sx3">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Animals esgarrifossos! (1a part)</sub-title>
+    <desc lang="ca">Arriba la festa de Halloween i l'equip dels germans Kratt es prepara per celebrar-la. Els dos germans decideixen disfressar-se d'algun animal esgarrifós: el Chris tria el vampir comú i el Martin la taràntula Goliat. L'Aviva els promet que si els troben, els en farà un vestit de poder animal. Mentrestant, el Zach s'empesca un pla per fer-se ric amb la festa de Halloween: muntar una casa encantada i omplir-la d'animals esfereïdors. Per trobar-los demana ajuda als seus companys malvats.</desc>
+    <length units="seconds">1210</length>
+    <episode-num system="onscreen">134</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261219180918 +0100" stop="20261219190821 +0100" channel="c33">
-    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title lang="ca">Reykjavík</sub-title>
-    <desc lang="ca">En Rick Stein va a Reykjavík al pic de l'hivern, a la recerca del bacallà perfecte, i farà diverses excursions fora vila, envoltat d'un paisatge glaçat. Es banyarà en una piscina termal a l'aire lliure, visitarà l'espectacular Strokkur, un dels guèisers més actius del país, i tastarà un pa de sègol cuit amb sorra volcànica. A la seva cuina de Padstow, ens farà un gratinat de bacallà amb salsa bearnesa, costelles de xai arrebossades, amb col llombarda especiada i nabius, i una sopa d'escamarlans molt bona.</desc>
-    <length units="seconds">3543</length>
-    <episode-num system="onscreen">2</episode-num>
+  <programme start="20261219213459 +0100" stop="20261219220639 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">La genialitat del cub de Rubik</sub-title>
+    <desc lang="ca">La Berta només té 14 anys. Al maig del 2016 es va proclamar campiona d'Espanya absoluta amb la resolució de 15 cubs a cegues en 56', la segona millor marca mundial d'aquesta modalitat. I al juliol del mateix any va guanyar el campionat d'Europa absolut de velocitat a cegues, amb una marca de 30 segons i 40 centèsimes. A més, sense tapar-se els ulls és capaç de fer el cub en 14' i la piràmide en 7'. El seu repte és ser la primera dona del món a resoldre el cub a cegues en menys de 30'. A banda de les competicions, la Berta fa tallers de tant en tant a les escoles per introduir-los al món del Rubik i transmetre'ls la seva motivació.</desc>
+    <length units="seconds">1900</length>
+    <episode-num system="onscreen">292</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261219190821 +0100" stop="20261219200724 +0100" channel="c33">
-    <title lang="ca">Els caps de setmana llargs d'en Rick Stein</title>
-    <sub-title lang="ca">Bolonya</sub-title>
-    <desc lang="ca">A Bolonya, en Rick descobreix que els espaguetis a la bolonyesa, que per ell eren el plat bolonyès per excel·lència, allà són considerats gairebé una heretgia. Però aprendrà quina és la versió dels espaguetis que sí que mengen a Bolonya. Allà tastarà, entre altres plats, uns ravionlini deliciosos farcits de ceba dolça, calamarsos farcits, un parmesà madurat tretze anys, conill farcit de truita i pernil de Parma o la famosa mortadel·la. Per als bolonyesos, menjar bé és molt important.</desc>
-    <length units="seconds">3543</length>
-    <episode-num system="onscreen">5</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261219220639 +0100" stop="20261219222514 +0100" channel="c33">
+    <title lang="ca">Marcians</title>
+    <sub-title lang="ca">Nadal en vers</sub-title>
+    <desc lang="ca">Per Nadal no cal parlar sempre de pastorets amb samarra ni cal enfilar-se a la cadira. O potser sí? Els poemes de Nadal es renoven constantment en la vivència particular de les persones, i enguany, a Marcians, convidem a recitar poemes nadalencs sis persones, cadascuna amb el seu estil i la seva vivència de les festes. Són el poeta recentment guardonat amb el Premi Nacional de Poesia 2026 per 'Sala Augusta seguit de Llengua Materna', Sebastià Alzamora, l'activista cultural i violoncel·lista manlleuenca Minerva Comerma, la cantant buriata Oyuna Baturova, el bibliotecari Jordi Garolera, el poeta Andreu Gomila i la jove cantant Kiani Vilar. </desc>
+    <length units="seconds">1115</length>
+    <episode-num system="onscreen">108</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
