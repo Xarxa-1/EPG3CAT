@@ -3,100 +3,111 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261220023001 +0100" stop="20261220040001 +0100" channel="tv3uhd">
+  <programme start="20261220070000 +0100" stop="20261220101240 +0100" channel="tv3uhd">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12007</episode-num>
+    <length units="seconds">11560</length>
+    <episode-num system="onscreen">12008</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
+    <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261220040001 +0100" stop="20261220050001 +0100" channel="tv3uhd">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Amadeu Casas</sub-title>
-    <desc lang="ca">Guitarrista de blues genuí i un dels pioners de l'estil de casa nostra. En aquesta ocasió, Casas ve en formació de trio i ens presenta una sessió en què repassa temes clàssics del seu repertori i estrena nou material que formarà part del seu pròxim disc. Matías Míguez al baix i Toni Pagès a la bateria acompanyen el guitarrista barceloní.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">21</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261220101240 +0100" stop="20261220104313 +0100" channel="tv3uhd">
+    <title lang="ca">Signes dels temps</title>
+    <sub-title lang="ca">La comunitat ecumènica de Taizé i els joves</sub-title>
+    <desc lang="ca">Entrevistem el germà Matthew, anglicà i prior de la comunitat ecumènica de Taizé, a França. Aquesta comunitat acull cada any milers de joves cristians d'arreu del món per fer-hi una estada de silenci, reflexió i comunió. Fa poc han estat a la Sagrada Família de Barcelona. I aquestes festes, milers de joves assistiran a la Trobada Europea de Taizé, que enguany se celebra a Polònia. 'Molts joves diuen que el temps de silenci, trobada i pregària els ajuda a valorar les relacions humanes, no les virtuals, sinó les veritables. Hem d'estar molt agraïts per això', explica el germà Matthew. També parla de la visita del papa Lleó XIV a França, de les manifestacions i les reivindicacions 'pacífiques i legítimes', diu dels joves, i de la relació de l'Església catòlica francesa amb la comunitat musulmana. La comunitat de Taizé també és present a Ucraïna, Bangladesh, Cuba, el Senegal i l'Iraq, per escoltar i acompanyar el patiment dels joves i les famílies.</desc>
+    <length units="seconds">1833</length>
+    <episode-num system="onscreen">1653</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
-      <value>PÚBLIC ADULT</value>
+      <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
+    <subtitles type="teletext"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261220023001 +0100" stop="20261220040001 +0100" channel="tvi">
+  <programme start="20261220070000 +0100" stop="20261220101240 +0100" channel="tvi">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12007</episode-num>
+    <length units="seconds">11560</length>
+    <episode-num system="onscreen">12008</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261220040001 +0100" stop="20261220050001 +0100" channel="tvi">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Amadeu Casas</sub-title>
-    <desc lang="ca">Guitarrista de blues genuí i un dels pioners de l'estil de casa nostra. En aquesta ocasió, Casas ve en formació de trio i ens presenta una sessió en què repassa temes clàssics del seu repertori i estrena nou material que formarà part del seu pròxim disc. Matías Míguez al baix i Toni Pagès a la bateria acompanyen el guitarrista barceloní.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">21</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261220101240 +0100" stop="20261220104313 +0100" channel="tvi">
+    <title lang="ca">Signes dels temps</title>
+    <sub-title lang="ca">La comunitat ecumènica de Taizé i els joves</sub-title>
+    <desc lang="ca">Entrevistem el germà Matthew, anglicà i prior de la comunitat ecumènica de Taizé, a França. Aquesta comunitat acull cada any milers de joves cristians d'arreu del món per fer-hi una estada de silenci, reflexió i comunió. Fa poc han estat a la Sagrada Família de Barcelona. I aquestes festes, milers de joves assistiran a la Trobada Europea de Taizé, que enguany se celebra a Polònia. 'Molts joves diuen que el temps de silenci, trobada i pregària els ajuda a valorar les relacions humanes, no les virtuals, sinó les veritables. Hem d'estar molt agraïts per això', explica el germà Matthew. També parla de la visita del papa Lleó XIV a França, de les manifestacions i les reivindicacions 'pacífiques i legítimes', diu dels joves, i de la relació de l'Església catòlica francesa amb la comunitat musulmana. La comunitat de Taizé també és present a Ucraïna, Bangladesh, Cuba, el Senegal i l'Iraq, per escoltar i acompanyar el patiment dels joves i les famílies.</desc>
+    <length units="seconds">1833</length>
+    <episode-num system="onscreen">1653</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
-      <value>PÚBLIC ADULT</value>
+      <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261220010000 +0100" stop="20261220060000 +0100" channel="324">
+  <programme start="20261220070000 +0100" stop="20261220100000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">12007</episode-num>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12008</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261220060000 +0100" stop="20261220070000 +0100" channel="324">
+  <programme start="20261220100000 +0100" stop="20261220120000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12007</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12009</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261220024610 +0100" stop="20261220040230 +0100" channel="esport3">
+  <programme start="20261220090320 +0100" stop="20261220093617 +0100" channel="esport3">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">El Barça goleja a la Lliga i a la Copa</sub-title>
+    <desc lang="ca">El 'Zona zàping' és un recull d'imatges de continguts esportius que ofereixen les diferents televisions, tant estatals com internacionals. Aquestes imatges destaquen per la seva espectacularitat, perquè són especialment curioses o perquè ens permeten repassar l'actualitat esportiva mundial de forma ràpida i concisa. En resum, tot allò relacionat amb el món dels esports que s'emeti per TV i tingui un mínim d'interès per a l'espectador.</desc>
+    <length units="seconds">1977</length>
+    <episode-num system="onscreen">1097</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
+  </programme>
+  <programme start="20261220093617 +0100" stop="20261220105316 +0100" channel="esport3">
     <title lang="ca">Handbol</title>
     <sub-title lang="ca">Barça-Ademar / Lliga Asobal / J14</sub-title>
     <desc lang="ca">El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
-    <length units="seconds">4580</length>
+    <length units="seconds">4619</length>
     <episode-num system="onscreen">202</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
@@ -106,28 +117,15 @@
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/9/1/1700215879019.jpg"/>
   </programme>
-  <programme start="20261220040230 +0100" stop="20261220042138 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">1148</length>
-    <episode-num system="onscreen">5602</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
-  </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261220030601 +0100" stop="20261220031601 +0100" channel="sx3">
-    <title lang="ca">Pop, la ciutat de paper</title>
-    <sub-title lang="ca">La llista dels sís</sub-title>
-    <desc lang="ca">En l'aventura poptàstica d'avui, és l'aniversari del Plom! Per celebrar-ho, els seus amics li han promès que faran realitat tot el que desitgi durant tot el dia. Però el Plom té unes expectatives una mica altes. Els amics podran fer-li la celebració que vol?</desc>
-    <length units="seconds">600</length>
-    <episode-num system="onscreen">46</episode-num>
+  <programme start="20261220085421 +0100" stop="20261220090454 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva una polissona</sub-title>
+    <desc lang="ca">La Patrulla Peluda se'n va a comptar pingüins i es troba una polissona al Patrullabús que s'escapa amb una màquina llevaneu!</desc>
+    <length units="seconds">633</length>
+    <episode-num system="onscreen">74</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -136,12 +134,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261220031601 +0100" stop="20261220032601 +0100" channel="sx3">
-    <title lang="ca">Pop, la ciutat de paper</title>
-    <sub-title lang="ca">La ruleta</sub-title>
-    <desc lang="ca">En l'aventura poptàstica d'avui, la Mà Amiga ha creat un joc nou espectacular! En Plom i la Mae-Mae estan empatats a punts. Qui guanyarà la partida?</desc>
-    <length units="seconds">600</length>
-    <episode-num system="onscreen">47</episode-num>
+  <programme start="20261220090454 +0100" stop="20261220091527 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">Les aventures de la Patrulla fent de cangur</sub-title>
+    <desc lang="ca">L'alcaldessa truca a la Patrulla Peluda perquè ajudi els seus nebots a baixar d'un arbre i de passada els facin de cangur.</desc>
+    <length units="seconds">633</length>
+    <episode-num system="onscreen">75</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -153,34 +151,34 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261220025932 +0100" stop="20261220032445 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">L'illa de Pantel·leria. La perla negra del Mediterrani</sub-title>
-    <desc lang="ca">A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.</desc>
-    <length units="seconds">1513</length>
-    <episode-num system="onscreen">35</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261220032445 +0100" stop="20261220041050 +0100" channel="c33">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 15</sub-title>
-    <desc lang="ca">Aquí us deixem un resum dels últims quatre capítols. Hem parlat de la medalla, del ratolí d'ordinador, del diccionari i del globus aerostàtic. I ens han visitat l'Anna Barrachina, actriu; la Violant Bonet, restauradora i conservadora d'art; l'Alidé Sans, cantautora aranesa; i en Toni Arbonés, escalador. Si us agrada el resum, aprofiteu per mirar els capítols sencers, que sempre hi ha més moments que mereixen ser vistos.</desc>
-    <length units="seconds">2765</length>
-    <episode-num system="onscreen">75</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
+  <programme start="20261220085523 +0100" stop="20261220094523 +0100" channel="c33">
+    <title lang="ca">Estàs igual!</title>
+    <sub-title lang="ca">De colònies!</sub-title>
+    <desc lang="ca">'Estàs igual!', un espai de televisió original, emotiu i sorprenent, en què els protagonistes tindran l'oportunitat de retrobar-se amb el seu passat.Presentat per l'actriu Cristina Brondo, l'objectiu de cada capítol és repetir una fotografia de grup que es va fer anys enrere. Les persones que protagonitzen el programa es van perdre la pista fa molt de temps, i per aconseguir reunir-les, ha calgut investigar, viatjar i convèncer-les.Pel camí, 'Estàs igual!' descobrirà com han canviat les vides dels protagonistes, comprovarà si tots afrontem amb la mateixa il·lusió la retrobada i també retirarà l'època en què es va fer la fotografia.</desc>
+    <length units="seconds">3000</length>
+    <episode-num system="onscreen">8</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
     <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
+  </programme>
+  <programme start="20261220094523 +0100" stop="20261220101316 +0100" channel="c33">
+    <title lang="ca">Històries del Liceu</title>
+    <sub-title lang="ca">El Liceu d'avui</sub-title>
+    <desc lang="ca">Aquest capítol pretén ser una aproximació a com la manera de produir les òperes ha canviat al llarg dels anys. Tindrà especial protagonisme l'estrena de Norma, amb el repartiment encapçalat per Marta Mathéu, a qui hem seguit al llarg dels capítols anteriors.Amb els anys, la tecnologia teatral i el Liceu han canviat. Un teatre avançat tècnicament i que va passar de ser un teatre del segle XIX al segle XXI; el teatre que es va cremar el 1994 i es va reobrir el 1999, va mantenir l'estètica anterior, però incorporant tota la tecnologia teatral actual.Expliquem que, en l'actualitat, l'espectacle operístic és punter pel que fa a l'ús de la tecnologia teatral més avançada, en contrast amb les produccions del passat. Comptem amb Enric Calpena, que ens presentarà els decorats de l'òpera Aida de Josep Mestres Cabanes. Ens fixem en com eren els decorats del passat (en 2D), i alhora que la voluntat era la de recrear escenes amb criteri historicista (com és el cas d'Aida). Aleshores ens preguntem si l'òpera és una bona manera per entendre la història, i si l'òpera ha estat una eina per influir en les mentalitats i fins i tot manipular la població.Alfons Flores (Escenògraf i col·laborador de La Fura dels Baus) ens fa un recorregut pel decorat de Norma; una producció estrenada a Londres totalment innovadora.Finalment, el gran dia de l'estrena s'acosta, i per això la soprano Marta Mathéu ja està a l'escenari amb el director musical -Domingo Hindoyán- preparant les seves actuacions. Entrevistem Jaume Tribó (mestre apuntador) i Glòria Nogué (responsable de sobretítols), per explicar que els oficis del passat (apuntador) i que conviuen amb els del present.Conversem amb Raquel García-Tomàs, compositora, que estrena una òpera al Liceu la temporada 2022/23 titulada Alexina B, i amb Arnau Tordera, que també estrena una òpera la temporada 2022/23, titulada La gata perduda.</desc>
+    <length units="seconds">1673</length>
+    <episode-num system="onscreen">4</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/4/2/1731078426224.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
