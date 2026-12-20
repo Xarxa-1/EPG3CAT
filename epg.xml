@@ -3,80 +3,68 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261219221123 +0100" stop="20261220004400 +0100" channel="tv3uhd">
-    <title lang="ca">Col·lapse</title>
-    <desc lang="ca">Amb la Pilar Eyre repassem com passaran les festes de Nadal les diferents monarquies europees.El xef Jordi Cruz visita el programa just abans de festes per parlar d'àpats nadalencs, de les seves 3 renovades estrelles Michelin, de conciliació familiar, de cuina i televisió i de gastronomia catalana. Una conversa familiar i divertida a plató amb sorpreses incloses. Juguem a l'amic invisible amb Àngel Llàcer i Carlos Latre. Regals imprevisibles i esbojarrats. Nova dosi de la secció 'El retrovisor' amb Darío Porras. Aquest cop repassem els llibres amb Sergi Pàmies, fem periodisme nadalenc amb Albert Montagut i encarem un repte, també nadalenc, de l'Anna Callís.I per tancar un programa tan divertit com solemne, ens visita la coral Messies Participatiu en directe amb el seu director, Marc Díaz, i 93 cantaires per interpretar 'El Messies' de Händel. Col·lapse, dissabte a la nit a les 22:10, amb Jordi González. </desc>
-    <length units="seconds">9157</length>
-    <episode-num system="onscreen">166</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">TALK-SHOW</category>
+  <programme start="20261220023001 +0100" stop="20261220040001 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12007</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261220004400 +0100" stop="20261220010526 +0100" channel="tv3uhd">
-    <title lang="ca">Marcians</title>
-    <sub-title lang="ca">Nadal en vers</sub-title>
-    <desc lang="ca">Per Nadal no cal parlar sempre de pastorets amb samarra ni cal enfilar-se a la cadira. O potser sí? Els poemes de Nadal es renoven constantment en la vivència particular de les persones, i enguany, a Marcians, convidem a recitar poemes nadalencs sis persones, cadascuna amb el seu estil i la seva vivència de les festes. Són el poeta recentment guardonat amb el Premi Nacional de Poesia 2026 per 'Sala Augusta seguit de Llengua Materna', Sebastià Alzamora, l'activista cultural i violoncel·lista manlleuenca Minerva Comerma, la cantant buriata Oyuna Baturova, el bibliotecari Jordi Garolera, el poeta Andreu Gomila i la jove cantant Kiani Vilar. </desc>
-    <length units="seconds">1286</length>
-    <episode-num system="onscreen">108</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
+  <programme start="20261220040001 +0100" stop="20261220050001 +0100" channel="tv3uhd">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Amadeu Casas</sub-title>
+    <desc lang="ca">Guitarrista de blues genuí i un dels pioners de l'estil de casa nostra. En aquesta ocasió, Casas ve en formació de trio i ens presenta una sessió en què repassa temes clàssics del seu repertori i estrena nou material que formarà part del seu pròxim disc. Matías Míguez al baix i Toni Pagès a la bateria acompanyen el guitarrista barceloní.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">21</episode-num>
+    <category lang="ca">MUSICALS</category>
     <category lang="ca">ALTRES</category>
     <rating>
-      <value>TOTS ELS PÚBLICS</value>
+      <value>PÚBLIC ADULT</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261219221123 +0100" stop="20261220004359 +0100" channel="tvi">
-    <title lang="ca">Col·lapse</title>
-    <desc lang="ca">Amb la Pilar Eyre repassem com passaran les festes de Nadal les diferents monarquies europees.El xef Jordi Cruz visita el programa just abans de festes per parlar d'àpats nadalencs, de les seves 3 renovades estrelles Michelin, de conciliació familiar, de cuina i televisió i de gastronomia catalana. Una conversa familiar i divertida a plató amb sorpreses incloses. Juguem a l'amic invisible amb Àngel Llàcer i Carlos Latre. Regals imprevisibles i esbojarrats. Nova dosi de la secció 'El retrovisor' amb Darío Porras. Aquest cop repassem els llibres amb Sergi Pàmies, fem periodisme nadalenc amb Albert Montagut i encarem un repte, també nadalenc, de l'Anna Callís.I per tancar un programa tan divertit com solemne, ens visita la coral Messies Participatiu en directe amb el seu director, Marc Díaz, i 93 cantaires per interpretar 'El Messies' de Händel. Col·lapse, dissabte a la nit a les 22:10, amb Jordi González. </desc>
-    <length units="seconds">9156</length>
-    <episode-num system="onscreen">166</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">TALK-SHOW</category>
+  <programme start="20261220023001 +0100" stop="20261220040001 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12007</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261220004359 +0100" stop="20261220010526 +0100" channel="tvi">
-    <title lang="ca">Marcians</title>
-    <sub-title lang="ca">Nadal en vers</sub-title>
-    <desc lang="ca">Per Nadal no cal parlar sempre de pastorets amb samarra ni cal enfilar-se a la cadira. O potser sí? Els poemes de Nadal es renoven constantment en la vivència particular de les persones, i enguany, a Marcians, convidem a recitar poemes nadalencs sis persones, cadascuna amb el seu estil i la seva vivència de les festes. Són el poeta recentment guardonat amb el Premi Nacional de Poesia 2026 per 'Sala Augusta seguit de Llengua Materna', Sebastià Alzamora, l'activista cultural i violoncel·lista manlleuenca Minerva Comerma, la cantant buriata Oyuna Baturova, el bibliotecari Jordi Garolera, el poeta Andreu Gomila i la jove cantant Kiani Vilar. </desc>
-    <length units="seconds">1287</length>
-    <episode-num system="onscreen">108</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
+  <programme start="20261220040001 +0100" stop="20261220050001 +0100" channel="tvi">
+    <title lang="ca">Blues a l'estudi</title>
+    <sub-title lang="ca">Amadeu Casas</sub-title>
+    <desc lang="ca">Guitarrista de blues genuí i un dels pioners de l'estil de casa nostra. En aquesta ocasió, Casas ve en formació de trio i ens presenta una sessió en què repassa temes clàssics del seu repertori i estrena nou material que formarà part del seu pròxim disc. Matías Míguez al baix i Toni Pagès a la bateria acompanyen el guitarrista barceloní.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">21</episode-num>
+    <category lang="ca">MUSICALS</category>
     <category lang="ca">ALTRES</category>
     <rating>
-      <value>TOTS ELS PÚBLICS</value>
+      <value>PÚBLIC ADULT</value>
     </rating>
     <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261219230000 +0100" stop="20261220003000 +0100" channel="324">
+  <programme start="20261220010000 +0100" stop="20261220060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12006</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261220003000 +0100" stop="20261220010000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">1800</length>
+    <length units="seconds">18000</length>
     <episode-num system="onscreen">12007</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
@@ -84,46 +72,62 @@
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261220060000 +0100" stop="20261220070000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12007</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261219225500 +0100" stop="20261220003117 +0100" channel="esport3">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Post Barça-R. Societat / J17</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">5777</length>
-    <episode-num system="onscreen">1820</episode-num>
+  <programme start="20261220024610 +0100" stop="20261220040230 +0100" channel="esport3">
+    <title lang="ca">Handbol</title>
+    <sub-title lang="ca">Barça-Ademar / Lliga Asobal / J14</sub-title>
+    <desc lang="ca">El conjunt d'Antonio Carlos Ortega ha guanyat tots els partits de Lliga. Els lleonesos, per contra, són a la part baixa de la classificació amb 3 victòries, 2 empats i 8 derrotes.</desc>
+    <length units="seconds">4580</length>
+    <episode-num system="onscreen">202</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/1/1700215879019.jpg"/>
   </programme>
-  <programme start="20261220003117 +0100" stop="20261220005000 +0100" channel="esport3">
+  <programme start="20261220040230 +0100" stop="20261220042138 +0100" channel="esport3">
     <title lang="ca">3CatInfo Esports</title>
     <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">1123</length>
+    <length units="seconds">1148</length>
     <episode-num system="onscreen">5602</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261220000842 +0100" stop="20261220003005 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Evolució</sub-title>
-    <desc lang="ca">Després de la seva victòria sobre Ladybug, ara el Monarca està en possessió del prodigi del conill i és capaç de fer servir el poder de viatjar en el temps. El supermalvat vol tornar a algun moment del passat en què Ladybug i el Gat Noir eren vulnerables i aprofitar-ho per apoderar-se dels seus prodigis. Els nostres herois s'han d'enfrontar amb l'enemic en una cursa a través del temps... i d'aventures del passat.</desc>
-    <length units="seconds">1283</length>
-    <episode-num system="onscreen">105</episode-num>
+  <programme start="20261220030601 +0100" stop="20261220031601 +0100" channel="sx3">
+    <title lang="ca">Pop, la ciutat de paper</title>
+    <sub-title lang="ca">La llista dels sís</sub-title>
+    <desc lang="ca">En l'aventura poptàstica d'avui, és l'aniversari del Plom! Per celebrar-ho, els seus amics li han promès que faran realitat tot el que desitgi durant tot el dia. Però el Plom té unes expectatives una mica altes. Els amics podran fer-li la celebració que vol?</desc>
+    <length units="seconds">600</length>
+    <episode-num system="onscreen">46</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -132,12 +136,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261220003005 +0100" stop="20261220005048 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Multiplicació</sub-title>
-    <desc lang="ca">La Marinette està convençuda que els seus sentiments envers l'Adrien van ser la causa de la derrota quan es va enfrontar al Monarca com a Ladybug. Per això decideix renunciar al seu amor pel seu company d'institut. A més, com a Ladybug, es prepara per lluitar, amb l'ajuda del Gat Noir, contra un Monarca més poderós que mai. Però van passant els dies i no apareix cap akumatitzat que atemoreixi París. Podria ser que el Monarca s'hagués rendit?</desc>
-    <length units="seconds">1243</length>
-    <episode-num system="onscreen">106</episode-num>
+  <programme start="20261220031601 +0100" stop="20261220032601 +0100" channel="sx3">
+    <title lang="ca">Pop, la ciutat de paper</title>
+    <sub-title lang="ca">La ruleta</sub-title>
+    <desc lang="ca">En l'aventura poptàstica d'avui, la Mà Amiga ha creat un joc nou espectacular! En Plom i la Mae-Mae estan empatats a punts. Qui guanyarà la partida?</desc>
+    <length units="seconds">600</length>
+    <episode-num system="onscreen">47</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -149,12 +153,12 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261220000334 +0100" stop="20261220002843 +0100" channel="c33">
+  <programme start="20261220025932 +0100" stop="20261220032445 +0100" channel="c33">
     <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Les Açores. L'energia dels volcans</sub-title>
-    <desc lang="ca">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
-    <length units="seconds">1509</length>
-    <episode-num system="onscreen">33</episode-num>
+    <sub-title lang="ca">L'illa de Pantel·leria. La perla negra del Mediterrani</sub-title>
+    <desc lang="ca">A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.</desc>
+    <length units="seconds">1513</length>
+    <episode-num system="onscreen">35</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
@@ -163,19 +167,20 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261220002843 +0100" stop="20261220005353 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Santorini. Un cataclisme llegendari</sub-title>
-    <desc lang="ca">A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1</desc>
-    <length units="seconds">1510</length>
-    <episode-num system="onscreen">34</episode-num>
+  <programme start="20261220032445 +0100" stop="20261220041050 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">Millors moments - setmana 15</sub-title>
+    <desc lang="ca">Aquí us deixem un resum dels últims quatre capítols. Hem parlat de la medalla, del ratolí d'ordinador, del diccionari i del globus aerostàtic. I ens han visitat l'Anna Barrachina, actriu; la Violant Bonet, restauradora i conservadora d'art; l'Alidé Sans, cantautora aranesa; i en Toni Arbonés, escalador. Si us agrada el resum, aprofiteu per mirar els capítols sencers, que sempre hi ha més moments que mereixen ser vistos.</desc>
+    <length units="seconds">2765</length>
+    <episode-num system="onscreen">75</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
