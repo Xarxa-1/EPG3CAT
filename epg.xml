@@ -3,67 +3,69 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261221060000 +0100" stop="20261221080000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12016</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261221165848 +0100" stop="20261221174614 +0100" channel="tv3uhd">
+    <title lang="ca">El paradís de les senyores</title>
+    <desc lang="ca">En aquest episodi, entre altres coses, avui és el dia que es farà la inauguració de la residència per a mares solteres. I també a la nit hi haurà una recepció al Cercle per agrair als socis la seva col·laboració econòmica en el projecte. També avui, i amb motiu de la inauguració, l'Adelaide i la Marta tornaran de Ginebra. Que l'Adelaide torni crea problemes a la Flora i a en Marcello, per diferents motius. I que torni la Marta n'hi crea a la Matilde. També la Rosa i l'Armando pateixen per les mentides que han hagut de dir a la mare de la Rosa, que, a més, avui anirà a sopar amb ells.</desc>
+    <length units="seconds">2846</length>
+    <episode-num system="onscreen">988</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261221080000 +0100" stop="20261221103000 +0100" channel="tv3uhd">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">4737</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261221174614 +0100" stop="20261221183447 +0100" channel="tv3uhd">
+    <title lang="ca">El paradís de les senyores</title>
+    <desc lang="ca">En aquest episodi, entre altres coses, avui és el dia que la Wanda, molt enfadada amb la Rosa i l'Armando per les mentides que li han dit, se'n tornarà a Bolonya, i la Rosa encara no ha pogut parlar amb ella per aclarir les coses. En Botteri ja ha tornat de Londres, i al Paradís s'acaben de perfilar els detalls de la desfilada de les noves col·leccions, que aquest cop es presentaran juntes, amb els maniquins desfilant en parella i mostrant alhora la col·lecció femenina i la masculina. I en Vittorio vol que hi hagi també dos models que siguin persones del Paradís i no professionals.</desc>
+    <length units="seconds">2913</length>
+    <episode-num system="onscreen">989</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261221060000 +0100" stop="20261221080000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12016</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261221170028 +0100" stop="20261221173951 +0100" channel="tvi">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">En Claudi no es rendeix amb l'Estel</sub-title>
+    <desc lang="ca">En Claudi es nega a pagar el detectiu perquè no ha trobat l'Estel. Té un pla B, però el detectiu vol els seus diners i, de passada, venjança. En Joan sabrà què està fent en Lluís amb en Nil i la Marina. A casa de l'Ernest, neix una curiosa complicitat entre dues generacions. La dona d'en Casellas s'ha quedat sense feina. Els germans Pereira volen fer alguna cosa pel pare. I en Nil i la Mireia, sols i descentrats, coincideixen al celler i es fan confidències.</desc>
+    <length units="seconds">2363</length>
+    <episode-num system="onscreen">187</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELENOVEL·LA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
-  <programme start="20261221080000 +0100" stop="20261221103000 +0100" channel="tvi">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">4737</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261221173951 +0100" stop="20261221183447 +0100" channel="tvi">
+    <title lang="ca">Documental</title>
+    <sub-title lang="ca">Postals &amp; Memòria</sub-title>
+    <desc lang="ca">'Postals &amp; Memòria' (2016), una producció de La Perifèrica Produccions i Alè Produccions en coproducció amb Televisió de Catalunya, TVE, IB3 i amb la participació del Consell de Mallorca i l'Agència de Turisme de les illes Balears.La vida de Josep Planas és una vida marcada per la utopia turística. És també la vida d'un atleta accidental, la d'un empresari que topa amb l'èxit de manera casual, la d'un home que descobreix la poesia a través de la imatge. Josep Planas i Montanyà és, entre moltes altres coses, un fotògraf i un col·leccionista compulsiu. És també el fundador de Casa Planas. I als arxius de Casa Planas, hi descansa una part important de la història del turisme a Espanya.En realitat seria molt atrevit dir que Josep Planas va ser l'inventor de la postal. Va ser, no obstant, el primer a entendre que la seva elaboració s'havia de realitzar des d'una perspectiva industrial. Després de gairebé sis dècades d'activitat ininterrompuda, el seu arxiu dormita, ara, a la vora de les ruïnes del vell cinema Lumière. Al magatzem de Sant Ferran hi ha la seva vida sencera: la passió per la mar, el descobriment del souvenir, una posta de sol amb quaranta anys d'història, un helicòpter, una corresponsalia –la de Televisió Espanyola- i els vestigis de vint-i-dos establiments dedicats a cultivar una fantasia col·lectiva: la del turisme com a manera d'evasió.Direcció i guió: Cesc Mulet i Pablo Bujosa RodríguezImatge: Jaume Caldentey Edició: Ángel García Direcció de producció: Bàrbara Ferrer Producció executiva La Perifèrica: Cesc Mulet Producció executiva Alé Produccions: Pablo Bujosa Rodríguez Producció executiva TVE: Andrés LuqueProducció executiva TVC: Jordi Ambròs Producció executiva IB3: Nacho Tejedor Producció delegada TVE: Angélica López Producció delegada TVC: Joan PavónNarració: Carme CalvellMúsica original: Oídos SordosTractament literari: Nadal Suau</desc>
+    <length units="seconds">3296</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261221060000 +0100" stop="20261221080000 +0100" channel="324">
+  <programme start="20261221160000 +0100" stop="20261221170000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12016</episode-num>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12019</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -72,59 +74,59 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261221080000 +0100" stop="20261221103000 +0100" channel="324">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">4737</episode-num>
+  <programme start="20261221170000 +0100" stop="20261221183000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12020</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261221063351 +0100" stop="20261221081445 +0100" channel="esport3">
-    <title lang="ca">Gol a gol</title>
-    <sub-title lang="ca">Anàlisi de la jornada / J17 / Diumenge</sub-title>
-    <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">6054</length>
-    <episode-num system="onscreen">1821</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
+  <programme start="20261221164231 +0100" stop="20261221173338 +0100" channel="esport3">
+    <title lang="ca">Viure amb els volcans</title>
+    <sub-title lang="ca">Volcans sagrats</sub-title>
+    <desc lang="ca">En aquest primer episodi, dedicat als volcans sagrats, coneixerem les divinitats que des de fa mil·lennis s'han associat als fenòmens volcànics, en un intent de la humanitat de comprendre l'activitat d'aquests gegants de foc i d'evitar-ne les pitjors conseqüències, sempre des del respecte i el sentiment de pertinença a una mateixa realitat natural. La ciència i la fe col·laboren per entendre i apreciar els volcans des d'una perspectiva més completa.</desc>
+    <length units="seconds">3067</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
   </programme>
-  <programme start="20261221081445 +0100" stop="20261221095512 +0100" channel="esport3">
-    <title lang="ca">Futbol</title>
-    <sub-title lang="ca">Logronyo-FC Barcelona / Copa de la Reina / Vuitens de final</sub-title>
-    <desc lang="ca">Les blaugranes comencen a la Rioja la defensa del títol, que han guanyat consecutivament en les 3 últimes edicions.</desc>
-    <length units="seconds">6027</length>
-    <episode-num system="onscreen">74</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261221173338 +0100" stop="20261221175915 +0100" channel="esport3">
+    <title lang="ca">Els hotels més remots del món</title>
+    <sub-title lang="ca">Tree hotel</sub-title>
+    <desc lang="ca">El Kent, el fundador, la seva dona Brita, i la seva filla Sofia, tots nascuts en un poble veí, són els fundadors i els amfitrions acollidors d'aquest extraordinari hotel. Actualment l'Hotel dels arbres compta amb 7 cabanes, de les més luxoses a les més exuberants, totes creades per grans noms de l'arquitectura sueca. El concepte clau d'aquest lloc és l'harmonia amb la natura: aïllats a les seves cabanes a les capçades dels arbres, els hostes perden gradualment la seva concepció urbana i es deixen endur pel paisatge.</desc>
+    <length units="seconds">1537</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/1/6/1761902485361.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261221072049 +0100" stop="20261221073154 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla queda clavada</sub-title>
-    <desc lang="ca">El camió de bombers d'en Marshall es torna magnètic i provoca un autèntic caos metàl·lic!</desc>
-    <length units="seconds">665</length>
-    <episode-num system="onscreen">137</episode-num>
+  <programme start="20261221165139 +0100" stop="20261221170116 +0100" channel="sx3">
+    <title lang="ca">El Mic i els seus amics</title>
+    <sub-title lang="ca">Els vellets passegen pel camí de Nadal</sub-title>
+    <desc lang="ca">'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
+    <length units="seconds">577</length>
+    <episode-num system="onscreen">461</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -133,23 +135,29 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261221073154 +0100" stop="20261221075300 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">- La Patrulla Marina salva el Patrullaveixell piratejat</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">1266</length>
-    <episode-num system="onscreen">205</episode-num>
+  <programme start="20261221170116 +0100" stop="20261221171130 +0100" channel="sx3">
+    <title lang="ca">El Mic i els seus amics</title>
+    <sub-title lang="ca">Cançons per tot arreu</sub-title>
+    <desc lang="ca">Per despertar-se, per fer de pirata... cantar cançons sempre va bé!</desc>
+    <length units="seconds">614</length>
+    <episode-num system="onscreen">478</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+    <rating>
+      <value>INFANTIL</value>
+    </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261221070309 +0100" stop="20261221072911 +0100" channel="c33">
+  <programme start="20261221163957 +0100" stop="20261221171241 +0100" channel="c33">
     <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Nutrició: buscant l’equilibri</sub-title>
-    <desc lang="ca">Fa nou anys, en Joel Lafiguera era un nen obès. Va arribar a pesar 95 quilos. Ara que té 18 anys, la reportera Georgina Pujol el retroba per veure com ha evolucionat. En aquest capítol, entenem per què els aliments més greixosos i calòrics, enganxen tant. I per què el sucre és l'enemic més dolç, que fins i tot altera l'estat anímic. Els nens canvien l'entrepà de berenar per brioixeria industrial. I aquest només és un dels motius que fan que a Catalunya, un de cada 4 nens, d'entre 3 i 12 anys, tingui un excés de pes i de greix.</desc>
-    <length units="seconds">1562</length>
-    <episode-num system="onscreen">179</episode-num>
+    <sub-title lang="ca">Dissenyant el teclat català</sub-title>
+    <desc lang="ca">Per què usem el teclat QWERTY si no és ergonòmic? No seria millor que els dits més hàbils pitgessin les lletres més usades? Un viatge per la història de la màquina d'escriure i la impressora que descobreix la relació entre tecnologia i llenguatge.A proposta de Quèquicom, l'enginyer lingüístic Lluís de Yzaguirre de la UPF, i Joan Montané, membre de Softcatalà, dissenyen una nova disposició del teclat adaptada a la llengua catalana. Amb aquest nou teclat podríem escriurem més de pressa i reduiríem lesions a mans i canells. El teclat Qwerty, té per fi un teclat alternatiu més adequat. Un reportatge de: Pere Renom i Cari Pardo</desc>
+    <length units="seconds">1964</length>
+    <episode-num system="onscreen">217</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
@@ -158,14 +166,14 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261221072911 +0100" stop="20261221081431 +0100" channel="c33">
-    <title lang="ca">El Foraster</title>
-    <sub-title lang="ca">Arsèguel</sub-title>
-    <desc lang="ca">Aquesta setmana el Foraster arriba a Arsèguel, el poble més petit de tots els que ha visitat fins ara. Arsèguel és com una escala de veïns, només hi viuen 40 persones. En aquest poblet de l'Alt Urgell el Foraster viatjarà a través del temps. Amb la Neus de la fàbrica de llanes retrocedirà fins al 1850, on descobrirà el primer ordinador de la història, i amb l'última lletera del poble saltarà fins al 1986. Per cert, una lletera que servia per transportar llet, persones i, també, morts. A Arsèguel el Foraster no només aprendrà història. També farà classes de llengua i descobrirà un verb nou que serveix per a tot: funyir. Aquest poblet del Pirineu lleidatà és petit, petit, però està sota un decorat enorme, extraordinari: el Cadí.</desc>
-    <length units="seconds">2720</length>
-    <episode-num system="onscreen">21</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">VARIETATS</category>
+  <programme start="20261221171241 +0100" stop="20261221174239 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">Inundacions: quan el riu reclama el què és seu</sub-title>
+    <desc lang="ca">Aquests últims dies, les pluges intenses han posat al límit els últims trams del riu Besòs, el Fluvià i molts petits rius i rieres. Gairebé la meitat dels municipis catalans, uns 400, tenen edificacions en llocs amb un risc alt d'inundacions. La majoria són a la costa i al Pirineu. Aquest estiu, a la Vall d'Aran, el desbordament dels rius va provocar el caos. L'aigua es va endur cases, càmpings i carreteres. La reportera Georgina Pujol va a la Vall d'Aran per analitzar un dels factors clau de les inundacions: es construeix en zones fluvials, llocs que el riu ja ha envaït d'altres vegades, malgrat que es pot anticipar que ho tornarà a fer. Perquè el riu sempre acaba reclamant el que és seu. I els científics adverteixen que el canvi climàtic pot incrementar les inundacions en el futur.</desc>
+    <length units="seconds">1798</length>
+    <episode-num system="onscreen">218</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
