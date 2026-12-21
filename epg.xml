@@ -3,78 +3,96 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261220220736 +0100" stop="20261220234123 +0100" channel="tv3uhd">
-    <title lang="ca">Vèrtex</title>
-    <desc lang="ca">Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.</desc>
-    <length units="seconds">5627</length>
-    <episode-num system="onscreen">10</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">ENTREVISTES</category>
+  <programme start="20261221001910 +0100" stop="20261221015406 +0100" channel="tv3uhd">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Dos són multitud</sub-title>
+    <desc lang="ca">DOS SÓN MULTITUD 'La tres tres grande classe'Direcció: Frédéric QuiringGuió: Frédéric QuiringProducció: TF1 Films Production, Les Films du 24, Umedia, Union Générale cinématographiqueAny: 2022Durada: 105País: FrançaMúsica: Matthieu GonetFotografia: Frédéric NoirhommeIntèrprets: Melha Bedia, Audrey Fleurot, François Berléand, Arié Elmaleh, Nissim Renard, Matteo Salamone, Vincent LecuyerDesprés de cinc anys suportant unes condicions laborals terribles, amb uns alumnes adolescents que li fan la vida impossible, la Sofia, una professora de francès de secundària, per fi veu com li accepten la sol·licitud de trasllat a l'Institut Francès de Barcelona. Però, quan ja està a punt de fer les maletes per començar una nova vida, li diuen que hi ha una altra candidata a la plaça, una professora d'una escola catòlica amb un currículum impecable i més qualificada que ella. La Sofia, que ja no aguanta més a la plaça actual, estarà disposada a tot per imposar-se a la rival, encara que calgui recórrer a mètodes poc ortodoxos, com ara inventar-se una associació d'alfabetització d'adults per sumar més punts davant de les autoritats educatives o fingir una situació familiar dramàtica que justifiqui el trasllat.</desc>
+    <credits>
+      <director>Frédéric Quiring</director>
+      <writer>Frédéric Quiring</writer>
+      <actor>Melha Bedia</actor>
+      <actor>Audrey Fleurot</actor>
+      <actor>François Berléand</actor>
+      <actor>Arié Elmaleh</actor>
+      <actor>Nissim Renard</actor>
+      <actor>Matteo Salamone</actor>
+      <actor>Vincent LecuyerDesprés de cinc anys suportant unes condicions laborals terribles</actor>
+      <actor>amb uns alumnes adolescents que li fan la vida impossible</actor>
+      <actor>la Sofia</actor>
+      <actor>una professora de francès de secundària</actor>
+      <actor>per fi veu com li accepten la sol·licitud de trasllat a l'Institut Francès de Barcelona. Però</actor>
+      <actor>quan ja està a punt de fer les maletes per començar una nova vida</actor>
+      <actor>li diuen que hi ha una altra candidata a la plaça</actor>
+      <actor>una professora d'una escola catòlica amb un currículum impecable</actor>
+      <actor>més qualificada que ella. La Sofia</actor>
+      <actor>que ja no aguanta més a la plaça actual</actor>
+      <actor>estarà disposada a tot per imposar-se a la rival</actor>
+      <actor>encara que calgui recórrer a mètodes poc ortodoxos</actor>
+      <actor>com ara inventar-se una associació d'alfabetització d'adults per sumar més punts davant de les autoritats educatives o fingir una situació familiar dramàtica que justifiqui el trasllat.</actor>
+    </credits>
+    <length units="seconds">5696</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-  </programme>
-  <programme start="20261220234123 +0100" stop="20261221001724 +0100" channel="tv3uhd">
-    <title lang="ca">Gent amb DO</title>
-    <sub-title lang="ca">DO Cava</sub-title>
-    <desc lang="ca">Les bombolles són molt més que una celebració. En aquest viatge descobrim la DO Cava des del seu cor, Sant Sadurní d'Anoia, per entendre com la paciència, el temps i l'exigència han convertit aquest escumós en un dels grans vins del món. L'Empar conversa amb elaboradores, periodistes i enòlogues que ens ajudaran a entendre els secrets del xarel·lo, el macabeu i la parellada, passejarà entre vinyes històriques i entra en caves centenàries on cada ampolla explica una història. Un recorregut que acaba demostrant que el cava no és només un vi per brindar, sinó una forma d'entendre l'alegria. Quin és el do de la DO Cava?</desc>
-    <length units="seconds">2161</length>
-    <episode-num system="onscreen">7</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">SÈRIE DOCUMENTAL</category>
-    <rating>
-      <value>PÚBLIC ADULT</value>
-    </rating>
-    <subtitles type="teletext"/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261220220736 +0100" stop="20261220234123 +0100" channel="tvi">
-    <title lang="ca">Vèrtex</title>
-    <desc lang="ca">Hi ha notícies que només s'entenen quan s'observen des de diferents perspectives. Amb aquesta premissa neix 'Vèrtex', el nou programa d'actualitat setmanal que converteix la complexitat dels grans temes en una conversa rigorosa, visual i propera. El programa ofereix una mirada transversal dels assumptes que han marcat la setmana i dels que definiran la que està a punt de començar.</desc>
-    <length units="seconds">5627</length>
-    <episode-num system="onscreen">10</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">ENTREVISTES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-  </programme>
-  <programme start="20261220234123 +0100" stop="20261221001724 +0100" channel="tvi">
-    <title lang="ca">Gent amb DO</title>
-    <sub-title lang="ca">DO Cava</sub-title>
-    <desc lang="ca">Les bombolles són molt més que una celebració. En aquest viatge descobrim la DO Cava des del seu cor, Sant Sadurní d'Anoia, per entendre com la paciència, el temps i l'exigència han convertit aquest escumós en un dels grans vins del món. L'Empar conversa amb elaboradores, periodistes i enòlogues que ens ajudaran a entendre els secrets del xarel·lo, el macabeu i la parellada, passejarà entre vinyes històriques i entra en caves centenàries on cada ampolla explica una història. Un recorregut que acaba demostrant que el cava no és només un vi per brindar, sinó una forma d'entendre l'alegria. Quin és el do de la DO Cava?</desc>
-    <length units="seconds">2161</length>
-    <episode-num system="onscreen">7</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">SÈRIE DOCUMENTAL</category>
-    <rating>
-      <value>PÚBLIC ADULT</value>
-    </rating>
     <previously-shown/>
+    <icon src="jpg/7/9/1770798409797.jpg"/>
   </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261220210000 +0100" stop="20261220230000 +0100" channel="324">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">7423</episode-num>
+  <programme start="20261221015406 +0100" stop="20261221040000 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">7554</length>
+    <episode-num system="onscreen">12015</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261220230000 +0100" stop="20261221003000 +0100" channel="324">
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261221010000 +0100" stop="20261221020000 +0100" channel="tvi">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12014</episode-num>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12015</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261221010000 +0100" stop="20261221060000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">12015</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261221060000 +0100" stop="20261221080000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12016</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -86,11 +104,11 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261220225500 +0100" stop="20261221003117 +0100" channel="esport3">
+  <programme start="20261221005159 +0100" stop="20261221023129 +0100" channel="esport3">
     <title lang="ca">Gol a gol</title>
     <sub-title lang="ca">Anàlisi de la jornada / J17 / Diumenge</sub-title>
     <desc lang="ca">'Gol a gol' us ofereix els resums dels partits de futbol de Primera i Segona Divisió. Presentat per Jordi Grau a Esport3, cada dissabte i cada diumenge podeu veure les millors imatges de la jornada de Lliga amb l'anàlisi dels experts, amb especial atenció als equips catalans, sobretot el Barça, el Girona i l'Espanyol.</desc>
-    <length units="seconds">5777</length>
+    <length units="seconds">5970</length>
     <episode-num system="onscreen">1821</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">MAGAZINE</category>
@@ -98,29 +116,31 @@
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/2/1/1698144123212.jpg"/>
   </programme>
-  <programme start="20261221003117 +0100" stop="20261221004756 +0100" channel="esport3">
+  <programme start="20261221023129 +0100" stop="20261221030259 +0100" channel="esport3">
     <title lang="ca">3CatInfo Esports</title>
     <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">999</length>
+    <length units="seconds">1890</length>
     <episode-num system="onscreen">5603</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261220224138 +0100" stop="20261220230249 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">L'aligot llop</sub-title>
-    <desc lang="ca">Mentre passeja pel desert de Sonora, el Martin troba un 'aligot llop'. Se'n torna corrents a la nau Tortuga per explicar-ho a tothom, però el Chris li diu que no hi ha cap animal que es digui així, que el que ha vist és un aligot de Harris. El Martin s'entesta a demostrar que a aquests rapinyaires, se'ls hauria de canviar el nom i proposa a l'equip dels germans Kratt una missió per conèixer millor aquests ocells tan espectaculars.</desc>
-    <length units="seconds">1271</length>
-    <episode-num system="onscreen">143</episode-num>
+  <programme start="20261221013447 +0100" stop="20261221015619 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Deflagració, la decisió dels kwamis (2a part)</sub-title>
+    <desc lang="ca">Al Monarca se li presenta una oportunitat que no està disposat a deixar passar. El món està a punt de canviar de dalt a baix i no sembla que hi hagi ningú capaç d'impedir-ho, perquè el kwamis han pres una decisió que ha fet que la Marinette i l'Adrien es distreguin completament de les seves responsabilitats. Per bé i per mal.</desc>
+    <length units="seconds">1292</length>
+    <episode-num system="onscreen">115</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -129,12 +149,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261220230249 +0100" stop="20261220231356 +0100" channel="sx3">
-    <title lang="ca">La tropa del corral</title>
-    <sub-title lang="ca">En Mac se'n va d'excursió</sub-title>
-    <desc lang="ca">En Sam està amoïnat perquè en Mac se'n vol anar tot sol al parc i la Tropa el convenç perquè li ho permeti, ja que ells el vigilaran durant tot el camí. Quan en Mac descobreix que el segueixen, arrenca a córrer i la passejadeta es converteix en una fugida en tota regla.</desc>
-    <length units="seconds">667</length>
-    <episode-num system="onscreen">19</episode-num>
+  <programme start="20261221015619 +0100" stop="20261221021823 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Perfecció</sub-title>
+    <desc lang="ca">Què faria la Marinette sense els seus amics? Tota la colla han decidit fer el que puguin per ajudar-la a acostar-se a l'Adrien. Aquesta vegada, els ha de sortir bé. Però la Marinette sempre és capaç de sorprendre. Ningú li ha explicat res i ningú sap que ella també té un pla infal·lible per dir-li a l'Adrien el que sent per ell. Tots descobriran que és millor dir les coses clares als amics per evitar malentesos... que podrien provocar que algú acabés akumatitzat!</desc>
+    <length units="seconds">1324</length>
+    <episode-num system="onscreen">116</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -146,25 +166,11 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261220224915 +0100" stop="20261220233639 +0100" channel="c33">
-    <title lang="ca">El Sàhara verd</title>
-    <desc lang="ca">Conèixer el passat del Sàhara ens podria ajudar a preveure el futur i tenir més eines per afrontar el canvi climàtic que ja sembla inevitable. Qui eren els humans que hi vivien quan el Sàhara era un paradís verd poblat d'animals salvatges? Quin gran canvi climàtic van viure, com va repercutir en la flora i la fauna i com va afectar el seu estil de vida? Els científics intenten desxifrar els secrets del Sàhara verd amb l'ajuda dels últims avenços tecnològics, tant des de museus i laboratoris com sobre el terreny.Página 1 de 1</desc>
-    <length units="seconds">2844</length>
-    <episode-num system="onscreen">2</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/1/1784276907714.jpg"/>
-  </programme>
-  <programme start="20261220233639 +0100" stop="20261221011002 +0100" channel="c33">
-    <title lang="ca">Visca els microbis</title>
-    <sub-title lang="ca">Visca els microbis</sub-title>
-    <desc lang="ca">Des de la dècada de 1960, la prevalença de les anomenades malalties atòpiques, com ara les al·lèrgies al pol·len i a certs aliments, així com l'asma i l'èczema, s'ha duplicat cada deu anys als països industrialitzats. Fa 50 anys, aquestes afeccions les patia el 5% de la població, en comparació amb el 35% actual. En aquest documental, la directora Marie-Monique Robin entrevista una vintena d'investigadors capdavanters per esbrinar els motius d'aquest canvi. Tot indica que l'exposició als microbis, especialment a la infància, podria tenir un efecte protector davant d'aquestes malalties que l'estil de vida urbà ens ha fet perdre.</desc>
-    <length units="seconds">5603</length>
+  <programme start="20261221011003 +0100" stop="20261221015942 +0100" channel="c33">
+    <title lang="ca">1979: L'any de la Revolució Islamista</title>
+    <sub-title lang="ca">1r episodi: Del gener al juny</sub-title>
+    <desc lang="ca">Aquesta primera part del documental explica que la dècada del 1970 va portar una ràpida modernització i una ràpida liberalització social als països de l'Orient Mitjà. Però l'any 1979, un seguit d'esdeveniments van esvair les ideologies que ho havien fet possible. L'Iran, sumit en l'anarquia després del col·lapse del règim prooccidental del xa, va viure el retorn triomfal de Ruhollah Khomeini, que tornava de l'exili. Els islamistes de tota la regió estaven exultants. Mentrestant, a Egipte, la tensa preparació de la firma d'un tractat de pau amb Israel per part del president Sadat va desencadenar una violenta reacció dels islamistes egipcis. En aquest context, van sorgir dues crisis més: una al govern comunista de l'Afganistan, s'havia d'enfrontar amb els insurgents, i una altra al govern de l'Aràbia Saudita, que havia d'afrontar les conseqüències de la Revolució Iraniana a casa seva.</desc>
+    <length units="seconds">2979</length>
     <episode-num system="onscreen">1</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
@@ -173,7 +179,22 @@
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/6/1797324098865.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/6/1743670818060.jpg"/>
+  </programme>
+  <programme start="20261221015942 +0100" stop="20261221024738 +0100" channel="c33">
+    <title lang="ca">1979: L'any de la Revolució Islamista</title>
+    <sub-title lang="ca">2n episodi: Del juliol al desembre</sub-title>
+    <desc lang="ca">Aquesta segona part del documental explica que l'estiu del 1979, Khomeini va consolidar el seu poder a l'Iran i que, influïda per la propaganda del govern revolucionari, la població xiïta d'Al-Qatif, a l'Aràbia Saudita, es va rebel·lar. Paral·lelament a aquesta revolta i impulsat pel mateix fervor revolucionari que s'havia estès per la regió, es va produir el setge de la Meca. Un grup extremista va tenir dues setmanes ocupada la Gran Mesquita de la Meca i va proclamar l'arribada del mahdí. El govern va resoldre la crisi però posteriorment va decidir adoptar polítiques més radicals i antiliberals per apaivagar els islamistes i els conservadors. El documental també explica que els últims dies del 1979, la Unió Soviètica va ocupar l'Afganistan i que a partir d'aquí, es va intensificar un conflicte que va portar la insurgència jihadista a tot el món.</desc>
+    <length units="seconds">2876</length>
+    <episode-num system="onscreen">2</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/6/1743670818060.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
