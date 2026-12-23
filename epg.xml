@@ -3,26 +3,25 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261223080007 +0100" stop="20261223103000 +0100" channel="tv3uhd">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">8993</length>
-    <episode-num system="onscreen">4739</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261223170242 +0100" stop="20261223174914 +0100" channel="tv3uhd">
+    <title lang="ca">El paradís de les senyores</title>
+    <desc lang="ca">En aquest episodi, entre altres coses, la Marta ha decidit ser la tutora legal de la Rita per evitar que li prenguin el nen perquè és menor d'edat, però quan li arriben els papers que li calen per poder fer els tràmits tindrà una sorpresa molt inesperada. Avui és el dia que hi ha les dues desfilades alhora, tant a Milà Moda com al Paradís. En Vittorio i en Roberto veuen que la Flora i la Maria es desitgen bona sort mútuament, i això els suggereix una sèrie de reflexions. L'Adelaide assistirà a la del Paradís però el que veurà a la passarel·la li farà abandonar la desfilada abans d'hora.</desc>
+    <length units="seconds">2792</length>
+    <episode-num system="onscreen">992</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
   </programme>
-  <programme start="20261223103000 +0100" stop="20261223135500 +0100" channel="tv3uhd">
-    <title lang="ca">Tot es mou</title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="seconds">12300</length>
-    <episode-num system="onscreen">1876</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">MAGAZINE</category>
+  <programme start="20261223174914 +0100" stop="20261223183617 +0100" channel="tv3uhd">
+    <title lang="ca">El paradís de les senyores</title>
+    <desc lang="ca">En aquest episodi, entre altres coses, la Marta i l'Adelaide intenten resoldre l'inesperat problema burocràtic que ha aparegut, però l'assumpte es complica i ara serà necessari informar-ne a en Vittorio. En Roberto li diu a la Rosa si voldria fer articles per al Paradís Market, ocasionalment. La Maria rep una trucada: l'avisen que en Vito ha tingut un accident. L'Adelaide es mostra molt suspicaç pel que fa a la relació d'en Marcello i la Rosa. I avui és el dia del concurs del ball, i la Delia i la Irene continuen desitjant que l'Elvira no pugui ballar amb en Tullio.</desc>
+    <length units="seconds">2823</length>
+    <episode-num system="onscreen">993</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
@@ -31,80 +30,30 @@
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261223080007 +0100" stop="20261223103000 +0100" channel="tvi">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">8993</length>
-    <episode-num system="onscreen">4739</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
-  </programme>
-  <programme start="20261223103000 +0100" stop="20261223135500 +0100" channel="tvi">
-    <title lang="ca">Tot es mou</title>
-    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
-    <length units="seconds">12300</length>
-    <episode-num system="onscreen">1876</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">MAGAZINE</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261223080000 +0100" stop="20261223103000 +0100" channel="324">
-    <title lang="ca">Matins</title>
-    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
-    <length units="seconds">9000</length>
-    <episode-num system="onscreen">4739</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
-  </programme>
-  <programme start="20261223103000 +0100" stop="20261223120000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12035</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261223170337 +0100" stop="20261223174121 +0100" channel="tvi">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">En Claudi troba l'Estel</sub-title>
+    <desc lang="ca">El pla alternatiu funciona i en Claudi es reuneix amb l'Estel, però la Lídia n'està al corrent i també té un pla de venjança. En Casellas fa el cor fort per animar la Laura a trobar feina, però avui sabrem què és el que li passa a ell. La Mercè s'adona que en Mauri és perillós i creu que té una possible solució. Desesperat per la falta de diners, en Joan rep una oferta per tornar a traficar. Avui, en ple negoci descobrirà una cosa que el deixarà bocabadat... i indignat.</desc>
+    <length units="seconds">2264</length>
+    <episode-num system="onscreen">189</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELENOVEL·LA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <channel id="esport3">
-    <display-name>ESPORT3</display-name>
-  </channel>
-  <programme start="20261223085029 +0100" stop="20261223101516 +0100" channel="esport3">
-    <title lang="ca">Futbol sala</title>
-    <sub-title lang="ca">Noia FS-Barça / Primera Divisió / J4</sub-title>
-    <desc lang="ca">Partit pendent que es va ajornar per l'alerta de pluges d'octubre. Els blaugranes, que es volen consolidar a la 2a posició, s'enfronten a l'equip corunyès del Noia Portus Apostoli que és 4t per la cua.</desc>
-    <length units="seconds">5087</length>
-    <episode-num system="onscreen">492</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"/>
   </programme>
-  <programme start="20261223101516 +0100" stop="20261223104029 +0100" channel="esport3">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">El Santiaguito. Volcans en terra Maia</sub-title>
-    <desc lang="ca">En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, on hi ha un volcà molt jove, de només 90 anys, el Santiaguito. Entre d'altres coses, l'acompanyarem en la seva visita al volcà Santa María, que és l'únic lloc des d'on els científics poden observar el Santiaguito. També visitarem El Palmar, una ciutat destruïda per les colades de fang, i assistirem al llac Atitlan, i acompanyats d'un xaman, a una cerimònia per rebre l'any nou de tradició maia, que duen a terme els seus descendents, els quitxés. </desc>
-    <length units="seconds">1513</length>
-    <episode-num system="onscreen">15</episode-num>
+  <programme start="20261223174121 +0100" stop="20261223183617 +0100" channel="tvi">
+    <title lang="ca">Documental</title>
+    <sub-title lang="ca">Els plans de Cerdà</sub-title>
+    <desc lang="ca">'ELS PLANS DE CERDÀ' (2020), una producció de Minoria Absoluta, SL, en coproducció amb Televisió de Catalunya, amb la col·laboració de la Diputació de Barcelona i el suport de l'ICEClldefons Cerda, un revolucionari que va canviar Barcelona per sempre, molt més que un simple arquitecte, i molt més que el creador de l'Eixample.Es parla molt del pla Cerda, tothom coneix l'Eixample de Barcelona, però ben poca gent sap qui va ser en realitat aquest home singularDirecció: Francesc Escribano – Josep Serra MateuGuió: Francesc Escribano – Albert Val Realització: Josep Serra MateuProductor: David FelaniProductor executiu TVC: Jordi AmbròsEdició continguts TVC: Montse Armengou MartínProductor delegat TVC: Daniel BareaDirector fotografia: Marc JuanMuntatge: Roger GispertDirector de producció: Mireia Gaitán Música: Emi Music (llibrería)Lingüista: Pep CornudellaGrafisme: Joan M. CelorioVeu en off: Francesc Orella</desc>
+    <credits>
+      <director>Francesc Escribano – Josep Serra Mateu</director>
+      <writer>Francesc Escribano – Albert Val Realització: Josep Serra Mateu</writer>
+    </credits>
+    <length units="seconds">3296</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
@@ -113,29 +62,87 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <channel id="sx3">
-    <display-name>SX3</display-name>
+  <channel id="324">
+    <display-name>324</display-name>
   </channel>
-  <programme start="20261223094706 +0100" stop="20261223102142 +0100" channel="sx3">
-    <title lang="ca">Manduka Duo</title>
-    <sub-title lang="ca">Galets trapelles</sub-title>
-    <desc lang="ca">Si diem galet, segur que penseu en el brou de Nadal de tota la vida. Doncs avui serem trapelles i preparem uns galets farcits de carn amb una salsa ben saborosa d'olives, tàperes, anxoves i tomàquet. Ens visiten Núria Marín i Jair Dominguez, que faran parella amb la Nora i en Jan, de 10 anys. Entre farcir galets amb la mànega pastissera, cantar nadales amb el Kazoo o beure amb una neula de canyeta, veurem qui s'emporta la victòria!</desc>
-    <length units="seconds">2076</length>
-    <episode-num system="onscreen">13</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261223170000 +0100" stop="20261223183000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12038</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261223183000 +0100" stop="20261223200000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12039</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <channel id="esport3">
+    <display-name>ESPORT3</display-name>
+  </channel>
+  <programme start="20261223164714 +0100" stop="20261223174000 +0100" channel="esport3">
+    <title lang="ca">Viure amb els volcans</title>
+    <sub-title lang="ca">Els guardians dels volcans</sub-title>
+    <desc lang="ca">Els volcans són una força de la natura. El seu poder indomable es desferma al nostre planeta des de fa milions d'anys, i amenaça cinc-cents milions de persones a tot el món. Davant d'aquest perill, un grup d'homes i dones apassionats s'han proposat la missió de comprendre i protegir. Són els guardians dels volcans, persones que, en col·laboració amb els científics, miren d'entendre aquests gegants de foc i preveure'n el comportament.</desc>
+    <length units="seconds">3166</length>
+    <episode-num system="onscreen">4</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261223102142 +0100" stop="20261223105113 +0100" channel="sx3">
-    <title lang="ca">Manduka family</title>
-    <sub-title lang="ca">Canelons</sub-title>
-    <desc lang="ca">Avui farem canelons, una de les receptes catalanes més tradicionals, en un capítol molt nadalenc. L'Iu i el Ton jugaran contra la Queralt i la Conxita per demostrar quina de les dues parelles fa la millor versió dels canelons. Seran les mandúkers Mar i Júlia, juntament amb el xef Eduard Xatruch, del restaurant Disfrutar --considerat el segon millor del mon--, qui decidirà quina de les dues receptes és la millor.</desc>
-    <length units="seconds">1771</length>
-    <episode-num system="onscreen">13</episode-num>
+  <programme start="20261223174000 +0100" stop="20261223194131 +0100" channel="esport3">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Bnei Penlink-Asisa Joventut / Champions League / J6</sub-title>
+    <desc lang="ca">Els badalonins afronten l'última jornada d'aquesta fase amb el primer lloc del grup garantit i volen arrodonir la classificació amb 6 victòries en 6 partits. L'equip israelià del Bnei Penlink Herzliya, cuer sense haver guanyat cap partit va caure per 86-75 en la seva visita a Badalona.</desc>
+    <length units="seconds">7291</length>
+    <episode-num system="onscreen">28</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.3cat.cat/multimedia/jpg/1/1/1761643119911.jpg"/>
+  </programme>
+  <channel id="sx3">
+    <display-name>SX3</display-name>
+  </channel>
+  <programme start="20261223172554 +0100" stop="20261223173759 +0100" channel="sx3">
+    <title lang="ca">Titó</title>
+    <sub-title lang="ca">Excursió al musical</sub-title>
+    <desc lang="ca">Avui descobrirem que un musical és una obra de teatre amb música, cançons i balls. Passarem per musicals coneguts mundialment i ens aturarem en el musical català més famós: 'Mar i cel'. </desc>
+    <length units="seconds">725</length>
+    <episode-num system="onscreen">147</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>INFANTIL</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+  </programme>
+  <programme start="20261223173759 +0100" stop="20261223174748 +0100" channel="sx3">
+    <title lang="ca">A jugar! Amb en Titó i els Fa la la</title>
+    <sub-title lang="ca">A jugar per Nadal</sub-title>
+    <desc lang="ca">És Nadal! En Titó i els Fa La La ho tenen tot a punt per cantar nadales al parc. Però la màgia del Ruquicorn ha fet caure tanta neu que el públic no hi pot arribar. Aconseguiran salvar la funció nadalenca?</desc>
+    <length units="seconds">589</length>
+    <episode-num system="onscreen">43</episode-num>
     <category lang="ca">ENTRETENIMENT</category>
     <category lang="ca">ALTRES</category>
     <rating>
@@ -147,28 +154,28 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261223095437 +0100" stop="20261223102149 +0100" channel="c33">
-    <title lang="ca">Caçadors de bolets</title>
-    <sub-title lang="ca">Fina Puigdevall</sub-title>
-    <desc lang="ca">Hi ha alguna cosa més difícil que aconseguir una estrella Michelin? A 'Caçadors de bolets', tot i reconèixer la dificultat d'aconseguir el reconeixement de la guia de cuina més prestigiosa del món, creuen que sí, que hi ha coses més difícils. Sense anar més lluny, sortir a collir bolets en temporada de sequera, amb temperatures estivals i amb una humitat pròpia dels Monegres. Però la Fina Puigdevall no és una dona que s'espanta davant les dificultats, i amb ella vam anar a la Garrotxa, a un vessant obac que a priori oferia possibilitats de trobar els nostres estimats bolets. L'hi van acompanyar el seu cap de cuina, Pere Planagumá, i Domènec Moli, un especialista en cuina volcànica de la Garrotxa i autor d'un parell de receptaris.</desc>
-    <length units="seconds">1632</length>
-    <episode-num system="onscreen">73</episode-num>
+  <programme start="20261223170312 +0100" stop="20261223173203 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">QQC i ...El so</sub-title>
+    <desc lang="ca">Quèquicom divulga des de 2006 la ciència, la natura i la tecnologia d'una manera amena, clara i rigorosa amb la voluntat de fomentar l'esperit crític i la curiositat intel·lectual en l'espectador. És una producció del Departament de Documentals de TV3.</desc>
+    <length units="seconds">1731</length>
+    <episode-num system="onscreen">222</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DOCUDRAMA</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261223102149 +0100" stop="20261223111025 +0100" channel="c33">
-    <title lang="ca">This Is Art</title>
-    <sub-title lang="ca">Malenconia</sub-title>
-    <desc lang="ca">En aquesta nova entrega de 'This is Art' tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, 'This is Art' vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.</desc>
-    <length units="seconds">2916</length>
-    <episode-num system="onscreen">18</episode-num>
+  <programme start="20261223173203 +0100" stop="20261223180348 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">Carreteres, bones dreceres.</sub-title>
+    <desc lang="ca">Córrer més és una solució per evitar embussos? Com es calcula la distància de seguretat? Quin criteri usen per senyalitzar les carreteres? Veurem, a més, el procés de construcció d'una carretera des del desbrossament i el moviment de terres, fins a l'aglomerat. S'explica la feina dels topògrafs i el funcionament de tota la maquinària.</desc>
+    <length units="seconds">1905</length>
+    <episode-num system="onscreen">223</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
@@ -178,17 +185,6 @@
   <channel id="oca1">
     <display-name>OCA1</display-name>
   </channel>
-  <programme start="20261223100000 +0100" stop="20261223135955 +0100" channel="oca1">
-    <title lang="ca">Sessió de constitució de les Corts Generals</title>
-    <length units="seconds">14395</length>
-    <episode-num system="onscreen">4271</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">RETRANSMISSIONS ACTUALITAT</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/4/9/1797876645394.jpg"/>
-  </programme>
   <channel id="oca2">
     <display-name>OCA2</display-name>
   </channel>
