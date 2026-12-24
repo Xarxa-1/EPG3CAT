@@ -3,52 +3,101 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261224161515 +0100" stop="20261224165213 +0100" channel="tv3uhd">
-    <title lang="ca">Com si fos ahir</title>
-    <desc lang="ca">Un àpat improvisat per la Sílvia permet que en Xavier i en Sam comparteixin, per fi, el seu dolor. La Marta rebutja les explicacions de l'Alfred, però una visita sorpresa li retorna la il·lusió pel Nadal. En Miquel tem que l'Empar se li declari, sense imaginar fins on ella està disposada a dissimular.</desc>
-    <length units="seconds">2218</length>
-    <episode-num system="onscreen">1876</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DRAMÀTICA</category>
+  <programme start="20261224210000 +0100" stop="20261224220535 +0100" channel="tv3uhd">
+    <title lang="ca">Telenotícies vespre</title>
+    <length units="seconds">3935</length>
+    <episode-num system="onscreen">7427</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
   </programme>
-  <programme start="20261224165213 +0100" stop="20261224173749 +0100" channel="tv3uhd">
-    <title lang="ca">El paradís de les senyores</title>
-    <desc lang="ca">En aquest episodi, entre altres coses, avui és el dia que la Marta i en Vittorio han de veure el delegat del Tribunal Eclesiàstic per aclarir què ha passat amb la seva anul·lació. I, naturalment, aquesta situació angoixa molt la Matilde. Al Paradís programen una nova activitat: un concurs de dibuix per a infants. Hauran de dibuixar què voldrien trobar fins un ou de Pasqua, i el guanyador s'endurà un ou de xocolata molt gros amb el seu regal a dintre. I, després de l'èxit que van tenir l'Elvira i en Salvatore al concurs de ball, la Delia continua fent campanya a favor d'en Salvo.</desc>
-    <length units="seconds">2736</length>
-    <episode-num system="onscreen">994</episode-num>
+  <programme start="20261224220535 +0100" stop="20261224234618 +0100" channel="tv3uhd">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Cor de rock</sub-title>
+    <desc lang="ca">COR DE ROCK 'Choeur de rockers'Direcció: Luc Bricault, Ida TecherGuió: Julie Manoukian, Ida Techer, Nemo LenoProducció: Les Films Du Premier, France 3 Cinéma, Orange Cinéma Séries, France TV, Pictanovo, Région Hauts-de-FranceAny: 2022Durada: 91País: FrançaMúsica: Mateï BratescotFotografia: Patrick BlossierIntèrprets: Mathilde Seigner, Bernard Le Coq, Anne Benoît, Andrea Ferréol, Brigitte Roüan, Myriam Boyer, Armelle Deutsch, Guillaume Marquet, Patrick Rocca, Yan Gorodetzky, Cédric Le Maoût, Samir Arab, Kelyan Kezbari, Guillaume Zeller, Benoît Julliard, Roxane Barazzuol, Nicolas Wanczycki, Zoé Garcia, Louis Berthélémy, Annette Lowcay, Denis Duval, Sarah Afchain, François Godart, Chloé Simoneau, Nathalie Manceau, Yves Marmion, Jocelyne Aubert, Francine Cambier, Annie Cordonnier, José DeswarteL'Alex, una cantant amb poca fortuna a la seva carrera, accepta una peculiar feina: assajar cançons infantils amb un grup de persones jubilades. Descobreix que només somien una cosa: cantar rock.</desc>
+    <credits>
+      <director>Luc Bricault</director>
+      <director>Ida Techer</director>
+      <writer>Julie Manoukian</writer>
+      <writer>Ida Techer</writer>
+      <writer>Nemo Leno</writer>
+      <actor>Mathilde Seigner</actor>
+      <actor>Bernard Le Coq</actor>
+      <actor>Anne Benoît</actor>
+      <actor>Andrea Ferréol</actor>
+      <actor>Brigitte Roüan</actor>
+      <actor>Myriam Boyer</actor>
+      <actor>Armelle Deutsch</actor>
+      <actor>Guillaume Marquet</actor>
+      <actor>Patrick Rocca</actor>
+      <actor>Yan Gorodetzky</actor>
+      <actor>Cédric Le Maoût</actor>
+      <actor>Samir Arab</actor>
+      <actor>Kelyan Kezbari</actor>
+      <actor>Guillaume Zeller</actor>
+      <actor>Benoît Julliard</actor>
+      <actor>Roxane Barazzuol</actor>
+      <actor>Nicolas Wanczycki</actor>
+      <actor>Zoé Garcia</actor>
+      <actor>Louis Berthélémy</actor>
+      <actor>Annette Lowcay</actor>
+      <actor>Denis Duval</actor>
+      <actor>Sarah Afchain</actor>
+      <actor>François Godart</actor>
+      <actor>Chloé Simoneau</actor>
+      <actor>Nathalie Manceau</actor>
+      <actor>Yves Marmion</actor>
+      <actor>Jocelyne Aubert</actor>
+      <actor>Francine Cambier</actor>
+      <actor>Annie Cordonnier</actor>
+      <actor>José DeswarteL'Alex</actor>
+      <actor>una cantant amb poca fortuna a la seva carrera</actor>
+      <actor>accepta una peculiar feina: assajar cançons infantils amb un grup de persones jubilades. Descobreix que només somien una cosa: cantar rock.</actor>
+    </credits>
+    <length units="seconds">6043</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TELESÈRIE</category>
+    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/0/1797510383802.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261224161515 +0100" stop="20261224165213 +0100" channel="tvi">
-    <title lang="ca">Com si fos ahir</title>
-    <desc lang="ca">Un àpat improvisat per la Sílvia permet que en Xavier i en Sam comparteixin, per fi, el seu dolor. La Marta rebutja les explicacions de l'Alfred, però una visita sorpresa li retorna la il·lusió pel Nadal. En Miquel tem que l'Empar se li declari, sense imaginar fins on ella està disposada a dissimular.</desc>
-    <length units="seconds">2218</length>
-    <episode-num system="onscreen">1876</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DRAMÀTICA</category>
+  <programme start="20261224210000 +0100" stop="20261224220535 +0100" channel="tvi">
+    <title lang="ca">Telenotícies vespre</title>
+    <length units="seconds">3935</length>
+    <episode-num system="onscreen">7427</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
   </programme>
-  <programme start="20261224165258 +0100" stop="20261224173041 +0100" channel="tvi">
-    <title lang="ca">La Riera</title>
-    <sub-title lang="ca">En Joan amenaça d'esbombar el secret de l'Oriol</sub-title>
-    <desc lang="ca">En Joan exigeix al seu cunyat que expliqui la veritat a la Mireia. L'Oriol necessita ajuda, i la busca a casa del sogre. L'Anna porta notícies de l'Estel a en Claudi, notícies preocupants. En Mauri és al parc del poble, a punt d'actuar, però es posa en evidència davant de testimonis especials...</desc>
-    <length units="seconds">2263</length>
-    <episode-num system="onscreen">190</episode-num>
+  <programme start="20261224220141 +0100" stop="20261224231734 +0100" channel="tvi">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Cantant pels terrats</sub-title>
+    <desc lang="ca">CANTANDO EN LAS AZOTEASProductora: Inicia FilmsAmb la participació de l'ICAA, l'ICEC, TV3 i la col·laboració de l'Institut Ramon LlullDirecció: Enric RibesGuió: Xenia PuiggrósDirecció fotografia: Anna Franquesa SolanoIntèrprets: Eduardo Rondón (Gilda Love) i Chloe Romero (Chloe)SinopsiGilda Love / Eduardo (95) és l'últim transformista del barri xinès de Barcelona que sobreviu amb una petita pensió mentre continua actuant als escenaris.Les seves prioritats es veuran alterades amb l'arribada de la Chloe (2) i de la seva mare, la Hanna (25) amb les quals tindrà l'oportunitat de formar la família que mai ha tingut.</desc>
+    <credits>
+      <director>Enric Ribes</director>
+      <writer>Xenia</writer>
+      <actor>Eduardo Rondón (Gilda Love)</actor>
+      <actor>Chloe Romero (Chloe)SinopsiGilda Love / Eduardo (95) és l'últim transformista del barri xinès de Barcelona que sobreviu amb una petita pensió mentre continua actuant als escenaris.Les seves prioritats es veuran alterades amb l'arribada de la Chloe (2)</actor>
+      <actor>de la seva mare</actor>
+      <actor>la Hanna (25) amb les quals tindrà l'oportunitat de formar la família que mai ha tingut.</actor>
+    </credits>
+    <length units="seconds">4553</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TELENOVEL·LA</category>
+    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
@@ -58,24 +107,25 @@
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261224160000 +0100" stop="20261224170000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12046</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261224210000 +0100" stop="20261224230000 +0100" channel="324">
+    <title lang="ca">Missatge del rei</title>
+    <sub-title lang="ca">Missatge de Nadal del rei Felip VI</sub-title>
+    <desc lang="ca">Des del palau de La Zarzuela, a Madrid, missatge institucional del rei d'Espanya, Felip VI, amb motiu de les festes de Nadal del 2026.</desc>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">23</episode-num>
+    <category lang="ca">ALTRES</category>
+    <category lang="ca">MISSATGES INSTITUCIONALS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/3/1798101340935.jpg"/>
   </programme>
-  <programme start="20261224170000 +0100" stop="20261224183000 +0100" channel="324">
+  <programme start="20261224230000 +0100" stop="20261225003000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="seconds">5400</length>
-    <episode-num system="onscreen">12047</episode-num>
+    <episode-num system="onscreen">12050</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -87,12 +137,12 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261224160158 +0100" stop="20261224162754 +0100" channel="esport3">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">L'illa de Pantel·leria. La perla negra del Mediterrani</sub-title>
-    <desc lang="ca">A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.</desc>
-    <length units="seconds">1556</length>
-    <episode-num system="onscreen">35</episode-num>
+  <programme start="20261224205302 +0100" stop="20261224214653 +0100" channel="esport3">
+    <title lang="ca">Canviant les regles del joc</title>
+    <sub-title lang="ca">Canviant les regles del joc</sub-title>
+    <desc lang="ca">La història del bàsquet femení a Vic: quan el bàsquet va canviar les seves vides i elles van canviar les regles del joc.</desc>
+    <length units="seconds">3231</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
@@ -100,44 +150,32 @@
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/5/1790518053050.jpg"/>
   </programme>
-  <programme start="20261224162754 +0100" stop="20261224171941 +0100" channel="esport3">
-    <title lang="ca">Viure amb els volcans</title>
-    <sub-title lang="ca">Terres de descobriments</sub-title>
-    <desc lang="ca">En molts aspectes, la història de la humanitat està lligada a la història dels volcans. Estudiant els volcans, els científics no només en revelen els misteris, sinó que revolucionen la nostra visió del món. Els investigadors treballen incansablement perquè les societats humanes puguin, de descobriment en descobriment, aprofitar al màxim aquestes muntanyes vives. En la nostra eterna recerca de coneixement i de progrés, els volcans són els nostres millors aliats i el terreny d'una infinitat de descobriments.</desc>
-    <length units="seconds">3107</length>
-    <episode-num system="onscreen">6</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20261224214653 +0100" stop="20261224224223 +0100" channel="esport3">
+    <title lang="ca">Més enllà de les muntanyes</title>
+    <sub-title lang="ca">Més enllà de les muntanyes</sub-title>
+    <desc lang="ca">Més enllà de les muntanyes és un documental coproduït per TV3 i el Centre Excursionista de Catalunya per commemorar els 150 anys de la fundació d'una de les entitats excursionistes més antigues del món. Al llarg de 55 minuts, el documental ens convida a fer un viatge per la història d'una institució que ha anat molt més enllà de l'excursionisme i l'alpinisme. Durant aquest segle i mig, el Centre Excursionista de Catalunya ha estat testimoni i protagonista de grans fites esportives, científiques i culturals, contribuint decisivament al coneixement del territori. Però la seva petjada va molt més enllà dels cims conquerits i dels camins recorreguts. El Centre ha estat també un espai de trobada, de pensament i de divulgació cultural, estretament vinculat a la història contemporània de Catalunya i a la voluntat de preservar-ne la llengua, la identitat i el patrimoni. Més enllà de les muntanyes és, en definitiva, un recorregut per 150 anys d'esport, coneixement i compromís amb el país. El documental ha estat dirigit pel periodista de TV3 Antoni Real, i realitzat per Àlex Gonzalo amb col·laboració d'Abacusidea.</desc>
+    <length units="seconds">3330</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">DOCUMENTAL</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/1/1794823549210.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261224160631 +0100" stop="20261224164105 +0100" channel="sx3">
-    <title lang="ca">Tik Tak Factory</title>
-    <sub-title lang="ca">Decoració de Nadal per a casa</sub-title>
-    <desc lang="ca">Al taller de Tik Tak Factory arriba una competició d'allò més especial: una trobada de campions! En Luke, el Joan i l'Arlet, guanyadors de les tres temporades del concurs, tornen a la factoria per demostrar el seu talent fent manualitats de Nadal. El nivell serà altíssim! En aquesta ocasió tindran el repte de crear la millor decoració de Nadal per a casa. Hauran d'estar atents, també, al Follet Entremaliat, que un capítol més en farà de les seves i els deixarà literalment glaçats amb un dels seus regals.</desc>
-    <length units="seconds">2074</length>
-    <episode-num system="onscreen">35</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>INFANTIL</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261224164105 +0100" stop="20261224165100 +0100" channel="sx3">
-    <title lang="ca">El Mic i els seus amics</title>
-    <sub-title lang="ca">Els pastors reposen al camí de Nadal</sub-title>
-    <desc lang="ca">'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
-    <length units="seconds">595</length>
-    <episode-num system="onscreen">464</episode-num>
+  <programme start="20261224214102 +0100" stop="20261224220009 +0100" channel="sx3">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">Mentre respirem no ens rendirem! Aturem la Gàbia de la mort!</sub-title>
+    <desc lang="ca">En Ruffy continua recuperant-se per poder a utilitzar el haki, mentre la Gàbia es fa cada cop més i més petita. Ara tant els pirates, com també l'Armada i els habitants de Dressrosa faran tot el possible per detenir que continuï destrossant-ho tot.</desc>
+    <length units="seconds">1147</length>
+    <episode-num system="onscreen">728</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -146,36 +184,51 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
+  <programme start="20261224220009 +0100" stop="20261224234259 +0100" channel="sx3">
+    <title lang="ca">El detectiu Conan: El perseguidor negre</title>
+    <sub-title lang="ca">El detectiu Conan: El perseguidor negre</sub-title>
+    <desc lang="ca">EL DETECTIU CONAN: EL PERSEGUIDOR NEGRE 'Meitantei Conan: Shikkoku no Chaser'Direcció: Yasuichiro YamamotoGuió: Kazunari KouchiProducció: NTVAny: 2009Durada: 107País: JapóMúsica: Katsuo OnoFotografia: AnimacióUn nombrós grup de policies es reuneix a Tòquio per tractar d'esbrinar qui hi ha darrere d'una onada de crims. El Detectiu Conan també és cridat a la reunió i descobreix que un membre de l'organització criminal d'Els Homes de Negre vol robar un disc de memòria amb informació sobre el cas.</desc>
+    <credits>
+      <director>Yasuichiro Yamamoto</director>
+      <writer>Kazunari Kouchi</writer>
+    </credits>
+    <length units="seconds">6170</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">PEL·LÍCULA DIBUIXOS ANIMATS</category>
+    <rating>
+      <value>INFANTIL</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/8/5/1797005506858.jpg"/>
+  </programme>
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261224160213 +0100" stop="20261224162828 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Santorini. Un cataclisme llegendari</sub-title>
-    <desc lang="ca">A Grècia, els volcans de les Cíclades formen un rosari d'illes que travessa el sud del mar Egeu. L'arxipèlag de Santorini està format per cinc illes que, de fet, són la part emergida d'un immens sistema volcànic submarí. Fa més de tres mil anys, una gran erupció va canviar per sempre la fisonomia de la regió i va tenir conseqüències a escala global. Des de llavors, l'activitat volcànica de l'arxipèlag no s'ha aturat mai i continua modelant la geografia de les illes.Página 1 de 1</desc>
-    <length units="seconds">1575</length>
-    <episode-num system="onscreen">34</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
+  <programme start="20261224210206 +0100" stop="20261224221529 +0100" channel="c33">
+    <title lang="ca">Teatre</title>
+    <sub-title lang="ca">Slastic</sub-title>
+    <desc lang="ca">Slastic, es el nom d'una marca d'articles esportius imaginària que posa títol al tercer espectacle de Tricicle i que els serveix d'excusa perfecta per presentar el tema de l'esport sense caure en la reiteració de la competitivitat i la violència.El tema esportiu es presta amb facilitat a presentar-lo en forma d'esquetx o gag fugaç i al mateix temps a una relació de complicitat amb el públic al qual es dirigeix obertament l'obra, que pren la forma de publireportatge d'una hora i mitja. No es pot parlar d'històries, sinó de situacions que, més que resoldre's, se superen sobre la marxa.Slastic no és un argument o un guió farcit de gags, és un espectacle de tres actors que s'han de donar al 100% perquè les actuacions resultin increïblement lògiques, tres actors que busquen arrencar la rialla del somriure permanent del públic.Amb aquesta obra es destinen, per tant, tots els mitjans a aquesta única finalitat: fer riure la gent</desc>
+    <length units="seconds">4403</length>
+    <episode-num system="onscreen">1</episode-num>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/9/1735395551299.jpg"/>
   </programme>
-  <programme start="20261224162828 +0100" stop="20261224165436 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">L'illa de Pantel·leria. La perla negra del Mediterrani</sub-title>
-    <desc lang="ca">A mig camí entre Tunísia i Sicília, la petita illa de Pantel·leria és la part emergida del volcà actiu més desconegut d'Itàlia. Però Pantel·leria, 'la perla negra del Mediterrani', posseeix uns tresors volcànics que es remunten a l'Antiguitat. Explorant l'illa descobrim com s'entrellacen els destins dels illencs i del volcà que tenen sota els peus.</desc>
-    <length units="seconds">1568</length>
-    <episode-num system="onscreen">35</episode-num>
+  <programme start="20261224221529 +0100" stop="20261224230533 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El paper de regal</sub-title>
+    <desc lang="ca">En un dia com el dia d'avui no hi ha lloc per als experiments. Som a les portes de Nadal, i això significa… que és època de regalar. O més ben dit, l'època d'embolicar! Parlem del paper de regal, vaja. De convidat tenim a l'Albert Esteve, un demògraf, gent intel·ligent d'aquella que sents parlar i et preguntes com poden arribar a saber tantes coses. I el gos el passegem pel dia en què un científic es va fregir l'estómac per un bon motiu: trobar una cura per les úlceres.</desc>
+    <length units="seconds">3004</length>
+    <episode-num system="onscreen">301</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
