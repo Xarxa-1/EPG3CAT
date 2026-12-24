@@ -3,83 +3,77 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261224024023 +0100" stop="20261224040000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">4777</length>
-    <episode-num system="onscreen">12042</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261224040000 +0100" stop="20261224050039 +0100" channel="tv3uhd">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Dani Nel·lo</sub-title>
-    <desc lang="ca">Dani Nel·lo ens presenta el seu nou repertori. Abans que la guitarra elèctrica fos l'instrument rei de la música popular, el saxo va ser l'eina més utilitzada per fer-se sentir en les formacions de rhythm'n'blues i soul. King Curtis en va ser un dels màxims exponents. Els temes que sentireu avui volen ser un homentatge a aquest gran saxofonista que ha influït tants i tants músics. L'acompanyen Mario Cobo a la guitarra, Pere Puertas també a la guitarra, Santi Ursul al baix i Anton Jarl a la bateria.</desc>
-    <length units="seconds">3639</length>
-    <episode-num system="onscreen">25</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>PÚBLIC ADULT</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261224024023 +0100" stop="20261224040000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">4777</length>
-    <episode-num system="onscreen">12042</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261224040000 +0100" stop="20261224050039 +0100" channel="tvi">
-    <title lang="ca">Blues a l'estudi</title>
-    <sub-title lang="ca">Dani Nel·lo</sub-title>
-    <desc lang="ca">Dani Nel·lo ens presenta el seu nou repertori. Abans que la guitarra elèctrica fos l'instrument rei de la música popular, el saxo va ser l'eina més utilitzada per fer-se sentir en les formacions de rhythm'n'blues i soul. King Curtis en va ser un dels màxims exponents. Els temes que sentireu avui volen ser un homentatge a aquest gran saxofonista que ha influït tants i tants músics. L'acompanyen Mario Cobo a la guitarra, Pere Puertas també a la guitarra, Santi Ursul al baix i Anton Jarl a la bateria.</desc>
-    <length units="seconds">3639</length>
-    <episode-num system="onscreen">25</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>PÚBLIC ADULT</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261224010000 +0100" stop="20261224060000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">12042</episode-num>
+  <programme start="20261224080005 +0100" stop="20261224103000 +0100" channel="tv3uhd">
+    <title lang="ca">Matins</title>
+    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+    <length units="seconds">8995</length>
+    <episode-num system="onscreen">4740</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
   </programme>
-  <programme start="20261224060000 +0100" stop="20261224080000 +0100" channel="324">
+  <programme start="20261224103000 +0100" stop="20261224135500 +0100" channel="tv3uhd">
+    <title lang="ca">Tot es mou</title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="seconds">12300</length>
+    <episode-num system="onscreen">1877</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">MAGAZINE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261224080006 +0100" stop="20261224103000 +0100" channel="tvi">
+    <title lang="ca">Matins</title>
+    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+    <length units="seconds">8994</length>
+    <episode-num system="onscreen">4740</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
+  </programme>
+  <programme start="20261224103000 +0100" stop="20261224135500 +0100" channel="tvi">
+    <title lang="ca">Tot es mou</title>
+    <desc lang="ca">El programa presentat per Helena Garcia Melero s'emet de dilluns a divendres, de 10.30 a 13.55. Un magazín d'actualitat que busca informar, analitzar i debatre sobre temes que marquen l'actualitat social, econòmica i cultural del dia, amb una àmplia presència en directe dels reporters i reporteres, repartits per tot Catalunya. A més, el 'Tot es mou' compta amb seccions diàries de gastronomia (amb els principals cuiners i cuineres del país), successos, economia, mobilitat, temes mèdics i de tecnologia, entre d'altres.</desc>
+    <length units="seconds">12300</length>
+    <episode-num system="onscreen">1877</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">MAGAZINE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261224080000 +0100" stop="20261224103000 +0100" channel="324">
+    <title lang="ca">Matins</title>
+    <desc lang="ca">'Matins' és un dels puntals informatius de TV3. El programa matinal dona les claus del dia que comença, explica les notícies que han passat aportant-ne el context per entendre-les i analitza amb veus acreditades l'actualitat més propera i la d'arreu del món. 'Matins' comença a les 8 del matí, de dilluns a divendres, i està presentat per Ariadna Oltra.</desc>
+    <length units="seconds">9000</length>
+    <episode-num system="onscreen">4740</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/2/0/1758040151402.jpg"/>
+  </programme>
+  <programme start="20261224103000 +0100" stop="20261224120000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12043</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12044</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -91,11 +85,11 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261224022615 +0100" stop="20261224040437 +0100" channel="esport3">
+  <programme start="20261224082847 +0100" stop="20261224100407 +0100" channel="esport3">
     <title lang="ca">Bàsquet</title>
     <sub-title lang="ca">Bnei Penlink-Asisa Joventut / Champions League / J6</sub-title>
     <desc lang="ca">Els badalonins afronten l'última jornada d'aquesta fase amb el primer lloc del grup garantit i volen arrodonir la classificació amb 6 victòries en 6 partits. L'equip israelià del Bnei Penlink Herzliya, cuer sense haver guanyat cap partit va caure per 86-75 en la seva visita a Badalona.</desc>
-    <length units="seconds">5902</length>
+    <length units="seconds">5720</length>
     <episode-num system="onscreen">28</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
@@ -105,28 +99,29 @@
     <previously-shown/>
     <icon src="https://img.3cat.cat/multimedia/jpg/1/1/1761643119911.jpg"/>
   </programme>
-  <programme start="20261224040437 +0100" stop="20261224054532 +0100" channel="esport3">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">Cadí La Seu-Spar Girona / Lliga / J14</sub-title>
-    <desc lang="ca">Els dos equips catalans de la màxima categoria femenina del bàsquet estatal estan empatats a la classificació amb 6 victòries i 7 derrotes.</desc>
-    <length units="seconds">6055</length>
-    <episode-num system="onscreen">812</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261224100407 +0100" stop="20261224102923 +0100" channel="esport3">
+    <title lang="ca">Volcans i homes</title>
+    <sub-title lang="ca">Cap Verd. Els irreductibles del cràter</sub-title>
+    <desc lang="ca">A l'illa de Fogo, a l'arxipèlag de Cap Verd, s'alça el volcà Pico. Des de fa més de dos segles, les persones conviuen amb aquest monstre de foc en una petita comunitat al peu del volcà. L'última gran erupció es va produir l'any 2014 i va ser devastadora. La lava va enterrar pràcticament totes les cases del poble. Tot i això, molts illencs van decidir tornar a instal·lar-s'hi i reconstruir el poble de mica en mica.Página 1 de 1</desc>
+    <length units="seconds">1516</length>
+    <episode-num system="onscreen">22</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/6/1769506919869.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261224022345 +0100" stop="20261224024603 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Revelació</sub-title>
-    <desc lang="ca">La Lila és molt bona mentidera. Gràcies a aquest habilitat perversa, ha aconseguit caure bé a tothom i fins i tot que el Gabriel Agreste la contracti. Però en veure que la Marinette i l'Adrien cada vegada estan més units, el pare de l'Adrien decideix escollir la Kagami com a nova imatge de la seva marca i la Lila s'enrabia molt. Fa servir un incident a la classe d'excusa per convocar noves eleccions i prendre-li el càrrec de delegada a la Marinette. Però la campanya no li surt bé, i el Monarca se n'aprofita. Compte, perquè amb la Lila les coses no solen ser mai el que semblen.</desc>
-    <length units="seconds">1338</length>
-    <episode-num system="onscreen">124</episode-num>
+  <programme start="20261224085258 +0100" stop="20261224090332 +0100" channel="sx3">
+    <title lang="ca">El Mic i els seus amics</title>
+    <sub-title lang="ca">Un barret per al fred</sub-title>
+    <desc lang="ca">'El Mic i els seus amics' presenta les històries del Mic agrupades en capítols. Les aventures dels titelles s'acompanyen de petits vídeos protagonitzats per nens i nenes, i separadors amb imatges de natura. És una sèrie pensada perquè els súpers més petits gaudeixin encara més! El Mic i els seus amics es troben cada dia per cantar cançons, explicar contes, dir endevinalles... Viuen en un lloc on hi ha turons, arbres, flors i papallones.Tot està a punt per jugar. Només cal fer... MAC, MEC, MIC, TOCA'T EL MELIC!</desc>
+    <length units="seconds">634</length>
+    <episode-num system="onscreen">445</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -135,12 +130,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261224024603 +0100" stop="20261224030738 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Confrontació</sub-title>
-    <desc lang="ca">Falta molt poc perquè s'acabi el curs i els alumnes han de triar què volen fer a partir de l'any que ve abans del consell escolar, un pas decisiu que determinarà el seu futur. Les encarregades de defensar les aspiracions de tots els alumnes de la classe són les noves delegades, la Lila i la Chloé. La Marinette i l'Adrien estan preocupats: què faran aquestes dues manipuladores perilloses que tothom es pensa que són tan bones persones?</desc>
-    <length units="seconds">1295</length>
-    <episode-num system="onscreen">125</episode-num>
+  <programme start="20261224090332 +0100" stop="20261224091149 +0100" channel="sx3">
+    <title lang="ca">Pat, el gos</title>
+    <sub-title lang="ca">Un Nadal de màxima seguretat</sub-title>
+    <desc lang="ca">S'acosta el Nadal, i el Pat haurà de fer mans i mànigues perquè la Lola no faci cap trencadissa i es quedi sense regals.</desc>
+    <length units="seconds">497</length>
+    <episode-num system="onscreen">28</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -152,28 +147,28 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261224023540 +0100" stop="20261224030044 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Islàndia. La màgia de la lava de Reykjanes</sub-title>
-    <desc lang="ca">Islàndia és l'única part emergida de la dorsal atlàntica, i això la converteix en un veritable laboratori a cel obert. Al sud-oest de l'illa, a la península de Reykjanes, l'any 2021 hi va haver una erupció espectacular que va durar sis mesos. Pels científics va ser una oportunitat extraordinària d'estudiar un fenomen que normalment passa al fons dels oceans. I tant islandesos com turistes van poder assistir a l'espectacle grandiós que els va regalar la natura.Página 1 de 1</desc>
-    <length units="seconds">1504</length>
-    <episode-num system="onscreen">32</episode-num>
+  <programme start="20261224081522 +0100" stop="20261224090840 +0100" channel="c33">
+    <title lang="ca">Katalonski</title>
+    <sub-title lang="ca">Jerusalem</sub-title>
+    <desc lang="ca">El Halldor viatjarà a Jerusalem per conèixer la cultura hebrea amb 4 katalonskis molt intel·lectuals. Ilil Baum, una doctora en Filologia Romànica, l'endinsarà en el món dels manuscrits i li farà de guia per les Quatre Sinagogues Sefardites i la ciutat antiga de Jerusalem. Itai Elper, un jove estudiant de batxillerat de 20 anys, li explicarà com ha estat la seva experiència fent el servei militar obligatori, com fan tots els joves israelians, durant 3 anys. O Amir Aharoni, el director de la fundació Wikipedia, que l'introduirà en el món de la gastronomia local visitant el mercat de Mahane Yehuda, el més famós i vistós de Jerusalem. I Hanan Amoyual, que va descobrir el català gràcies a la novel·la de Mercè Rodoreda 'La plaça del Diamant', li explicarà com es viu sent gai a Jerusalem.</desc>
+    <length units="seconds">3198</length>
+    <episode-num system="onscreen">25</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">Docu-Entreteniment</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261224030044 +0100" stop="20261224032552 +0100" channel="c33">
-    <title lang="ca">Volcans i homes</title>
-    <sub-title lang="ca">Les Açores. L'energia dels volcans</sub-title>
-    <desc lang="ca">A São Miguel, l'illa més gran de les Açores, qualsevol trobada serveix per descobrir els lligams multiseculars que hi ha entre els illencs i els volcans. La geotèrmia ha permès que avui aquesta illa sigui una referència pel que fa a l'energia verda. Entaulant un diàleg fecund i harmoniós amb l'entorn, els habitants de l'illa saben innovar sense deixar de conrear les tradicions.</desc>
-    <length units="seconds">1508</length>
-    <episode-num system="onscreen">33</episode-num>
+  <programme start="20261224090840 +0100" stop="20261224093854 +0100" channel="c33">
+    <title lang="ca">Caçadors de bolets</title>
+    <sub-title lang="ca">Paco Pérez</sub-title>
+    <desc lang="ca">Si la temporada de bolets és dura, no hi ha res millor que sortir a buscar-ne amb persones que almenys tinguin bona conversa. Paco Pérez, un cuiner amb estrelles Michelin en dos dels seus restaurants (dues al Miramar de Llançà i una a l'Enoteca de Barcelona), en va prendre nota i va sortir amb la Montse, la seva dona; Plácido, el seu germà; Richard, la seva mà dreta als fogons, i Manel, un metge amic seu. Ah, i amb la seva gosseta Nina. Xerrar, van xerrar, però també van trobar prou bolets per no dir que l'única cosa que van fer a la muntanya va ser demanar més pluja i contemplar l'extraordinari paisatge del Cap de Creus. Això sí, buscant bolets, gairebé arribem a França.</desc>
+    <length units="seconds">1814</length>
+    <episode-num system="onscreen">74</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DOCUDRAMA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
