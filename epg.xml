@@ -3,79 +3,63 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261225234956 +0100" stop="20261226012713 +0100" channel="tv3uhd">
-    <title lang="ca">Teatre</title>
-    <sub-title lang="ca">- Escape Room</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">5837</length>
-    <episode-num system="onscreen">1</episode-num>
-    <subtitles type="teletext"/>
+  <programme start="20261226044424 +0100" stop="20261226054424 +0100" channel="tv3uhd">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Jaume Gispert Quartet</sub-title>
+    <desc lang="ca">Entrem a l'estudi per escoltar el compositor i pianista Jaume Gispert presentant noves composicions amb el seu grup. De trajectòria i vocació internacionals, desenvolupa junt a Patricia Herrero a la trompeta, Jordi'Petit'Blanes al baix i Xevi Matamala a la bateria, una sèrie de temes sense límits, prejudicis ni idees preconcebudes.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">25</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
   </programme>
-  <programme start="20261226012713 +0100" stop="20261226021856 +0100" channel="tv3uhd">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 6</sub-title>
-    <desc lang="ca">Aquesta setmana dediquem els programes al velcro, la bústia, el porticó i l'altaveu. Quatre objectes que no tenen res a veure, més que parlar-ne nosaltres de manera correlativa. I encara que puguin semblar objectes avorrits, són d'allò més curiosos! Ens han passat a visitar en Lluc Crusellas, la Laila Karrouch, l'Ivette Nadal i en Jofre Cutal. I hem rigut i hem après amb tots ells, escolteu tot el que ens han explicat, perquè és or.</desc>
-    <length units="seconds">3103</length>
-    <episode-num system="onscreen">249</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
+  <programme start="20261226054424 +0100" stop="20261226054712 +0100" channel="tv3uhd">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Marc Xalabarder - Tindràs la meva mà</sub-title>
+    <length units="seconds">168</length>
+    <episode-num system="onscreen">1731</episode-num>
+    <category lang="ca">MUSICALS</category>
     <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261225234956 +0100" stop="20261226012712 +0100" channel="tvi">
-    <title lang="ca">Teatre</title>
-    <sub-title lang="ca">Escape Room</sub-title>
-    <desc lang="ca">Dues parelles d'amics de tota la vida, queden per fer un escape room (el joc de moda del moment) al barri d'Hostafrancs on recentment s'ha trobat, en un contenidor, el cadàver d'un home esquarterat... Els quatre amics es pensen que els espera un joc divertit per passar l'estona, posar a prova la seva intel·ligència i riure una miqueta. Però tan bon punt la porta de l'habitació es tanca hermèticament al seu darrere i comença el compte enrere, comencen a passar coses estranyes. Sortir d'aquell escape room no serà gens fàcil, i el joc es convertirà en un infern que posarà a prova la seva amistat fins a límits insospitats. Encara que no ho sembli això és una comèdia... una comèdia de por! Direcció: JOEL JOAN I HÈCTOR CLARAMUNT Realització:JOAN RIEDWEGIntèrprets: JOEL JOAN PAULA VIVES BIEL DURAN MIRIAM TORTOSA Amb la col·laboració especial de: FERRAN CARVAJAL Una producció d'ARRISKA, SL </desc>
-    <credits>
-      <director>JOEL JOAN I HÈCTOR CLARAMUNT Realització:JOAN RIEDWE</director>
-      <actor>JOEL JOAN PAULA VIVES BIEL DURAN MIRIAM TORTOSA Amb la col·laboració especial de: FERRAN CARVAJAL Una producció d'ARRISKA</actor>
-      <actor>SL</actor>
-    </credits>
-    <length units="seconds">5836</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TEATRE</category>
+  <programme start="20261226044424 +0100" stop="20261226054424 +0100" channel="tvi">
+    <title lang="ca">Jazz a l'estudi</title>
+    <sub-title lang="ca">Jaume Gispert Quartet</sub-title>
+    <desc lang="ca">Entrem a l'estudi per escoltar el compositor i pianista Jaume Gispert presentant noves composicions amb el seu grup. De trajectòria i vocació internacionals, desenvolupa junt a Patricia Herrero a la trompeta, Jordi'Petit'Blanes al baix i Xevi Matamala a la bateria, una sèrie de temes sense límits, prejudicis ni idees preconcebudes.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">25</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
     <rating>
-      <value>PÚBLIC ADULT</value>
+      <value>TOTS ELS PÚBLICS</value>
     </rating>
     <previously-shown/>
   </programme>
-  <programme start="20261226012712 +0100" stop="20261226021855 +0100" channel="tvi">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 6</sub-title>
-    <desc lang="ca">Aquesta setmana dediquem els programes al velcro, la bústia, el porticó i l'altaveu. Quatre objectes que no tenen res a veure, més que parlar-ne nosaltres de manera correlativa. I encara que puguin semblar objectes avorrits, són d'allò més curiosos! Ens han passat a visitar en Lluc Crusellas, la Laila Karrouch, l'Ivette Nadal i en Jofre Cutal. I hem rigut i hem après amb tots ells, escolteu tot el que ens han explicat, perquè és or.</desc>
-    <length units="seconds">3103</length>
-    <episode-num system="onscreen">249</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
+  <programme start="20261226054424 +0100" stop="20261226054712 +0100" channel="tvi">
+    <title lang="ca">Videoclips catalans</title>
+    <sub-title lang="ca">Marc Xalabarder - Tindràs la meva mà</sub-title>
+    <length units="seconds">168</length>
+    <episode-num system="onscreen">1731</episode-num>
+    <category lang="ca">MUSICALS</category>
     <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261226003000 +0100" stop="20261226010000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">12060</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
   <programme start="20261226010000 +0100" stop="20261226060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
@@ -89,46 +73,61 @@
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <channel id="esport3">
-    <display-name>ESPORT3</display-name>
-  </channel>
-  <programme start="20261226003019 +0100" stop="20261226015048 +0100" channel="esport3">
-    <title lang="ca">Billar a 3 bandes</title>
-    <sub-title lang="ca">Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</sub-title>
-    <desc lang="ca">28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic. </desc>
-    <length units="seconds">4829</length>
-    <episode-num system="onscreen">8197</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261226060000 +0100" stop="20261226070000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12060</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/3/1797504286737.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261226015048 +0100" stop="20261226024450 +0100" channel="esport3">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Un Onze de Cine</sub-title>
-    <desc lang="ca">Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
-    <length units="seconds">3242</length>
-    <episode-num system="onscreen">1312</episode-num>
+  <channel id="esport3">
+    <display-name>ESPORT3</display-name>
+  </channel>
+  <programme start="20261226042204 +0100" stop="20261226051637 +0100" channel="esport3">
+    <title lang="ca">Un dia inesperat</title>
+    <sub-title lang="ca">Un dia inesperat</sub-title>
+    <desc lang="ca">L'Albert i els seus amics creuen que els equips de la categoria més baixa del futbol català es mereixen ser animats un dia per una afició de Champions. Per això un dissabte a l'any es presenten per sorpresa a un camp vestits del color de l'equip i es deixen el coll amb càntics personalitzats. Durant 90 minuts aconsegueixen fer sentir els jugadors com si fossin professionals en un dia que mai oblidaran.</desc>
+    <length units="seconds">3273</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
+    <category lang="ca">DOCUMENTAL</category>
+    <rating>
+      <value>PÚBLIC ADULT</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/2/1794823780121.jpg"/>
+  </programme>
+  <programme start="20261226051637 +0100" stop="20261226061307 +0100" channel="esport3">
+    <title lang="ca">E3</title>
+    <sub-title lang="ca">Esport global - Jesús Ramírez</sub-title>
+    <desc lang="ca">La història de l'entrenador de bàsquet Jesús Ramírez i la seva trajectòria des dels inicis al Club Bàsquet Granollers. Ha passat per Hongria, Polònia i Alemanya, on va ser escollit millor entrenador de la Bundesliga el 2025. Després de dirigir el Saragossa a l'ACB, el 2026 ha tornat a Alemanya per fer-se càrrec del Bamberg.</desc>
+    <length units="seconds">3390</length>
+    <episode-num system="onscreen">2421</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">REPORTATGES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/6/1797864958862.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261226004715 +0100" stop="20261226010846 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Cuques o mones?</sub-title>
-    <desc lang="ca">Avui en Martin, que sap que en un tros de selva de la mida d'un camp de futbol hi pot haver més de 70.000 espècies d'insectes diferents, està decidit a sortir a buscar cuques. El que passa és que en Chris té un altre pla: endur-se el seu germà miniaturitzat a la motxilla i anar a seguir mones aranya per dalt dels arbres. Qui se sortirà amb la seva?</desc>
-    <length units="seconds">1291</length>
-    <episode-num system="onscreen">47</episode-num>
+  <programme start="20261226043927 +0100" stop="20261226045056 +0100" channel="sx3">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">La pastanaga de la paraula</sub-title>
+    <desc lang="ca">Els pares se'n van a passar el dia a cals avis guineu, amb la Trufa. I queden amb els nens que quan tornin faran un sopar pícnic, a l'aire lliure, tota la família. Però la Guineta i en Pinxo tenen idees diferents de com ha de ser i no paren de competir i discutir-se. Tots dos volen tenir l'aprovació d'en Timbal, però no fan cap cas de les idees que té ell. I en Timbal s'enfada molt. </desc>
+    <length units="seconds">689</length>
+    <episode-num system="onscreen">20</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -137,12 +136,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261226010846 +0100" stop="20261226012841 +0100" channel="sx3">
-    <title lang="ca">Viatges Pokémon</title>
-    <sub-title lang="ca">Per tots vosaltres les estrelles del mal!</sub-title>
-    <desc lang="ca">El Team Rocket ha tramat un pla molt entretingut: es tracta d'emetre un programa de ràdio a internet per trobar gent que s'afegeixi a l'equip, però com que veuen que el programa no té ni un sol oient, la Jessie, el James i el Meowth el reformulen i comencen a tenir molt d'èxit a base de jocs, sortejos i preguntes per als oients. El Ren i el professor Cirerer, que desconeixen la identitat dels carismàtics presentadors, es fan seguidors del programa. L'objectiu original de trobar més membres pel Team Rocket potser s'ha perdut, però ara, el programa és tot un èxit!</desc>
-    <length units="seconds">1195</length>
-    <episode-num system="onscreen">106</episode-num>
+  <programme start="20261226045056 +0100" stop="20261226050226 +0100" channel="sx3">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">En Martís mana</sub-title>
+    <desc lang="ca">En Pinxo cedeix el seu lloc de cap de la colla a en Martís per anar a buscar nous a una noguera que n'és plena a vessar i evitar que els gats del poble se les quedin totes. Pel camí, en Martís s'haurà de guanyar el respecte de la Guineta i en Timbal, que en un principi se'l prenen a broma.</desc>
+    <length units="seconds">690</length>
+    <episode-num system="onscreen">21</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -154,63 +153,34 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261226000407 +0100" stop="20261226011612 +0100" channel="c33">
-    <title lang="ca">Còmics</title>
-    <sub-title lang="ca">Eugenio</sub-title>
-    <desc lang="ca">Els seus acudits continuen d'actualitat gràcies, sobretot, a internet i les xarxes socials, molts anys després de triomfar amb les actuacions en locals i teatres, amb els cassettes i en aparicions televisives. Ningú ha explicat mai com ell les seves històries absurdes basades en l'observació de la realitat quotidiana. Repassem els millors acudits i, de la mà del seu fill, coneixem aspectes desconeguts de la seva vida personal</desc>
-    <length units="seconds">4325</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
+  <programme start="20261226044606 +0100" stop="20261226051256 +0100" channel="c33">
+    <title lang="ca">Plats bruts</title>
+    <sub-title lang="ca">Tinc herbetes</sub-title>
+    <desc lang="ca">La iaia no pot dormir i està hiperactiva, així que el Dr. Prim li recepta unes 'herbetes' de maria. Com que la iaia n'ha de prendre, tots se n'aprofiten. Però el bon rotllo se'ls acaba quan el Lopes s'obsessiona pensant que la 'secreta el persegueix'.</desc>
+    <length units="seconds">1610</length>
+    <episode-num system="onscreen">61</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SITCOM (COMÈDIA DE SITUACIÓ)</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261226011612 +0100" stop="20261226025602 +0100" channel="c33">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">L'espia anglès</sub-title>
-    <desc lang="ca">L'ESPIA ANGLÈS 'The Courier'Direcció: Dominic CookeGuió: Tom O'ConnorProducció: 42, SunnyMarch, FilmNation EntertainmentAny: 2020Durada: 111País: Regne UnitMúsica: Abel KorzeniowskiFotografia: Sean BobbittIntèrprets: Benedict Cumberbatch, Merab Ninidze, Rachel Brosnahan, Jessie Buckley, Angus Wright, Kirill Pirogov, Elina Alminas, Joseph Balderrama, Russell Balogh, Deano Mitchison, Laurel Lefkow, Arthur Wilde, Andrey Kurganov, Željko Ivanek, Anton Lesser, Maria Mironova, Vladimir Chuprikov, Fred Haig, James Schofield Cox, Miles RichardsonDurant la Guerra Freda entre els Estats Units i Rússia, l'enginyer Greville Wynne s'infiltra com a espia en el MI6, servei d'intel·ligència britànic. Quan la crisi dels míssils cubans promet inclinar la balança a favor del país soviètic, Wynne començarà a treballar amb la CIA per filtrar informació sobre el pla que tenen en marxa els russos i així evitar una catàstrofe.</desc>
-    <credits>
-      <director>Dominic Cooke</director>
-      <writer>Tom O'Connor</writer>
-      <actor>Benedict Cumberbatch</actor>
-      <actor>Merab Ninidze</actor>
-      <actor>Rachel Brosnahan</actor>
-      <actor>Jessie Buckley</actor>
-      <actor>Angus Wright</actor>
-      <actor>Kirill Pirogov</actor>
-      <actor>Elina Alminas</actor>
-      <actor>Joseph Balderrama</actor>
-      <actor>Russell Balogh</actor>
-      <actor>Deano Mitchison</actor>
-      <actor>Laurel Lefkow</actor>
-      <actor>Arthur Wilde</actor>
-      <actor>Andrey Kurganov</actor>
-      <actor>Željko Ivanek</actor>
-      <actor>Anton Lesser</actor>
-      <actor>Maria Mironova</actor>
-      <actor>Vladimir Chuprikov</actor>
-      <actor>Fred Haig</actor>
-      <actor>James Schofield Cox</actor>
-      <actor>Miles RichardsonDurant la Guerra Freda entre els Estats Units</actor>
-      <actor>Rússia</actor>
-      <actor>l'enginyer Greville Wynne s'infiltra com a espia en el MI6</actor>
-      <actor>servei d'intel·ligència britànic. Quan la crisi dels míssils cubans promet inclinar la balança a favor del país soviètic</actor>
-      <actor>Wynne començarà a treballar amb la CIA per filtrar informació sobre el pla que tenen en marxa els russos</actor>
-      <actor>així evitar una catàstrofe.</actor>
-    </credits>
-    <length units="seconds">5990</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261226051256 +0100" stop="20261226053233 +0100" channel="c33">
+    <title lang="ca">Les Feres</title>
+    <sub-title lang="ca">Gossos</sub-title>
+    <desc lang="ca">Amb la gira 'A reviure', la formació manresana va cloure amb una desena de concerts especials una trajectòria de 30 anys. El quintet català ha destacat al llarg de la seva carrera per conrear un pop-rock basat en les harmonies vocals dels seus components, amb un repertori en què aborden les relacions sentimentals, les reflexions personals i, també, la crítica social. I amb cançons tan emblemàtiques com el senzill 'Corren', enregistrada originalment amb la col·laboració del músic barceloní Dani Macaco.  Juanjo Muñoz, guitarra i cors Roger Farré, baix i cors Santi Serratosa, bateria Natxo Tarrés, veu i guitarra Oriol Farré, guitarra i cors  'Tot és foc' 'Deixa't portar' 'Corren' 'Zenit'  Localització: Enregistrat a Manresa Dia: Dimecres, 15 de maig del 2024  </desc>
+    <length units="seconds">1177</length>
+    <episode-num system="onscreen">14</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/3/1795168751934.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/4/1719854188043.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
