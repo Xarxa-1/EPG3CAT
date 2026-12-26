@@ -3,76 +3,71 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261226210557 +0100" stop="20261226221038 +0100" channel="tv3uhd">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3881</length>
-    <episode-num system="onscreen">7429</episode-num>
+  <programme start="20261226232514 +0100" stop="20261227012021 +0100" channel="tv3uhd">
+    <title lang="ca">Concert</title>
+    <sub-title lang="ca">Els Pets: 'Agost' i 'Bon dia'</sub-title>
+    <desc lang="ca">El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.</desc>
+    <length units="seconds">6907</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/8/0/1777317350108.jpg"/>
+  </programme>
+  <programme start="20261227012021 +0100" stop="20261227040000 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">9579</length>
+    <episode-num system="onscreen">12068</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
-  </programme>
-  <programme start="20261226221038 +0100" stop="20261226232535 +0100" channel="tv3uhd">
-    <title lang="ca">El monòleg de l'any</title>
-    <sub-title lang="ca">Verificant el 2026</sub-title>
-    <desc lang="ca">Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
-    <length units="seconds">4497</length>
-    <episode-num system="onscreen">9</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">TALK-SHOW</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261226210557 +0100" stop="20261226221038 +0100" channel="tvi">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">3881</length>
-    <episode-num system="onscreen">7429</episode-num>
+  <programme start="20261226232514 +0100" stop="20261227012021 +0100" channel="tvi">
+    <title lang="ca">Concert</title>
+    <sub-title lang="ca">Els Pets: 'Agost' i 'Bon dia'</sub-title>
+    <desc lang="ca">El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.</desc>
+    <length units="seconds">6907</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+  </programme>
+  <programme start="20261227012021 +0100" stop="20261227040000 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">9579</length>
+    <episode-num system="onscreen">12068</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
-  </programme>
-  <programme start="20261226221038 +0100" stop="20261226232535 +0100" channel="tvi">
-    <title lang="ca">El monòleg de l'any</title>
-    <sub-title lang="ca">Verificant el 2026</sub-title>
-    <desc lang="ca">Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
-    <length units="seconds">4497</length>
-    <episode-num system="onscreen">9</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">TALK-SHOW</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261226210500 +0100" stop="20261226230000 +0100" channel="324">
-    <title lang="ca">Telenotícies vespre</title>
-    <length units="seconds">6900</length>
-    <episode-num system="onscreen">7429</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
-  </programme>
-  <programme start="20261226230000 +0100" stop="20261227003000 +0100" channel="324">
+  <programme start="20261227003000 +0100" stop="20261227010000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12067</episode-num>
+    <length units="seconds">1800</length>
+    <episode-num system="onscreen">12068</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -81,48 +76,61 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
+  <programme start="20261227010000 +0100" stop="20261227060000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">12068</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261226210446 +0100" stop="20261226213644 +0100" channel="esport3">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
-    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
-    <length units="seconds">1918</length>
-    <episode-num system="onscreen">1099</episode-num>
+  <programme start="20261227002642 +0100" stop="20261227012027 +0100" channel="esport3">
+    <title lang="ca">Onze</title>
+    <sub-title lang="ca">Un Onze de Cine</sub-title>
+    <desc lang="ca">Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
+    <length units="seconds">3225</length>
+    <episode-num system="onscreen">1312</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">ALTRES</category>
+    <category lang="ca">MAGAZINE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
   </programme>
-  <programme start="20261226213644 +0100" stop="20261226220813 +0100" channel="esport3">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (2ª part)</sub-title>
-    <desc lang="ca">Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.</desc>
-    <length units="seconds">1889</length>
-    <episode-num system="onscreen">1100</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261227012027 +0100" stop="20261227021904 +0100" channel="esport3">
+    <title lang="ca">Núñez</title>
+    <sub-title lang="ca">No és un dels nostres</sub-title>
+    <desc lang="ca">La història de Núñez des de la seva arribada a Catalunya fill d'un duaner humil, la seva ascensió a la societat catalana com a constructor immobiliari, la seva victòria a les eleccions del Barça contra pronòstic i enmig d'una de les campanyes més fosques que es recorden i el seu primer gran títol com a president. Una final que va marcar un abans i un després a la història del club i en la personalitat del propi Núñez: la final de Basilea.</desc>
+    <length units="seconds">3517</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">Docu-Entreteniment</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261226212040 +0100" stop="20261226214049 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">El misteri del rosa dels flamencs</sub-title>
-    <desc lang="ca">Quan l'Aviva fa el vestit de poder de flamenc, el color no funciona i el vestit surt del tot blanc. L'equip dels germans Kratt no entén per què. L'ADN és correcte, han seguit el procediment adequat... D'on ve el color rosa dels flamencs? Els nostres amics decideixen resoldre el misteri del rosa dels flamencs.</desc>
-    <length units="seconds">1209</length>
-    <episode-num system="onscreen">140</episode-num>
+  <programme start="20261227005015 +0100" stop="20261227011103 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Psiconductora</sub-title>
+    <desc lang="ca">Traumatitzada des que la van akumatitzar, l'Aglaé té fòbia a les papallones i fins i tot li fa por sortir de casa. A la Marinette li agradaria trobar una solució màgica per ajudar la seva amiga, però, com per desgràcia descobrirà, Ladybug no pot arreglar tots els problemes.</desc>
+    <length units="seconds">1248</length>
+    <episode-num system="onscreen">143</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -131,12 +139,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261226214049 +0100" stop="20261226220059 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Taques al desert</sub-title>
-    <desc lang="ca">El Chris està enfeinat organitzant els discos de poder animal, quan reben una trucada del Manuel, un dels membres de l'equip dels germans Kratt que viu al desert de Sonora. Diu que ha vist un ocelot vora casa seva. Un ocelot al desert? És molt estrany, ja que aquests felins salvatges acostumen a viure a la selva. L'equip dels germans Kratt es proposa una nova missió animal: trobar un ocelot al desert.</desc>
-    <length units="seconds">1210</length>
-    <episode-num system="onscreen">141</episode-num>
+  <programme start="20261227011103 +0100" stop="20261227013201 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Yaksi Gozen</sub-title>
+    <desc lang="ca">Mentre l'Adrien es pregunta com pot ser tan sorprenent com la Mariette, la Kagami i el Félix es pregunten com evitar les sorpreses desagradables. Però una supermalvada capgirarà els plans dels quatre adolescents.</desc>
+    <length units="seconds">1258</length>
+    <episode-num system="onscreen">144</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -148,34 +156,34 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261226211039 +0100" stop="20261226215954 +0100" channel="c33">
-    <title lang="ca">Festival de Màgia de Badalona</title>
-    <sub-title lang="ca">Festival de Màgia de Badalona 2024</sub-title>
-    <desc lang="ca">Badalona va obrir les portes del 23 al 25 de febrer a la màgia en un cap de setmana molt especial! Torna el Festival Internacional de Màgia – Memorial Li-Chang al Teatre Zorrilla per presentar-nos els espectacles més sorprenents i fantàstics.El festival comptarà amb la presència de l'alacantí Adrián Carratalá. El mag conduirà les gales aquesta 24a edició acompanyat de Katerina Muzychuk. Tres vegades campió d'Espanya i semifinalista de Got Talent, també ha causat sensació a concursos internacionals com el programa 'Penn and Teller Fool us', a Las Vegas.Els joves malaguenys Javi Cruz &amp; Anahí s'incorporen a aquesta cita singular. Acostumats a actuar en creuers, ara els toca jugar dalt de l'escenari amb aparicions i desaparicions, il·lusions i escapismes.Des de Moscou, arriben Elena Gordeeva i Vadim Gordeev amb un espectacle de màgia teatral que ens endinsa en el món dels invents. S'hi ha d'anar amb molta cura, ja que les coses no són el que semblen.Els seguiran Javier Luxor i Irene Lové. La parella de mentalistes de Madrid demostraran els seus poders telepàtics per oferir-nos una gala divertida i moderna d'endevinació dels pensaments.Amb un ambient més místic, el sud-coreà Young-Min Kim presentarà una actuació de màgia visual, plàstica i poètica. Les seves arts l'han convertit en el guanyador del Premi Mundial de Màgia (FISM) i altres reconeixements internacionals.El francès Gerald Le Guilloux tancarà el cartell més encantador amb un espectacle molt especial. La combinació de màgia clàssica amb efectes innovadors li han permès lluir-se als millors festivals de màgia del món.</desc>
-    <length units="seconds">2955</length>
-    <episode-num system="onscreen">14</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">CIRC</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/2/6/1736101309962.jpg"/>
-  </programme>
-  <programme start="20261226215954 +0100" stop="20261226235717 +0100" channel="c33">
-    <title lang="ca">Concert de Sant Esteve</title>
-    <sub-title lang="ca">Concert de Sant Esteve 2026</sub-title>
-    <desc lang="ca">La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &amp;mdash;en consonància amb el lema de la temporada 2026-27 del Palau&amp;mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.</desc>
-    <length units="seconds">7043</length>
-    <episode-num system="onscreen">32</episode-num>
+  <programme start="20261226235730 +0100" stop="20261227013445 +0100" channel="c33">
+    <title lang="ca">Concert Oques Grasses al Palau Sant Jordi.¨La gent que estimo¨</title>
+    <sub-title lang="ca">Documental del concert d'Oques Grasses</sub-title>
+    <length units="seconds">5835</length>
+    <episode-num system="onscreen">2</episode-num>
     <category lang="ca">MUSICALS</category>
-    <category lang="ca">CLÀSSICA</category>
+    <category lang="ca">POP-ROCK</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/2/1712775961825.jpg"/>
+  </programme>
+  <programme start="20261227013445 +0100" stop="20261227025545 +0100" channel="c33">
+    <title lang="ca">Binu, història de dues estrelles</title>
+    <sub-title lang="ca">Binu, història de dues estrelles</sub-title>
+    <desc lang="ca">El Racó d'en Binu va ser el primer restaurant català en rebre dues estrelles Michelin fora de Barcelona. Avui, en Francesc i la Francina, propietaris del restaurant, resisteixen el pas del temps.</desc>
+    <length units="seconds">4860</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/6/1742290016260.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
