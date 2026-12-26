@@ -3,68 +3,76 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261226171146 +0100" stop="20261226183719 +0100" channel="tv3uhd">
-    <title lang="ca">Teatre</title>
-    <sub-title lang="ca">- Per fi sol</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">5133</length>
-    <episode-num system="onscreen">1</episode-num>
-    <subtitles type="teletext"/>
-  </programme>
-  <programme start="20261226183719 +0100" stop="20261226185800 +0100" channel="tv3uhd">
-    <title lang="ca">No tenim vergonya</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">1241</length>
-    <subtitles type="teletext"/>
-  </programme>
-  <channel id="tvi">
-    <display-name>TVI</display-name>
-  </channel>
-  <programme start="20261226171146 +0100" stop="20261226183719 +0100" channel="tvi">
-    <title lang="ca">Teatre</title>
-    <sub-title lang="ca">Per fi sol</sub-title>
-    <desc lang="ca">Producció: Histrion 2020, SLUDirecció: José Corbacho i Carles SansGuió: Carles SansActor: Carles SansAra que Tricicle es pren un descans indefinit, Carles Sans, després de 40 anys en silenci aprofita a PER FI SOL! per parlar de divertides anècdotes professionals i personals viscudes durant tot aquest temps. Confessions tant sorprenents com que abans de convèncer als seus socis de formar una companyia es va interessar abans en les seves xicotes, o com va aconseguir superar la seva última colonoscòpia mentre la doctora li parlava de Tricicle. Ens explica també la primera vegada que els seus pares el van veure actuar amb en Joan i el Paco a un cafè teatre de Barcelona, o quan els van llepar l'orella quan estaven actuant a el Japó i també el memorable ridícul que van fer a un Jumbo quan tenia pànic a volar. Aquest és l'espectacle que tots els seguidors de Tricicle voldran veure perquè s'explica els secrets d'una companyia molt estimada que ha fet record de públic allà on ha anat. PER FI SOL! Apareix en el moment més oportú com si fos un 'making off' de la vida de Tricicle.És un espectacle basat en fets reals que farà riure a aquells que vulguin saber més de Tricicle, una companyia, que segons s'ha dit, forma part de la memòria emocional del nostre país. A PER FI SOL! no és únicament el què es diu, sinó com s'explica, ja que es combina la paraula i el gest de Carles Sans, que dibuixa una galeria de personatges creant una entranyable empatia entre actor i espectadors. La seva expressivitat gestual i històries fan gaudir al públic perquè descobreixen vivències molt divertides que encara ningú coneix.</desc>
-    <credits>
-      <director>José Corbacho</director>
-      <director>Carles Sans</director>
-      <writer>Carles SansActor: Carles SansAra que Tricicle es pren un descans indefinit</writer>
-      <writer>Carles Sans</writer>
-      <writer>després de 40 anys en silenci aprofita a</writer>
-    </credits>
-    <length units="seconds">5133</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">TEATRE</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <programme start="20261226183719 +0100" stop="20261226185755 +0100" channel="tvi">
-    <title lang="ca">No tenim vergonya</title>
-    <length units="seconds">1236</length>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261226163000 +0100" stop="20261226183000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12064</episode-num>
+  <programme start="20261226210557 +0100" stop="20261226221038 +0100" channel="tv3uhd">
+    <title lang="ca">Telenotícies vespre</title>
+    <length units="seconds">3881</length>
+    <episode-num system="onscreen">7429</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
   </programme>
-  <programme start="20261226183000 +0100" stop="20261226200000 +0100" channel="324">
+  <programme start="20261226221038 +0100" stop="20261226232535 +0100" channel="tv3uhd">
+    <title lang="ca">El monòleg de l'any</title>
+    <sub-title lang="ca">Verificant el 2026</sub-title>
+    <desc lang="ca">Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
+    <length units="seconds">4497</length>
+    <episode-num system="onscreen">9</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">TALK-SHOW</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+  </programme>
+  <channel id="tvi">
+    <display-name>TVI</display-name>
+  </channel>
+  <programme start="20261226210557 +0100" stop="20261226221038 +0100" channel="tvi">
+    <title lang="ca">Telenotícies vespre</title>
+    <length units="seconds">3881</length>
+    <episode-num system="onscreen">7429</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+  </programme>
+  <programme start="20261226221038 +0100" stop="20261226232535 +0100" channel="tvi">
+    <title lang="ca">El monòleg de l'any</title>
+    <sub-title lang="ca">Verificant el 2026</sub-title>
+    <desc lang="ca">Quim Masferrer torna a pujar a l'escenari per fer balanç d'un 2026 tan intens que ens ha fet dubtar de si era real o generat per Intel·ligència Artificial. Amb el seu humor proper i espontani, i acompanyat de les històries del públic a platea, repassarà els grans moments dels últims dotze mesos: des de l'eclipsi total, els extrems climàtics, la visita del Papa a Barcelona, el comiat multitudinari d'Oques Grasses, la crisi de l'habitatge o el caos etern de Rodalies. Tot plegat, amb una gran incògnita per resoldre abans que acabi la nit: descobrir quina nota final posen les catalanes i els catalans a aquest 2026.</desc>
+    <length units="seconds">4497</length>
+    <episode-num system="onscreen">9</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">TALK-SHOW</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+  </programme>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261226210500 +0100" stop="20261226230000 +0100" channel="324">
+    <title lang="ca">Telenotícies vespre</title>
+    <length units="seconds">6900</length>
+    <episode-num system="onscreen">7429</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/7/2/1758026176427.jpg"/>
+  </programme>
+  <programme start="20261226230000 +0100" stop="20261227003000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="seconds">5400</length>
-    <episode-num system="onscreen">12065</episode-num>
+    <episode-num system="onscreen">12067</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -76,43 +84,45 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261226170156 +0100" stop="20261226180616 +0100" channel="esport3">
-    <title lang="ca">Núñez</title>
-    <sub-title lang="ca">Del malson al dream team</sub-title>
-    <desc lang="ca">El somni de la final de Sevilla esdevé un malson. El trauma de perdre la final de la Copa d'Europa a casa, contra un rival desconegut, i sense haver estat capaç de marcar ni un sol gol a la tanda de penals s'arrossega durant dos anys, fins a esclatar en la rebel·lió de la plantilla contra el president en el conegut com a Motí de l'Hesperia, avivat també pels problemes dels contractes amb Hisenda. Després de deu anys, a Núñez només li queda una carta abans de deixar el càrrec: apostar per una carta guanyadora, Johann Cruyff. Salvant tota mena d'obstacles, amb ell viurà els millors moments de la seva història com a president, però també els inicis d'una rivalitat que esquinçarà el club en el futur. Com a conseqüència d'aquesta rivalitat, tres dies abans del dia més important de la història del Barça, la final de Wembley, Núñez anuncia una decisió inesperada.</desc>
-    <length units="seconds">3860</length>
-    <episode-num system="onscreen">3</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">Docu-Entreteniment</category>
+  <programme start="20261226210446 +0100" stop="20261226213644 +0100" channel="esport3">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
+    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
+    <length units="seconds">1918</length>
+    <episode-num system="onscreen">1099</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
   </programme>
-  <programme start="20261226180616 +0100" stop="20261226191041 +0100" channel="esport3">
-    <title lang="ca">Núñez</title>
-    <sub-title lang="ca">L'home que volia ser estimat</sub-title>
-    <desc lang="ca">Coincidint amb l'eufòria dels Jocs Olímpics de Barcelona, Núñez aconsegueix per fi el que havia promès: el Barça és l'equip més gran d'Europa. El 'Dream team', que deu el seu nom precisament a l'equip de bàsquet dels Estats Units durant els Jocs, és admirat per tothom. Però, coincidint amb una altra final de Copa d'Europa, el somni es trenca i esdevé un malson que conduirà a una de les rodes de premsa més famoses i grotesques de la història: la de la destitució de Johann Cruyff. L'intent de Núñez de reconstruir el seu projecte i unir el barcelonisme tindrà alts i baixos, però coincidint amb les primeres informacions dels suborns de l'empresa Núñez i Navarro a inspectors d'Hisenda, abandonarà la presidència del club. Han estat vint-i-dos anys de mandat, plens de llums i obres, d'èxits i de fracassos, emmirallats en vint-i-tres anys de la presidència d'un altre símbol: Jordi Pujol. El final és irònicament similar per a tots dos. És el final d'una etapa del Barça i de Catalunya.</desc>
-    <length units="seconds">3865</length>
-    <episode-num system="onscreen">4</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">Docu-Entreteniment</category>
+  <programme start="20261226213644 +0100" stop="20261226220813 +0100" channel="esport3">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">Resum de l'any 2026 (2ª part)</sub-title>
+    <desc lang="ca">Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.</desc>
+    <length units="seconds">1889</length>
+    <episode-num system="onscreen">1100</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261226173827 +0100" stop="20261226175908 +0100" channel="sx3">
-    <title lang="ca">Capità Tsubasa. Campions</title>
-    <sub-title lang="ca">Tothom es troba a París</sub-title>
-    <desc lang="ca">La selecció japonesa arriba a França, el país amfitrió del Mundial Júnior. El Tsubasa és incapaç de contenir l'entusiasme i surt a recórrer els carrers de París fent tocs a la pilota. A la Torre Eiffel hi té lloc un retrobament inoblidable.</desc>
-    <length units="seconds">1241</length>
-    <episode-num system="onscreen">59</episode-num>
+  <programme start="20261226212040 +0100" stop="20261226214049 +0100" channel="sx3">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">El misteri del rosa dels flamencs</sub-title>
+    <desc lang="ca">Quan l'Aviva fa el vestit de poder de flamenc, el color no funciona i el vestit surt del tot blanc. L'equip dels germans Kratt no entén per què. L'ADN és correcte, han seguit el procediment adequat... D'on ve el color rosa dels flamencs? Els nostres amics decideixen resoldre el misteri del rosa dels flamencs.</desc>
+    <length units="seconds">1209</length>
+    <episode-num system="onscreen">140</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -121,12 +131,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261226175908 +0100" stop="20261226182201 +0100" channel="sx3">
-    <title lang="ca">Capità Tsubasa. Campions</title>
-    <sub-title lang="ca">Soc el Taro Misaki</sub-title>
-    <desc lang="ca">Durant la cerimònia inaugural, el Misaki recorda que a Nankatsu, la seva mare li va demanar al seu pare la seva custòdia i el Misaki va acceptar reunir-se amb ella.</desc>
-    <length units="seconds">1373</length>
-    <episode-num system="onscreen">60</episode-num>
+  <programme start="20261226214049 +0100" stop="20261226220059 +0100" channel="sx3">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Taques al desert</sub-title>
+    <desc lang="ca">El Chris està enfeinat organitzant els discos de poder animal, quan reben una trucada del Manuel, un dels membres de l'equip dels germans Kratt que viu al desert de Sonora. Diu que ha vist un ocelot vora casa seva. Un ocelot al desert? És molt estrany, ja que aquests felins salvatges acostumen a viure a la selva. L'equip dels germans Kratt es proposa una nova missió animal: trobar un ocelot al desert.</desc>
+    <length units="seconds">1210</length>
+    <episode-num system="onscreen">141</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -138,35 +148,34 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261226165538 +0100" stop="20261226181023 +0100" channel="c33">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">El pregó</sub-title>
-    <desc lang="ca">Van jurar que no es veurien les cares mai més. Però, per una quantitat raonable de diners, faran una excepció. Els germans Osorio, glòries oblidades de la música electrònica dels 90, han tocat fons. Quan els contracten per anar plegats a fer el pregó al seu poble natal, a Proverzo, no s'imaginen el que els ve a sobre. Si en surten amb vida ja serà molt...</desc>
-    <length units="seconds">4485</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
+  <programme start="20261226211039 +0100" stop="20261226215954 +0100" channel="c33">
+    <title lang="ca">Festival de Màgia de Badalona</title>
+    <sub-title lang="ca">Festival de Màgia de Badalona 2024</sub-title>
+    <desc lang="ca">Badalona va obrir les portes del 23 al 25 de febrer a la màgia en un cap de setmana molt especial! Torna el Festival Internacional de Màgia – Memorial Li-Chang al Teatre Zorrilla per presentar-nos els espectacles més sorprenents i fantàstics.El festival comptarà amb la presència de l'alacantí Adrián Carratalá. El mag conduirà les gales aquesta 24a edició acompanyat de Katerina Muzychuk. Tres vegades campió d'Espanya i semifinalista de Got Talent, també ha causat sensació a concursos internacionals com el programa 'Penn and Teller Fool us', a Las Vegas.Els joves malaguenys Javi Cruz &amp; Anahí s'incorporen a aquesta cita singular. Acostumats a actuar en creuers, ara els toca jugar dalt de l'escenari amb aparicions i desaparicions, il·lusions i escapismes.Des de Moscou, arriben Elena Gordeeva i Vadim Gordeev amb un espectacle de màgia teatral que ens endinsa en el món dels invents. S'hi ha d'anar amb molta cura, ja que les coses no són el que semblen.Els seguiran Javier Luxor i Irene Lové. La parella de mentalistes de Madrid demostraran els seus poders telepàtics per oferir-nos una gala divertida i moderna d'endevinació dels pensaments.Amb un ambient més místic, el sud-coreà Young-Min Kim presentarà una actuació de màgia visual, plàstica i poètica. Les seves arts l'han convertit en el guanyador del Premi Mundial de Màgia (FISM) i altres reconeixements internacionals.El francès Gerald Le Guilloux tancarà el cartell més encantador amb un espectacle molt especial. La combinació de màgia clàssica amb efectes innovadors li han permès lluir-se als millors festivals de màgia del món.</desc>
+    <length units="seconds">2955</length>
+    <episode-num system="onscreen">14</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">CIRC</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/8/9/1725442920998.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/6/1736101309962.jpg"/>
   </programme>
-  <programme start="20261226181023 +0100" stop="20261226190612 +0100" channel="c33">
-    <title lang="ca">Serrat, el noi del Poble-sec</title>
-    <sub-title lang="ca">Serrat, el noi del Poble-sec</sub-title>
-    <desc lang="ca">Joan Manuel Serrat s'endinsa en els records de la seva infància i joventut al barri del Poble Sec. A través de les anècdotes més personals, ens traslladarem a meitats del segle passat, amb els seus costums i les seves normes, mentre Serrat ens transmet el caràcter familiar, caòtic, viu, d'una època difícil d'oblidar, i tot això amb l'ajuda del periodista Lluís Permanyer.</desc>
-    <length units="seconds">3349</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">DOCUMENTAL</category>
+  <programme start="20261226215954 +0100" stop="20261226235717 +0100" channel="c33">
+    <title lang="ca">Concert de Sant Esteve</title>
+    <sub-title lang="ca">Concert de Sant Esteve 2026</sub-title>
+    <desc lang="ca">La 113a edició del Concert de Sant Esteve presenta 'Terra de Pau'. Més de tres-centes veus de l'Orfeó Català, l'Escola Coral i el Cor de Cambra del Palau interpreten un programa dirigit musicalment per Xavier Puig, amb direcció escènica d'Adrià Aubert i presentació de Marta Marco, amb la conducció de 3Cat a càrrec d'Albert Galceran.La vetllada acull l'estrena de la cantata 'La pau depèn de tu', -de la compositora Marian Márquez, sobre un text de Manuel Forcano- i una fusió en català del tema 'Imagine' de John Lennon amb la veu de Quim Carandell (de la Ludwig Band), amb un programa articulat entorn de la pauSota el títol Terra de Pau &amp;mdash;en consonància amb el lema de la temporada 2026-27 del Palau&amp;mdash;, el concert proposa una reflexió sobre el significat de viure en pau i el paper individual de cadascú en un món marcat pels conflictes i les guerres.El compromís amb la pau connecta també amb el llegat de Pau Casals, present tant a l'inici com al final de la vetllada: l'obertura va a càrrec d'un arranjament d'El cant dels ocells signat per Josep Ollé, mentre que el tancament el posa el «Glòria» final d'El pessebre, que culmina amb un clam de «Pau!».El repertori també convida el públic a viatjar per les terres de parla catalana a través de les nadales i les diverses variants dialectals de la llengua, amb peces populars i tradicionals provinents del Rosselló, el Ripollès, el Segrià, el Baix Camp, Gandia, Alcoi, Mallorca i Menorca. Finalment, la proposta posa en relleu la «Generació C», amb què el Palau reivindica l'actual generació de compositors i compositores de música coral en català. A més de Marian Márquez i Josep Ollé, el programa inclou estrenes i arranjaments nadalencs de Xavier Pastrana, Carles Prat, Álvaro Metzger, J. Ramon Gil-Tárrega i Joan Seguí, qui també estrena la peça per a orgue Improvisació i fuga nadalenca.</desc>
+    <length units="seconds">7043</length>
+    <episode-num system="onscreen">32</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">CLÀSSICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1579190261433.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
