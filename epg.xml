@@ -3,72 +3,78 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261227172306 +0100" stop="20261227185826 +0100" channel="tv3uhd">
-    <title lang="ca">Tarda de cine</title>
-    <sub-title lang="ca">- El Messies</sub-title>
+  <programme start="20261227205000 +0100" stop="20261227225819 +0100" channel="tv3uhd">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">- Barça-R. Madrid / Lliga / J14</sub-title>
     <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">5720</length>
-    <episode-num system="onscreen">19</episode-num>
+    <length units="seconds">7699</length>
+    <episode-num system="onscreen">55</episode-num>
     <subtitles type="teletext"/>
   </programme>
-  <programme start="20261227185826 +0100" stop="20261227190249 +0100" channel="tv3uhd">
-    <title lang="ca">Atrapa'm si pots. Els millors moments.</title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="seconds">263</length>
-    <episode-num system="onscreen">1038</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">CONCURS</category>
+  <programme start="20261227225819 +0100" stop="20261227233414 +0100" channel="tv3uhd">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Post Barça-R. Madrid / Lliga / J14</sub-title>
+    <desc lang="ca">Els partits de la Lliga Endesa masculina de bàsquet a TV3, Esport3 i 3Cat.</desc>
+    <length units="seconds">2155</length>
+    <episode-num system="onscreen">62</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261227170137 +0100" stop="20261227175422 +0100" channel="tvi">
-    <title lang="ca">Temps de silenci</title>
-    <sub-title lang="ca">Germans</sub-title>
-    <desc lang="ca">La democràcia es posa en marxa. Lentament. Nous temps i nous costums. Els qui estaven acostumats a fer i desfer veuen ara com els que callaven ja no estan disposats a seguir-ho fent. En Francesc Xavier assisteix atònit a uns esdeveniments que no podia ni sospitar. I en Llorenç i la Isabel comencen a fer balanç de les seves vides...</desc>
-    <length units="seconds">3165</length>
-    <episode-num system="onscreen">33</episode-num>
+  <programme start="20261227204459 +0100" stop="20261227223739 +0100" channel="tvi">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">Suro</sub-title>
+    <desc lang="ca">Coproducció de Lastor Media, Malmo Pictures, Nocturna Pictures i Irusoin, amb la participació de Televisió de Catalunya, TVE, Movistar +, Filmin i amb el finançament de l'ICAA, l'ICEC, Media i l'Ajuntament de Figueres.Guió i direcció: Mikel Gurrea. Co-guionista: Francisco Kosterlitz. Direcció de fotografia: Julián Elizalde. Música original: Clara Aguilar. Intèrprets: Vicky Luengo (Helena), Pol López (Ivan), Ilyass El Ouahdani (Karim), Josep Estragués 'Pitu' (Enric), David Parcet (Maurici), Vicente Botella (Chema), Josep Maria Gómez (Manel)SINOPSIS L'Helena i l'Ivan es proposen construir una nova vida envoltats de suros, però els seus diferents punts de vista sobre com viure a la terra emergeixen, desafiant el seu futur com a parella. </desc>
+    <credits>
+      <actor>Vicky Luengo (Helena)</actor>
+      <actor>Pol López (Ivan)</actor>
+      <actor>Ilyass El Ouahdani (Karim)</actor>
+      <actor>Josep Estragués 'Pitu' (Enric)</actor>
+      <actor>David Parcet (Maurici)</actor>
+      <actor>Vicente Botella (Chema)</actor>
+      <actor>Josep Maria Gómez (Manel)SINOPSIS L'Helena</actor>
+      <actor>l'Ivan es proposen construir una nova vida envoltats de suros</actor>
+      <actor>però els seus diferents punts de vista sobre com viure a la terra emergeixen</actor>
+      <actor>desafiant el seu futur com a parella.</actor>
+    </credits>
+    <length units="seconds">6760</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DRAMÀTICA</category>
+    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
     <rating>
-      <value>TOTS ELS PÚBLICS</value>
+      <value>PÚBLIC ADULT</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261227175422 +0100" stop="20261227184151 +0100" channel="tvi">
-    <title lang="ca">Documental</title>
-    <sub-title lang="ca">Les postals de Joan Triadú</sub-title>
-    <desc lang="ca">'Les postals de Joan Triadú' (2022) una producció de Clementina amb la participació de Televisió de Catalunya i la col·laboració de Generalitat de Catalunya, Departament de Cultura; Institució Cultural del CIC; Fundació Flos i Calcat; Fundació Carulla i Òmnium. A 'Les Postals de Joan Triadú' ens imaginem que el senyor Triadú ens envia una postal des dels llocs més rellevants de la seva vida. És una petita invitació a conèixer la figura de Joan Triadú a través d'aquests llocs i paisatges.D'una en una, reconstruirem la seva vida a partir dels paisatges que li creaven l'escenari dels episodis de cada moment. És un viatge per la Catalunya de Triadú, més una escapada a Anglaterra, que recorrem en tretze postals. A cada punt d'aquesta geografia triaduriana hem visitat una persona que ens n'ha ampliat la transcendència per a Triadú. Què va suposar per a ell aquell lloc. Quin fet hi va succeir. Com era en Joan Triadú d'aquell indret. O fins i tot alguna anècdota viscuda.Direcció: Josep AlcoverGuió: Josep Alcover Assessorament i documentació: Joan Josep Isern, Carles Duarte Realització: Josep Alcover Productor: Josep Alcover Productor executiu TVC: Cristina MuñozProductor delegat TVC: Daniel Barea Director fotografia: Josep Alcover i Óscar Criado Muntatge: Josep Alcover i Gerard Molins Director de producció: Josep Alcover Música: Giuseppe Costa Lingüista: Solució de Continuïtat Grafisme: Josep Alcover Postproducció de so: Miguel Ángel Riaza Postproducció de color: Lluís VelamazánVeu en off: Nina</desc>
-    <credits>
-      <director>Josep Alcover</director>
-      <writer>Josep Alcover Assessorament</writer>
-      <writer>documentació: Joan Josep Isern</writer>
-      <writer>Carles Duarte Realització: Josep Alcover</writer>
-    </credits>
-    <length units="seconds">2849</length>
-    <episode-num system="onscreen">1</episode-num>
+  <programme start="20261227223739 +0100" stop="20261227225245 +0100" channel="tvi">
+    <title lang="ca">Retalls</title>
+    <sub-title lang="ca">Avel·lí Artís Gener 'Tísner'</sub-title>
+    <desc lang="ca">'Retalls' és un programa que proposa un perfil biogràfic de diferents personatges de la cultura catalana que ja no hi són.A partir del material audiovisual provinent del banc d'imatges de TVC es reconstrueix la vida d'aquests personatges. El material de base el proporcionen les desenes d'entrevistes, d'esdeveniments i d'imatges que ens proporciona el Departament de Documentació i que s'han recopilat en els 20 anys de vida de TVC.En aquesta ocasió presentem una sèrie de 10 capítols sobre escriptors catalans morts.Són peces de caràcter divulgatiu destinades a un públic jove i adult. Les característiques del programa -que presenta informació escrita en pantalla com a element de continuïtat al costat de les imatges- permeten pensar que també pot ser una eina didàctica per a alumnes a partir de l'últim cicle de Primària.</desc>
+    <length units="seconds">906</length>
+    <episode-num system="onscreen">5</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <category lang="ca">EDUCATIU</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261227163000 +0100" stop="20261227183000 +0100" channel="324">
+  <programme start="20261227215000 +0100" stop="20261227230000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12072</episode-num>
+    <length units="seconds">4200</length>
+    <episode-num system="onscreen">12074</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -77,11 +83,11 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261227183000 +0100" stop="20261227200000 +0100" channel="324">
+  <programme start="20261227230000 +0100" stop="20261228003000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
     <length units="seconds">5400</length>
-    <episode-num system="onscreen">12073</episode-num>
+    <episode-num system="onscreen">12075</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -93,41 +99,42 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261227162811 +0100" stop="20261227175500 +0100" channel="esport3">
-    <title lang="ca">E3</title>
-    <sub-title lang="ca">Merckx</sub-title>
-    <desc lang="ca">BCN Sports Film 2026 Menció especial del jurat. A través d'imatges d'arxiu i entrevistes, el documental repassa la trajectòria d'Eddy Merckx, el ciclista belga que va dominar el ciclisme mundial entre el 1967 i el 1975. Un retrat esportiu i humà d'un campió insaciable que, amb la seva obsessió per la victòria, va despertar tanta admiració com animadversió.</desc>
-    <length units="seconds">5209</length>
-    <episode-num system="onscreen">2419</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">REPORTATGES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/7/1797934975775.jpg"/>
-  </programme>
-  <programme start="20261227175500 +0100" stop="20261227194406 +0100" channel="esport3">
-    <title lang="ca">Futbol sala</title>
-    <sub-title lang="ca">Barça-Inter FS / Primera Divisió / J14</sub-title>
-    <desc lang="ca">Penúltima jornada del Torneig d'Obertura. Amb una victòria, els blaugranes tindrien assegurada la segona posició que dona accés directe als play-offs pel títol de Lliga.</desc>
-    <length units="seconds">6546</length>
-    <episode-num system="onscreen">493</episode-num>
+  <programme start="20261227211736 +0100" stop="20261227222235 +0100" channel="esport3">
+    <title lang="ca">Trial</title>
+    <sub-title lang="ca">Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</sub-title>
+    <desc lang="ca">La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
+    <length units="seconds">3899</length>
+    <episode-num system="onscreen">8198</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/5/1793796064857.jpg"/>
+  </programme>
+  <programme start="20261227222235 +0100" stop="20261227224835 +0100" channel="esport3">
+    <title lang="ca">Top gols La Lliga</title>
+    <sub-title lang="ca">Jornada 17</sub-title>
+    <desc lang="ca">'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
+    <length units="seconds">1560</length>
+    <episode-num system="onscreen">402</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">ESPECIALS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/0/5/1697737572850.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261227172201 +0100" stop="20261227174325 +0100" channel="sx3">
-    <title lang="ca">Capità Tsubasa. Campions</title>
-    <sub-title lang="ca">Torna la Parella d'Or!</sub-title>
-    <desc lang="ca">El porter Hernandez atura tots els xuts del Japó i Itàlia es llança a contraatacar i aconsegueix avançar-se al marcador. L'entrenador Mikami li diu al Misaki que comenci a escalfar.</desc>
-    <length units="seconds">1284</length>
-    <episode-num system="onscreen">62</episode-num>
+  <programme start="20261227220115 +0100" stop="20261227222124 +0100" channel="sx3">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Lloros al poder</sub-title>
+    <desc lang="ca">Tot sobrevolant la selva amazònica, la colla es llepa els dits amb un bol de gominoles de diversos gustos. En Martin comenta que les gominoles el fan pensar en els lloros. Tots queden ben parats fins que els explica el motiu: hi ha lloros de gairebé tots els colors! Aquest cop la missió animal consistirà a trobar lloros de diferents colors per l'Amazònia.</desc>
+    <length units="seconds">1209</length>
+    <episode-num system="onscreen">148</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -136,12 +143,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261227174325 +0100" stop="20261227180315 +0100" channel="sx3">
-    <title lang="ca">Capità Tsubasa. Campions</title>
-    <sub-title lang="ca">El tigre ferotge es desperta</sub-title>
-    <desc lang="ca">A un minut del final, el Tsubasa s'arrisca i fa una última jugada, però l'Hernandez atura el seu xut amb una parada extraordinària. Quan sembla que ja està tot perdut, un jugador es llança a recuperar la pilota.</desc>
-    <length units="seconds">1190</length>
-    <episode-num system="onscreen">63</episode-num>
+  <programme start="20261227222124 +0100" stop="20261227224134 +0100" channel="sx3">
+    <title lang="ca">Els germans Kratt</title>
+    <sub-title lang="ca">Aventura al·lucinant a l'Amazònia (1a part)</sub-title>
+    <desc lang="ca">L'Aviva està desesperada: vol inventar alguna cosa gran, especial, i no se li acut cap idea. En Chris i en Martin, engrescats amb buscar dofins de l'Amazones, decideixen aparcar per un moment la missió i ajudar la seva amiga. La natura sempre ha sigut font d'inspiració, així doncs, per què no explorar junts les fantàstiques criatures de la selva amazònica? Però ai las! Sense que ho sàpiguen hi ha algú que els està espiant, algú que té plans molt diferents per aquesta regió tan important del planeta.</desc>
+    <length units="seconds">1210</length>
+    <episode-num system="onscreen">149</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -153,37 +160,49 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261227162724 +0100" stop="20261227173409 +0100" channel="c33">
-    <title lang="ca">Còmics</title>
-    <sub-title lang="ca">Tricicle</sub-title>
-    <desc lang="ca">Com es poden dir tantes coses sense pronunciar ni una paraula? Joan Gràcia, Carles Sans i Paco Mir encarnen la universalitat de l'humor gestual ple de tendresa i de dobles sentits, que juga amb l'absurd però que alhora es pot reconèixer en la quotidianitat de tothom. El programa recrea alguns dels seus números més coneguts, per a la qual cosa ha reunit un trio de mims ocasionals insòlit i sorprenent</desc>
-    <length units="seconds">4005</length>
-    <episode-num system="onscreen">2</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
+  <programme start="20261227213344 +0100" stop="20261227220408 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">QQC i...gravetat, Einstein i relativitat</sub-title>
+    <desc lang="ca">Com pot ser que el temps i l'espai es dilatin? Einstein va revolucionar la ciència amb la Teoria de la Relativitat i va preveure les ones gravitacionals, detectades gràcies a l'experiment LIGO, cent anys després de la seva formulació. </desc>
+    <length units="seconds">1824</length>
+    <episode-num system="onscreen">296</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261227173409 +0100" stop="20261227184420 +0100" channel="c33">
-    <title lang="ca">Còmics</title>
-    <sub-title lang="ca">Imitadors</sub-title>
-    <desc lang="ca">Des de Santi Sans fins a les recreacions lúcides i sarcàstiques del 'Polònia', a Catalunya han sorgit grans imitadors: la virtuositat de Carlos Latre o Pep Plaza, l'inoblidable Josep Lluís Núñez d'Alfons Arús, el Pasqual Maragall de Queco Novell, l'Artur Mas de Bruno Oro, l'Esperanza Aguirre de Mireia Portas, el Rei Joan Carles de Toni Albà... a 'Còmics'</desc>
-    <length units="seconds">4211</length>
-    <episode-num system="onscreen">3</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
+  <programme start="20261227220408 +0100" stop="20261227224813 +0100" channel="c33">
+    <title lang="ca">Els habitants de la fi del món</title>
+    <sub-title lang="ca">Noruega</sub-title>
+    <desc lang="ca">Ben Fogle visita una illa remota de Noruega on viuen l'Elena i la seva parella Frode, que hi han construït el seu somni durant 20 anys. Allà descobreix les dificultats extremes de viure-hi i participa en la construcció d'un hostal, comprovant que és un dels llocs més durs del món per aixecar-lo.</desc>
+    <length units="seconds">2645</length>
+    <episode-num system="onscreen">75</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
   </channel>
+  <programme start="20261227205003 +0100" stop="20261227225458 +0100" channel="oca1">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">- Barça-R. Madrid / Lliga / J14</sub-title>
+    <desc lang="ca">Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77). </desc>
+    <length units="seconds">7495</length>
+    <episode-num system="onscreen">55</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"/>
+  </programme>
   <channel id="oca2">
     <display-name>OCA2</display-name>
   </channel>
