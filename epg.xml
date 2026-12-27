@@ -3,25 +3,10 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261226232514 +0100" stop="20261227012021 +0100" channel="tv3uhd">
-    <title lang="ca">Concert</title>
-    <sub-title lang="ca">Els Pets: 'Agost' i 'Bon dia'</sub-title>
-    <desc lang="ca">El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.</desc>
-    <length units="seconds">6907</length>
-    <episode-num system="onscreen">3</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/8/0/1777317350108.jpg"/>
-  </programme>
-  <programme start="20261227012021 +0100" stop="20261227040000 +0100" channel="tv3uhd">
+  <programme start="20261227011916 +0100" stop="20261227040000 +0100" channel="tv3uhd">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">9579</length>
+    <length units="seconds">9644</length>
     <episode-num system="onscreen">12068</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
@@ -30,52 +15,40 @@
     </rating>
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261227040000 +0100" stop="20261227044530 +0100" channel="tv3uhd">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">Blas Picon &amp; The Junk Express</sub-title>
+    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <length units="seconds">2730</length>
+    <episode-num system="onscreen">2</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261226232514 +0100" stop="20261227012021 +0100" channel="tvi">
-    <title lang="ca">Concert</title>
-    <sub-title lang="ca">Els Pets: 'Agost' i 'Bon dia'</sub-title>
-    <desc lang="ca">El 2025 Els Pets celebren els seus 40 anys amb una gira especial que repassa tota la seva trajectòria.El concert enregistrat a Valls correspon a la primera nit, el 5 de desembre, centrada en els discs Bon dia i Agost.Amb un públic entregat i un repertori ple d'himnes, la banda demostra que, quatre dècades després, manté intacta la connexió amb la seva gent.Una festa que confirma que Els Pets són part essencial de la banda sonora del país.</desc>
-    <length units="seconds">6907</length>
-    <episode-num system="onscreen">3</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-  </programme>
-  <programme start="20261227012021 +0100" stop="20261227040000 +0100" channel="tvi">
+  <programme start="20261227011916 +0100" stop="20261227040001 +0100" channel="tvi">
     <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">9579</length>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">9645</length>
     <episode-num system="onscreen">12068</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261227040001 +0100" stop="20261227044531 +0100" channel="tvi">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">- Blas Picón &amp; The Junk Express</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">2730</length>
+    <episode-num system="onscreen">2</episode-num>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261227003000 +0100" stop="20261227010000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">12068</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
   <programme start="20261227010000 +0100" stop="20261227060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
@@ -86,34 +59,45 @@
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261227060000 +0100" stop="20261227070000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12068</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
     <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261227002642 +0100" stop="20261227012027 +0100" channel="esport3">
-    <title lang="ca">Onze</title>
-    <sub-title lang="ca">Un Onze de Cine</sub-title>
-    <desc lang="ca">Recull de les millors 'patotxades' de l'Onze per felicitar les festes.</desc>
-    <length units="seconds">3225</length>
-    <episode-num system="onscreen">1312</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">MAGAZINE</category>
+  <programme start="20261227031954 +0100" stop="20261227042414 +0100" channel="esport3">
+    <title lang="ca">Núñez</title>
+    <sub-title lang="ca">Del malson al dream team</sub-title>
+    <desc lang="ca">El somni de la final de Sevilla esdevé un malson. El trauma de perdre la final de la Copa d'Europa a casa, contra un rival desconegut, i sense haver estat capaç de marcar ni un sol gol a la tanda de penals s'arrossega durant dos anys, fins a esclatar en la rebel·lió de la plantilla contra el president en el conegut com a Motí de l'Hesperia, avivat també pels problemes dels contractes amb Hisenda. Després de deu anys, a Núñez només li queda una carta abans de deixar el càrrec: apostar per una carta guanyadora, Johann Cruyff. Salvant tota mena d'obstacles, amb ell viurà els millors moments de la seva història com a president, però també els inicis d'una rivalitat que esquinçarà el club en el futur. Com a conseqüència d'aquesta rivalitat, tres dies abans del dia més important de la història del Barça, la final de Wembley, Núñez anuncia una decisió inesperada.</desc>
+    <length units="seconds">3860</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">Docu-Entreteniment</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/1/1688543515711.jpg"/>
   </programme>
-  <programme start="20261227012027 +0100" stop="20261227021904 +0100" channel="esport3">
+  <programme start="20261227042414 +0100" stop="20261227052840 +0100" channel="esport3">
     <title lang="ca">Núñez</title>
-    <sub-title lang="ca">No és un dels nostres</sub-title>
-    <desc lang="ca">La història de Núñez des de la seva arribada a Catalunya fill d'un duaner humil, la seva ascensió a la societat catalana com a constructor immobiliari, la seva victòria a les eleccions del Barça contra pronòstic i enmig d'una de les campanyes més fosques que es recorden i el seu primer gran títol com a president. Una final que va marcar un abans i un després a la història del club i en la personalitat del propi Núñez: la final de Basilea.</desc>
-    <length units="seconds">3517</length>
-    <episode-num system="onscreen">1</episode-num>
+    <sub-title lang="ca">L'home que volia ser estimat</sub-title>
+    <desc lang="ca">Coincidint amb l'eufòria dels Jocs Olímpics de Barcelona, Núñez aconsegueix per fi el que havia promès: el Barça és l'equip més gran d'Europa. El 'Dream team', que deu el seu nom precisament a l'equip de bàsquet dels Estats Units durant els Jocs, és admirat per tothom. Però, coincidint amb una altra final de Copa d'Europa, el somni es trenca i esdevé un malson que conduirà a una de les rodes de premsa més famoses i grotesques de la història: la de la destitució de Johann Cruyff. L'intent de Núñez de reconstruir el seu projecte i unir el barcelonisme tindrà alts i baixos, però coincidint amb les primeres informacions dels suborns de l'empresa Núñez i Navarro a inspectors d'Hisenda, abandonarà la presidència del club. Han estat vint-i-dos anys de mandat, plens de llums i obres, d'èxits i de fracassos, emmirallats en vint-i-tres anys de la presidència d'un altre símbol: Jordi Pujol. El final és irònicament similar per a tots dos. És el final d'una etapa del Barça i de Catalunya.</desc>
+    <length units="seconds">3866</length>
+    <episode-num system="onscreen">4</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">Docu-Entreteniment</category>
     <rating>
@@ -125,12 +109,12 @@
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261227005015 +0100" stop="20261227011103 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Psiconductora</sub-title>
-    <desc lang="ca">Traumatitzada des que la van akumatitzar, l'Aglaé té fòbia a les papallones i fins i tot li fa por sortir de casa. A la Marinette li agradaria trobar una solució màgica per ajudar la seva amiga, però, com per desgràcia descobrirà, Ladybug no pot arreglar tots els problemes.</desc>
-    <length units="seconds">1248</length>
-    <episode-num system="onscreen">143</episode-num>
+  <programme start="20261227035557 +0100" stop="20261227040752 +0100" channel="sx3">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">La festa de pijames</sub-title>
+    <desc lang="ca">En Timbal ha quedat per passar la nit a cal seu amic Lludó i, com que el seu llit quedarà buit, la Guineta i en Pinxo ho volen aprofitar per convidar un amic a dormir a casa seva. Tots dos fan la gara-gara a l'Edmond perquè els doni permís i se'n surten. Però el problema és que només hi ha lloc per a l'amic de l'un o de l'altre.</desc>
+    <length units="seconds">715</length>
+    <episode-num system="onscreen">25</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -139,12 +123,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261227011103 +0100" stop="20261227013201 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Yaksi Gozen</sub-title>
-    <desc lang="ca">Mentre l'Adrien es pregunta com pot ser tan sorprenent com la Mariette, la Kagami i el Félix es pregunten com evitar les sorpreses desagradables. Però una supermalvada capgirarà els plans dels quatre adolescents.</desc>
-    <length units="seconds">1258</length>
-    <episode-num system="onscreen">144</episode-num>
+  <programme start="20261227040752 +0100" stop="20261227041922 +0100" channel="sx3">
+    <title lang="ca">La família Teixó-Guineu</title>
+    <sub-title lang="ca">Millors enemics</sub-title>
+    <desc lang="ca">En Pinxo i la Guineta agafen sense permís un joc de bitlles que ha fet en Timbal i se'n van a jugar, però aviat el joc cau en mans dels seus eterns enemics, en Gatmoix i en Gatmoll. Tot i la rivalitat entre la Guineta i en Pinxo per ser sempre el més astut i el més fort, hauran d'unir forces per recuperar el joc de bitlles.</desc>
+    <length units="seconds">690</length>
+    <episode-num system="onscreen">26</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -156,25 +140,11 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261226235730 +0100" stop="20261227013445 +0100" channel="c33">
-    <title lang="ca">Concert Oques Grasses al Palau Sant Jordi.¨La gent que estimo¨</title>
-    <sub-title lang="ca">Documental del concert d'Oques Grasses</sub-title>
-    <length units="seconds">5835</length>
-    <episode-num system="onscreen">2</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">POP-ROCK</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/2/1712775961825.jpg"/>
-  </programme>
-  <programme start="20261227013445 +0100" stop="20261227025545 +0100" channel="c33">
-    <title lang="ca">Binu, història de dues estrelles</title>
-    <sub-title lang="ca">Binu, història de dues estrelles</sub-title>
-    <desc lang="ca">El Racó d'en Binu va ser el primer restaurant català en rebre dues estrelles Michelin fora de Barcelona. Avui, en Francesc i la Francina, propietaris del restaurant, resisteixen el pas del temps.</desc>
-    <length units="seconds">4860</length>
+  <programme start="20261227034857 +0100" stop="20261227044057 +0100" channel="c33">
+    <title lang="ca">La falsa realitat</title>
+    <sub-title lang="ca">La falsa realitat</sub-title>
+    <desc lang="ca">És possible que la gent vegi 'realitats' diferents? Aquesta investigació mostra com, actualment, la població dels Estats Units està dividida entres dues visions radicalment diferents sobre el que és i el que no és real. Entendrem com es van originar aquestes divergències tan profundes i com s'ha anat erosionant de mica en mica la confiança de la gent en les autoritats amb l'aparició de teories de la conspiració i 'realitats alternatives'.</desc>
+    <length units="seconds">3120</length>
     <episode-num system="onscreen">1</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
@@ -183,7 +153,22 @@
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/0/6/1742290016260.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1710234891963.jpg"/>
+  </programme>
+  <programme start="20261227044057 +0100" stop="20261227052816 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El pijama</sub-title>
+    <desc lang="ca">Si sou dels que podeu passar-vos el diumenge sencer en pijama, aquest és el vostre programa. Estem davant de la peça de roba més còmoda? Quan deixarà de ser mal vist anar a treballar amb el pijama posat? També hi ha qui el fa servir per baixar les escombraries. Tot glamur. Dediquem el capítol al pijama. Parlem amb Jordi Alcover, un exsoldador submarí que ens ha confessat quin és l'únic aliment que es pot menjar sota l'aigua. I sortim a passejar amb en Cobi per la matança de Sant Valentí del 1929 a Chicago.</desc>
+    <length units="seconds">2839</length>
+    <episode-num system="onscreen">82</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
