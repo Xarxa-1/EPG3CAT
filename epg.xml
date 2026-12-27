@@ -3,148 +3,59 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261227011916 +0100" stop="20261227040000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">9644</length>
-    <episode-num system="onscreen">12068</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261227040000 +0100" stop="20261227044530 +0100" channel="tv3uhd">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">Blas Picon &amp; The Junk Express</sub-title>
-    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <length units="seconds">2730</length>
-    <episode-num system="onscreen">2</episode-num>
+  <programme start="20261227102810 +0100" stop="20261227114210 +0100" channel="tv3uhd">
+    <title lang="ca">Diumenge Concert</title>
+    <sub-title lang="ca">'Una Fiesta Española'. Concert de l'Ensemble Cantoria</sub-title>
+    <desc lang="ca">El conjunt vocal Cantoría, sota la direcció de Jorge Losana, presenta '¡Una fiesta española! (¡A la fiesta!)', un projecte que amplia el seu repertori habitual de polifonia renaixentista per submergir-se en el primer Barroc i el segle XVIII hispànic. El programa reuneix 'villancicos' (villancets) inèdits de José de San Juan, juntament amb obres de compositors com Joan Cererols, Sebastián Durón, José Martínez de Arce, Juan Francés de Iribarren, Santiago de Murcia i Mateo Romero.A les veus de la formació s'hi sumen guitarres, cordes, orgue, tiorba, baixó i percussió per dotar aquesta música sacra d'un marcat color teatral.El concert es presenta en aquesta ocasió des del Festival d'Ambronay, en un enregistrament del 2024, que després ha arribat a Catalunya, al Festival de Torroella, on el conjunt Cantoría ha estat resident.S'ha traduït també en una proposta discogràfica, editada pel segell Alpha Classics; un programa que transforma la devoció en festa, combinant teatre, dansa, fervor i ritmes populars sense complexos des del villancet fins a la jácara.</desc>
+    <length units="seconds">4440</length>
+    <episode-num system="onscreen">123</episode-num>
     <category lang="ca">MUSICALS</category>
-    <category lang="ca">JAZZ</category>
+    <category lang="ca">CLÀSSICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/1/1730826356312.jpg"/>
+  </programme>
+  <programme start="20261227114210 +0100" stop="20261227130049 +0100" channel="tv3uhd">
+    <title lang="ca">Joc de cartes</title>
+    <sub-title lang="ca">El millor concursant amb caràcter de Barcelona</sub-title>
+    <desc lang="ca">Hi ha concursants que han deixat empremta i, en aquesta ocasió, tornen cares conegudes del Joc de Cartes que no ha coincidit entre ells: els quatre concursants amb més caràcter de Barcelona. Quatre restauradors que no es mosseguen la llengua i que defensaran el seu projecte amb la mateixa passió amb què porten els seus negocis. Els participants són la Maria Espín, de El Brau, a Sant Cugat del Vallès; l'Omar del Bar Omar i el Sergi Larregola, del Casa Blanca, a Barcelona ciutat; i el Dani de la Masia Can Guitart Vell, a Cervelló. Quatre establiments amb identitats molt diferents que hauran de superar les visites dels seus competidors i les valoracions del presentador. Les puntuacions, les crítiques i les diferents maneres d'entendre la restauració faran aflorar discrepàncies, rivalitats i algun moment de màxima tensió. Només un dels quatre concursants demostrarà que té el caràcter més fort i s'endurà la victòria del programa.</desc>
+    <length units="seconds">4719</length>
+    <episode-num system="onscreen">186</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/4/1722288466144.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261227011916 +0100" stop="20261227040001 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">9645</length>
-    <episode-num system="onscreen">12068</episode-num>
-  </programme>
-  <programme start="20261227040001 +0100" stop="20261227044531 +0100" channel="tvi">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">- Blas Picón &amp; The Junk Express</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">2730</length>
-    <episode-num system="onscreen">2</episode-num>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20261227010000 +0100" stop="20261227060000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">12068</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261227102810 +0100" stop="20261227114210 +0100" channel="tvi">
+    <title lang="ca">Diumenge Concert</title>
+    <sub-title lang="ca">'Una Fiesta Española'. Concert de l'Ensemble Cantoria</sub-title>
+    <desc lang="ca">El conjunt vocal Cantoría, sota la direcció de Jorge Losana, presenta '¡Una fiesta española! (¡A la fiesta!)', un projecte que amplia el seu repertori habitual de polifonia renaixentista per submergir-se en el primer Barroc i el segle XVIII hispànic. El programa reuneix 'villancicos' (villancets) inèdits de José de San Juan, juntament amb obres de compositors com Joan Cererols, Sebastián Durón, José Martínez de Arce, Juan Francés de Iribarren, Santiago de Murcia i Mateo Romero.A les veus de la formació s'hi sumen guitarres, cordes, orgue, tiorba, baixó i percussió per dotar aquesta música sacra d'un marcat color teatral.El concert es presenta en aquesta ocasió des del Festival d'Ambronay, en un enregistrament del 2024, que després ha arribat a Catalunya, al Festival de Torroella, on el conjunt Cantoría ha estat resident.S'ha traduït també en una proposta discogràfica, editada pel segell Alpha Classics; un programa que transforma la devoció en festa, combinant teatre, dansa, fervor i ritmes populars sense complexos des del villancet fins a la jácara.</desc>
+    <length units="seconds">4440</length>
+    <episode-num system="onscreen">123</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">CLÀSSICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/1/1730826356312.jpg"/>
   </programme>
-  <programme start="20261227060000 +0100" stop="20261227070000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12068</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <channel id="esport3">
-    <display-name>ESPORT3</display-name>
-  </channel>
-  <programme start="20261227031954 +0100" stop="20261227042414 +0100" channel="esport3">
-    <title lang="ca">Núñez</title>
-    <sub-title lang="ca">Del malson al dream team</sub-title>
-    <desc lang="ca">El somni de la final de Sevilla esdevé un malson. El trauma de perdre la final de la Copa d'Europa a casa, contra un rival desconegut, i sense haver estat capaç de marcar ni un sol gol a la tanda de penals s'arrossega durant dos anys, fins a esclatar en la rebel·lió de la plantilla contra el president en el conegut com a Motí de l'Hesperia, avivat també pels problemes dels contractes amb Hisenda. Després de deu anys, a Núñez només li queda una carta abans de deixar el càrrec: apostar per una carta guanyadora, Johann Cruyff. Salvant tota mena d'obstacles, amb ell viurà els millors moments de la seva història com a president, però també els inicis d'una rivalitat que esquinçarà el club en el futur. Com a conseqüència d'aquesta rivalitat, tres dies abans del dia més important de la història del Barça, la final de Wembley, Núñez anuncia una decisió inesperada.</desc>
-    <length units="seconds">3860</length>
-    <episode-num system="onscreen">3</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">Docu-Entreteniment</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261227042414 +0100" stop="20261227052840 +0100" channel="esport3">
-    <title lang="ca">Núñez</title>
-    <sub-title lang="ca">L'home que volia ser estimat</sub-title>
-    <desc lang="ca">Coincidint amb l'eufòria dels Jocs Olímpics de Barcelona, Núñez aconsegueix per fi el que havia promès: el Barça és l'equip més gran d'Europa. El 'Dream team', que deu el seu nom precisament a l'equip de bàsquet dels Estats Units durant els Jocs, és admirat per tothom. Però, coincidint amb una altra final de Copa d'Europa, el somni es trenca i esdevé un malson que conduirà a una de les rodes de premsa més famoses i grotesques de la història: la de la destitució de Johann Cruyff. L'intent de Núñez de reconstruir el seu projecte i unir el barcelonisme tindrà alts i baixos, però coincidint amb les primeres informacions dels suborns de l'empresa Núñez i Navarro a inspectors d'Hisenda, abandonarà la presidència del club. Han estat vint-i-dos anys de mandat, plens de llums i obres, d'èxits i de fracassos, emmirallats en vint-i-tres anys de la presidència d'un altre símbol: Jordi Pujol. El final és irònicament similar per a tots dos. És el final d'una etapa del Barça i de Catalunya.</desc>
-    <length units="seconds">3866</length>
-    <episode-num system="onscreen">4</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">Docu-Entreteniment</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <channel id="sx3">
-    <display-name>SX3</display-name>
-  </channel>
-  <programme start="20261227035557 +0100" stop="20261227040752 +0100" channel="sx3">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">La festa de pijames</sub-title>
-    <desc lang="ca">En Timbal ha quedat per passar la nit a cal seu amic Lludó i, com que el seu llit quedarà buit, la Guineta i en Pinxo ho volen aprofitar per convidar un amic a dormir a casa seva. Tots dos fan la gara-gara a l'Edmond perquè els doni permís i se'n surten. Però el problema és que només hi ha lloc per a l'amic de l'un o de l'altre.</desc>
-    <length units="seconds">715</length>
-    <episode-num system="onscreen">25</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
-    <rating>
-      <value>INFANTIL</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261227040752 +0100" stop="20261227041922 +0100" channel="sx3">
-    <title lang="ca">La família Teixó-Guineu</title>
-    <sub-title lang="ca">Millors enemics</sub-title>
-    <desc lang="ca">En Pinxo i la Guineta agafen sense permís un joc de bitlles que ha fet en Timbal i se'n van a jugar, però aviat el joc cau en mans dels seus eterns enemics, en Gatmoix i en Gatmoll. Tot i la rivalitat entre la Guineta i en Pinxo per ser sempre el més astut i el més fort, hauran d'unir forces per recuperar el joc de bitlles.</desc>
-    <length units="seconds">690</length>
-    <episode-num system="onscreen">26</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
-    <rating>
-      <value>INFANTIL</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <channel id="c33">
-    <display-name>C33</display-name>
-  </channel>
-  <programme start="20261227034857 +0100" stop="20261227044057 +0100" channel="c33">
-    <title lang="ca">La falsa realitat</title>
-    <sub-title lang="ca">La falsa realitat</sub-title>
-    <desc lang="ca">És possible que la gent vegi 'realitats' diferents? Aquesta investigació mostra com, actualment, la població dels Estats Units està dividida entres dues visions radicalment diferents sobre el que és i el que no és real. Entendrem com es van originar aquestes divergències tan profundes i com s'ha anat erosionant de mica en mica la confiança de la gent en les autoritats amb l'aparició de teories de la conspiració i 'realitats alternatives'.</desc>
-    <length units="seconds">3120</length>
+  <programme start="20261227114246 +0100" stop="20261227124940 +0100" channel="tvi">
+    <title lang="ca">Documental</title>
+    <sub-title lang="ca">Dibuixant Max</sub-title>
+    <desc lang="ca">Una producció de la Perifèrica produccions i Oberon Cinematogràfica, en coproducció amb IB3 televisio i la participació de Televisió de Catalunya, el Consell de Mallorca i IEB Francesc Capdevila, Max, és un autor referent del còmic a Espanya des dels anys 70. Sempre en experimentació constant. Combina humor, frescor, espontaneïtat i gamberrisme, surrealisme i reflexions filosòfiques. Així com del pou surt l'aigua, diu, des de les ombres, el subconscient no menteix mai.Direcció i guió: Cesc Mulet i MaxGuió: Cesc Mulet i MaxProductor: Cesc Mulet i Antonio ChavarríasProductor executiu TVC: Jordi AmbròsProductor delegat TVC: Daniel BareaDirector fotografia: Jaume CaldenteyMuntatge: Roberto RodríguezDirectora de producció: Núria canoMúsica: Kiko BarrenengoaLingüista: David ArnauGrafisme: Luis OzonasVeu en off: Marta Vives i Max</desc>
+    <credits>
+      <writer>Cesc Mulet</writer>
+      <writer>Max</writer>
+    </credits>
+    <length units="seconds">4014</length>
     <episode-num system="onscreen">1</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
@@ -153,22 +64,136 @@
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/3/6/1710234891963.jpg"/>
   </programme>
-  <programme start="20261227044057 +0100" stop="20261227052816 +0100" channel="c33">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El pijama</sub-title>
-    <desc lang="ca">Si sou dels que podeu passar-vos el diumenge sencer en pijama, aquest és el vostre programa. Estem davant de la peça de roba més còmoda? Quan deixarà de ser mal vist anar a treballar amb el pijama posat? També hi ha qui el fa servir per baixar les escombraries. Tot glamur. Dediquem el capítol al pijama. Parlem amb Jordi Alcover, un exsoldador submarí que ens ha confessat quin és l'únic aliment que es pot menjar sota l'aigua. I sortim a passejar amb en Cobi per la matança de Sant Valentí del 1929 a Chicago.</desc>
-    <length units="seconds">2839</length>
-    <episode-num system="onscreen">82</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20261227100000 +0100" stop="20261227120000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12070</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261227120000 +0100" stop="20261227143000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">9000</length>
+    <episode-num system="onscreen">12071</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <channel id="esport3">
+    <display-name>ESPORT3</display-name>
+  </channel>
+  <programme start="20261227103146 +0100" stop="20261227110334 +0100" channel="esport3">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
+    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
+    <length units="seconds">1908</length>
+    <episode-num system="onscreen">1099</episode-num>
+    <category lang="ca">ESPORTS</category>
     <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
+  </programme>
+  <programme start="20261227110334 +0100" stop="20261227113522 +0100" channel="esport3">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">Resum de l'any 2026 (2ª part)</sub-title>
+    <desc lang="ca">Recuperem més imatges divertides, sorprenents, i moments inoblidables que ens ha deixat el 2026.</desc>
+    <length units="seconds">1908</length>
+    <episode-num system="onscreen">1100</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
+  </programme>
+  <channel id="sx3">
+    <display-name>SX3</display-name>
+  </channel>
+  <programme start="20261227102316 +0100" stop="20261227115236 +0100" channel="sx3">
+    <title lang="ca">Arthur Christmas: Operació Regal</title>
+    <sub-title lang="ca">Arthur Christmas: Operació Regal</sub-title>
+    <desc lang="ca">ARTHUR CHRISTMAS: OPERACIÓ REGAL 'Arthur Christmas'Direcció: Sarah Smith, Barry CookGuió: Peter Baynham, Sarah SmithProducció: Aardman, Sony Pictures, Sony Pictures AnimationAny: 2011Durada: 100País: Regne UnitMúsica: Harry Gregson-WilliamsFotografia: Jericca ClelandIntèrprets: AnimacióSanta Claus creu que és hora de jubilar-se i confia que el seu fill el substituirà. Però just aquest Nadal sorgeix un problema: un dels sis-cents infants a qui havien de visitar s'ha quedat sense regal.</desc>
+    <credits>
+      <director>Sarah Smith</director>
+      <director>Barry Cook</director>
+      <actor>AnimacióSanta Claus creu que és hora de jubilar-se</actor>
+      <actor>confia que el seu fill el substituirà. Però just aquest Nadal sorgeix un problema: un dels sis-cents infants a qui havien de visitar s'ha quedat sense regal.</actor>
+    </credits>
+    <length units="seconds">5360</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/6/1766319466362.jpg"/>
+  </programme>
+  <programme start="20261227115236 +0100" stop="20261227115931 +0100" channel="sx3">
+    <title lang="ca">En Grizzy i els Lèmmings</title>
+    <sub-title lang="ca">Cabana, amor meu</sub-title>
+    <desc lang="ca">Els Lèmmings troben un talismà que dona vida als objectes inanimats. Quan el talismà toca la cabana, en Grizzy i els Lèmmings s'adonen de totes les desventures que ha patit durant els seus viatges des que van marxar del Canadà. La cabana, ara 'viva', té un únic objectiu: tornar a casa sense en Grizzy ni els Lèmmings.</desc>
+    <length units="seconds">415</length>
+    <episode-num system="onscreen">312</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+    <rating>
+      <value>INFANTIL</value>
+    </rating>
+    <previously-shown/>
+  </programme>
+  <channel id="c33">
+    <display-name>C33</display-name>
+  </channel>
+  <programme start="20261227101316 +0100" stop="20261227110511 +0100" channel="c33">
+    <title lang="ca">De bon humor</title>
+    <sub-title lang="ca">L'humor i el poder</sub-title>
+    <desc lang="ca">Riure de qui té el poder és un exercici ben antic, tot i que no sempre ha estat permès. Encara avui dia moltes societats tenen prohibit o limitat riure dels que manen. I altres vegades no es fa perquè el sentit de l'humor és molt particular de cada societat.No sempre s'ha vist de bon ull riure's de la corona, de l'Església o de l'exèrcit, els poders fàctics tradicionals del nostre país. Però ja fa una colla d'anys que això es va normalitzar i, ara, riure dels poderosos és una via d'escapament per afrontar els problemes del dia a dia. L'actor Toni Albà s'ha posat a la pell de molts polítics, però ha triomfat amb les seves imitacions del papa de Roma, i, especialment, del rei emèrit Joan Carles. Amb ell parlarem dels efectes beneficiosos de riure's del poder, a més de conèixer com s'ho fa per ficar-se a la pell de tots aquests personatges. Acompanyarem el Toni a un assaig teatral on treballa amb l'actor Fermí Fernàndez, i el director i dramaturg Sergi Pompermayer. També viatjarem fins a Euskadi per parlar amb Javier Garcia de Vicuña, director del programa satíric Vaya Semanita, emès a Euskal Telebista, on van ser els primers de fer broma fins i tot del terrorisme d'ETA.En aquest capítol també visitem els guionistes del Polònia per veure les dinàmiques de treball dels genis de l'humor polític d'actualitat</desc>
+    <length units="seconds">3115</length>
+    <episode-num system="onscreen">2</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+  </programme>
+  <programme start="20261227110511 +0100" stop="20261227115541 +0100" channel="c33">
+    <title lang="ca">De bon humor</title>
+    <sub-title lang="ca">Els monòlegs</sub-title>
+    <desc lang="ca">Poques arts escèniques han adquirit la condició de clàssiques en tan poc temps com els monòlegs, també coneguts com a Stand Up Comedy. El gran èxit del monòleg es deu al fet que tracta temes quotidians i d'actualitat de forma irònica, crítica i sovint descarnada.A més a més, el monòleg és una fórmula senzilla de presentar un espectacle. Amb un micròfon, gràcia i un bon guió n'hi ha prou per aconseguir el somriure del públic. En el capítol dedicat als monòlegs coneixerem diversos mestres d'aquest art. Anirem fins a Castellfollit del Boix per veure com el Quim Masferrer es prepara pel monòleg del programa El Foraster. Amb ell parlarem dels seus orígens, de la seva manera de fer i de les particularitats d'aquest monòleg televisiu on humor i emoció tenen paper a parts iguals. I del poble marxem cap a la gran ciutat, a l'Hospitalet de Llobregat per trobar-nos amb l'humorista Raül Alcaraz. Tot va començar quan va penjar al seu Facebook un enginyós monòleg sobre el particular accent de la gent de la seva ciutat i que en poca estona es va fer viral a través de WhatsApp. També anirem fins al cor del barri del Raval de Barcelona, on hi ha un petit gran teatre: El Llantiol, on cada nit hi actuen monologuistes. El Teatre Llantiol ha estat i segueix sent el planter i el primer escenari de molts dels monologuistes del nostre país. </desc>
+    <length units="seconds">3030</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
