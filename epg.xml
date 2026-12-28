@@ -3,138 +3,132 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261227205000 +0100" stop="20261227225819 +0100" channel="tv3uhd">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">- Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">7699</length>
-    <episode-num system="onscreen">55</episode-num>
-    <subtitles type="teletext"/>
-  </programme>
-  <programme start="20261227225819 +0100" stop="20261227233414 +0100" channel="tv3uhd">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">Post Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc lang="ca">Els partits de la Lliga Endesa masculina de bàsquet a TV3, Esport3 i 3Cat.</desc>
-    <length units="seconds">2155</length>
-    <episode-num system="onscreen">62</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+  <programme start="20261228010000 +0100" stop="20261228040000 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12076</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261228040000 +0100" stop="20261228044453 +0100" channel="tv3uhd">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">Bullfrog Electric Blues Experience</sub-title>
+    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <length units="seconds">2693</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261227204459 +0100" stop="20261227223739 +0100" channel="tvi">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Suro</sub-title>
-    <desc lang="ca">Coproducció de Lastor Media, Malmo Pictures, Nocturna Pictures i Irusoin, amb la participació de Televisió de Catalunya, TVE, Movistar +, Filmin i amb el finançament de l'ICAA, l'ICEC, Media i l'Ajuntament de Figueres.Guió i direcció: Mikel Gurrea. Co-guionista: Francisco Kosterlitz. Direcció de fotografia: Julián Elizalde. Música original: Clara Aguilar. Intèrprets: Vicky Luengo (Helena), Pol López (Ivan), Ilyass El Ouahdani (Karim), Josep Estragués 'Pitu' (Enric), David Parcet (Maurici), Vicente Botella (Chema), Josep Maria Gómez (Manel)SINOPSIS L'Helena i l'Ivan es proposen construir una nova vida envoltats de suros, però els seus diferents punts de vista sobre com viure a la terra emergeixen, desafiant el seu futur com a parella. </desc>
-    <credits>
-      <actor>Vicky Luengo (Helena)</actor>
-      <actor>Pol López (Ivan)</actor>
-      <actor>Ilyass El Ouahdani (Karim)</actor>
-      <actor>Josep Estragués 'Pitu' (Enric)</actor>
-      <actor>David Parcet (Maurici)</actor>
-      <actor>Vicente Botella (Chema)</actor>
-      <actor>Josep Maria Gómez (Manel)SINOPSIS L'Helena</actor>
-      <actor>l'Ivan es proposen construir una nova vida envoltats de suros</actor>
-      <actor>però els seus diferents punts de vista sobre com viure a la terra emergeixen</actor>
-      <actor>desafiant el seu futur com a parella.</actor>
-    </credits>
-    <length units="seconds">6760</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
-    <rating>
-      <value>PÚBLIC ADULT</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261227223739 +0100" stop="20261227225245 +0100" channel="tvi">
-    <title lang="ca">Retalls</title>
-    <sub-title lang="ca">Avel·lí Artís Gener 'Tísner'</sub-title>
-    <desc lang="ca">'Retalls' és un programa que proposa un perfil biogràfic de diferents personatges de la cultura catalana que ja no hi són.A partir del material audiovisual provinent del banc d'imatges de TVC es reconstrueix la vida d'aquests personatges. El material de base el proporcionen les desenes d'entrevistes, d'esdeveniments i d'imatges que ens proporciona el Departament de Documentació i que s'han recopilat en els 20 anys de vida de TVC.En aquesta ocasió presentem una sèrie de 10 capítols sobre escriptors catalans morts.Són peces de caràcter divulgatiu destinades a un públic jove i adult. Les característiques del programa -que presenta informació escrita en pantalla com a element de continuïtat al costat de les imatges- permeten pensar que també pot ser una eina didàctica per a alumnes a partir de l'últim cicle de Primària.</desc>
-    <length units="seconds">906</length>
-    <episode-num system="onscreen">5</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">EDUCATIU</category>
+  <programme start="20261228010000 +0100" stop="20261228040000 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12076</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261228040000 +0100" stop="20261228044453 +0100" channel="tvi">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">Bullfrog Electric Blues Experience</sub-title>
+    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <length units="seconds">2693</length>
+    <episode-num system="onscreen">3</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261227215000 +0100" stop="20261227230000 +0100" channel="324">
+  <programme start="20261228010000 +0100" stop="20261228060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">4200</length>
-    <episode-num system="onscreen">12074</episode-num>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">12076</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261227230000 +0100" stop="20261228003000 +0100" channel="324">
+  <programme start="20261228060000 +0100" stop="20261228070000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12075</episode-num>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12076</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261227211736 +0100" stop="20261227222235 +0100" channel="esport3">
-    <title lang="ca">Trial</title>
-    <sub-title lang="ca">Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</sub-title>
-    <desc lang="ca">La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
-    <length units="seconds">3899</length>
-    <episode-num system="onscreen">8198</episode-num>
+  <programme start="20261228014232 +0100" stop="20261228015751 +0100" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="seconds">919</length>
+    <episode-num system="onscreen">5608</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+  </programme>
+  <programme start="20261228015751 +0100" stop="20261228035210 +0100" channel="esport3">
+    <title lang="ca">Bàsquet</title>
+    <sub-title lang="ca">Barça-R. Madrid / Lliga / J14</sub-title>
+    <desc lang="ca">Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77). </desc>
+    <length units="seconds">6859</length>
+    <episode-num system="onscreen">55</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/5/1793796064857.jpg"/>
-  </programme>
-  <programme start="20261227222235 +0100" stop="20261227224835 +0100" channel="esport3">
-    <title lang="ca">Top gols La Lliga</title>
-    <sub-title lang="ca">Jornada 17</sub-title>
-    <desc lang="ca">'Top gols La Lliga' repassa cada setmana tots els gols de la jornada de la Primera Divisió. Amb la locució de Catalunya Ràdio i d'altres emissores catalanes, viu i emocionat amb els gols dels equips del nostre país i també amb els de la resta d'equips de la màxima categoria estatal de futbol.</desc>
-    <length units="seconds">1560</length>
-    <episode-num system="onscreen">402</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">ESPECIALS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/0/5/1697737572850.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261227220115 +0100" stop="20261227222124 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Lloros al poder</sub-title>
-    <desc lang="ca">Tot sobrevolant la selva amazònica, la colla es llepa els dits amb un bol de gominoles de diversos gustos. En Martin comenta que les gominoles el fan pensar en els lloros. Tots queden ben parats fins que els explica el motiu: hi ha lloros de gairebé tots els colors! Aquest cop la missió animal consistirà a trobar lloros de diferents colors per l'Amazònia.</desc>
-    <length units="seconds">1209</length>
-    <episode-num system="onscreen">148</episode-num>
+  <programme start="20261228013258 +0100" stop="20261228015313 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Capgiracors</sub-title>
+    <desc lang="ca">Convençuts que poden destruir la representació més bonica del que és l'Amor, en Nelson, en Loïc i en Ray decideixen deixar-se akumatitzar per trencar la parella que formen la Marinette i l'Adrien. Serà prou fort l'amor de tots dos per resistir als enganys dels supermalvats?</desc>
+    <length units="seconds">1215</length>
+    <episode-num system="onscreen">151</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -143,12 +137,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261227222124 +0100" stop="20261227224134 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Aventura al·lucinant a l'Amazònia (1a part)</sub-title>
-    <desc lang="ca">L'Aviva està desesperada: vol inventar alguna cosa gran, especial, i no se li acut cap idea. En Chris i en Martin, engrescats amb buscar dofins de l'Amazones, decideixen aparcar per un moment la missió i ajudar la seva amiga. La natura sempre ha sigut font d'inspiració, així doncs, per què no explorar junts les fantàstiques criatures de la selva amazònica? Però ai las! Sense que ho sàpiguen hi ha algú que els està espiant, algú que té plans molt diferents per aquesta regió tan important del planeta.</desc>
-    <length units="seconds">1210</length>
-    <episode-num system="onscreen">149</episode-num>
+  <programme start="20261228015313 +0100" stop="20261228021431 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Els titans encadenats</sub-title>
+    <desc lang="ca">Pensant que la parella Marinette-Adrien està en perill, en Nino proposa a l'Alya convertir-los en els suplents del Cuirassa i la Guineu Roja: convertir-se en superherois els ajudarà a reforçar els vincles que els uneixen i consolidar el seu amor. Si més no, això és el que ell espera. Però l'arribada de dos supermalvats suposarà un problema per la Marinette i l'Adrien: com poden ser suplents dels seus amics i Ladybug i el Gat Noir alhora?</desc>
+    <length units="seconds">1278</length>
+    <episode-num system="onscreen">152</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -160,49 +154,39 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261227213344 +0100" stop="20261227220408 +0100" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">QQC i...gravetat, Einstein i relativitat</sub-title>
-    <desc lang="ca">Com pot ser que el temps i l'espai es dilatin? Einstein va revolucionar la ciència amb la Teoria de la Relativitat i va preveure les ones gravitacionals, detectades gràcies a l'experiment LIGO, cent anys després de la seva formulació. </desc>
-    <length units="seconds">1824</length>
-    <episode-num system="onscreen">296</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261227220408 +0100" stop="20261227224813 +0100" channel="c33">
-    <title lang="ca">Els habitants de la fi del món</title>
-    <sub-title lang="ca">Noruega</sub-title>
-    <desc lang="ca">Ben Fogle visita una illa remota de Noruega on viuen l'Elena i la seva parella Frode, que hi han construït el seu somni durant 20 anys. Allà descobreix les dificultats extremes de viure-hi i participa en la construcció d'un hostal, comprovant que és un dels llocs més durs del món per aixecar-lo.</desc>
-    <length units="seconds">2645</length>
-    <episode-num system="onscreen">75</episode-num>
+  <programme start="20261228010622 +0100" stop="20261228015615 +0100" channel="c33">
+    <title lang="ca">Compartim la collita</title>
+    <sub-title lang="ca">Compartim la collita</sub-title>
+    <desc lang="ca">Aquest documental ens parla d'uns agricultors i ramaders que volen trencar amb les estructures convencionals d'un sistema econòmic que els empeny a créixer indefinidament. El cineasta i activista Philipp Petruch ens porta a visitar tres iniciatives d'explotació agrícola comunitària al nord-est d'Alemanya. Totes tres comparteixen un objectiu precís: amb l'ajut dels habitants de la contrada, crear un circuit de subministrament de productes de proximitat basat en els valors de l'ecologia i del bé comú. Amb coratge, esperit comunitari i una nova relació entre productor i consumidor, pretenen canviar l'agricultura... i un trosset del planeta.</desc>
+    <length units="seconds">2993</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/5/2/1705337615825.jpg"/>
+  </programme>
+  <programme start="20261228015615 +0100" stop="20261228025529 +0100" channel="c33">
+    <title lang="ca">Que se sàpiga</title>
+    <sub-title lang="ca">Que se sàpiga</sub-title>
+    <desc lang="ca">40 anys després que ETA segrestés la seva família i el Estat assassinés sota tortures al seu pare, Tamara Muruetagoiena emprèn una incansable cerca de veritat i justícia.Tamara, cara a cara, explica la seva tragèdia familiar: el impost revolucionari, el segrest per una ordre d'ETA durant 17 dies, la posterior desestructuració familiar, lapersecució de la maquinària estatal, la pressió política, el judici, la detenció del seu pare i de la seva mare, les tortures, l'assassinat... Però també el seu camí cap a la veritat, elreconeixement i ús del diàleg com a eina principal per a la resolució de conflictes.</desc>
+    <length units="seconds">3554</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/5/1759497891754.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
   </channel>
-  <programme start="20261227205003 +0100" stop="20261227225458 +0100" channel="oca1">
-    <title lang="ca">Bàsquet</title>
-    <sub-title lang="ca">- Barça-R. Madrid / Lliga / J14</sub-title>
-    <desc lang="ca">Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77). </desc>
-    <length units="seconds">7495</length>
-    <episode-num system="onscreen">55</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"/>
-  </programme>
   <channel id="oca2">
     <display-name>OCA2</display-name>
   </channel>
