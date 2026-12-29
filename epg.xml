@@ -3,127 +3,120 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261228185109 +0100" stop="20261228195113 +0100" channel="tv3uhd">
-    <title lang="ca">Està passant</title>
-    <desc lang="ca">Parlem d'eleccions amb una votant molt indecisa, en Marc Sarrats dissecciona Front Ampli i repassem els crims més truculents del moment. </desc>
-    <length units="seconds">3604</length>
-    <episode-num system="onscreen">1880</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
+  <programme start="20261229020000 +0100" stop="20261229040000 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12085</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261228195113 +0100" stop="20261228210000 +0100" channel="tv3uhd">
-    <title lang="ca">Atrapa'm si pots</title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="seconds">4127</length>
-    <episode-num system="onscreen">1040</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">CONCURS</category>
+  <programme start="20261229040000 +0100" stop="20261229044617 +0100" channel="tv3uhd">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">Dusan's Flying Blues Band</sub-title>
+    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <length units="seconds">2777</length>
+    <episode-num system="onscreen">4</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261228185109 +0100" stop="20261228195113 +0100" channel="tvi">
-    <title lang="ca">Està passant</title>
-    <desc lang="ca">Parlem d'eleccions amb una votant molt indecisa, en Marc Sarrats dissecciona Front Ampli i repassem els crims més truculents del moment. </desc>
-    <length units="seconds">3604</length>
-    <episode-num system="onscreen">1880</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">GAGS. HUMOR</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"/>
+  <programme start="20261229020000 +0100" stop="20261229040000 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12085</episode-num>
   </programme>
-  <programme start="20261228195113 +0100" stop="20261228210000 +0100" channel="tvi">
-    <title lang="ca">Atrapa'm si pots</title>
-    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
-    <length units="seconds">4127</length>
-    <episode-num system="onscreen">1040</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">CONCURS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
+  <programme start="20261229040000 +0100" stop="20261229044617 +0100" channel="tvi">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">- Dusan's Flying Blues Band</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">2777</length>
+    <episode-num system="onscreen">4</episode-num>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261228183000 +0100" stop="20261228200000 +0100" channel="324">
+  <programme start="20261229010000 +0100" stop="20261229060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12082</episode-num>
+    <length units="seconds">18000</length>
+    <episode-num system="onscreen">12085</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261228200000 +0100" stop="20261228210000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12083</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <channel id="esport3">
-    <display-name>ESPORT3</display-name>
-  </channel>
-  <programme start="20261228190000 +0100" stop="20261228203121 +0100" channel="esport3">
-    <title lang="ca">Tot Costa</title>
-    <sub-title lang="ca">La deriva del Barça de bàsquet</sub-title>
-    <desc lang="ca">El Barça de bàsquet va perdre 89 a 107 al Palau el clàssic contra el Madrid. En fem l'anàlisi al 'cinquè quart' amb l'Ernest Macià, el Xavi Ballesteros i la Laura Antoja. Qui n'és el responsable? A més, fem tertúlia de futbol amb la Mireia Vera i el Marcos López.</desc>
-    <length units="seconds">5481</length>
-    <episode-num system="onscreen">1055</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"/>
-  </programme>
-  <programme start="20261228203121 +0100" stop="20261228210301 +0100" channel="esport3">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
-    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
-    <length units="seconds">1900</length>
-    <episode-num system="onscreen">1099</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261229060000 +0100" stop="20261229070000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12085</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <channel id="esport3">
+    <display-name>ESPORT3</display-name>
+  </channel>
+  <programme start="20261229021838 +0100" stop="20261229041249 +0100" channel="esport3">
+    <title lang="ca">Bàsquet Lliga Endesa ACB Masculina</title>
+    <sub-title lang="ca">Barça-R. Madrid / Lliga / J14</sub-title>
+    <desc lang="ca">Després de trencar la ratxa negativa a l'Eurolliga, els blaugranes afronten el clàssic amb la necessitat de redreçar el rumb a la Lliga. Els madrilenys lideren la classificació amb 13 victòries en 13 jornades. El balanç del Barça és de 8 partits guanyats i 5 de perduts. L'últim precedent va ser aquest desembre a la competició europea i se'l va endur el Madrid (89-77). </desc>
+    <length units="seconds">6851</length>
+    <episode-num system="onscreen">55</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/5/1769511199554.jpg"/>
+  </programme>
+  <programme start="20261229041249 +0100" stop="20261229042910 +0100" channel="esport3">
+    <title lang="ca">3CatInfo Esports</title>
+    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
+    <length units="seconds">981</length>
+    <episode-num system="onscreen">5609</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261228185719 +0100" stop="20261228190819 +0100" channel="sx3">
-    <title lang="ca">Els barrufets (3D)</title>
-    <sub-title lang="ca">Curem el soldat Tímid</sub-title>
-    <desc lang="ca">Per una confusió, el Forçut creu que el Tímid aspira a ser un barrufet fort i segur de si mateix com ell, i es compromet a entrenar-lo fins que compleixi el seu suposat somni. Tot i els advertiments en contra de la Barrufeta, el Forçut no para d'atabalar el Tímid amb entrenaments i instruccions però l'únic que aconsegueix és que fugi del poble per buscar una mica de pau i tranquil·litat.</desc>
-    <length units="seconds">660</length>
-    <episode-num system="onscreen">122</episode-num>
+  <programme start="20261229022813 +0100" stop="20261229025002 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">Tristanansi</sub-title>
+    <desc lang="ca">La Marinette està segura que la Nora i el seu company Brindille senten alguna cosa l'un per l'altre però no gosen dir-ho. Si amaguen els seus sentiments, hi ha el perill que girin l'esquena a l'amor. Per la Marinette és completament inconcebible i decideix intervenir-hi, per bé o per mal.</desc>
+    <length units="seconds">1309</length>
+    <episode-num system="onscreen">154</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -132,12 +125,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261228190819 +0100" stop="20261228191954 +0100" channel="sx3">
-    <title lang="ca">Els barrufets (3D)</title>
-    <sub-title lang="ca">Sense sortida!</sub-title>
-    <desc lang="ca">El Poruc està completament convençut que té un fantasma rondant per casa i li demana a l'Inventor que en millori la seguretat per evitar que l'espectre hi torni a entrar. L'Inventor fa tan bona feina que la porta no es pot obrir des de dins i s'hi queden tots dos tancats. Als dos barrufets s'uniran la Flor i l'Ulleres, i la tensió anirà augmentant amb el pas dels minuts.</desc>
-    <length units="seconds">695</length>
-    <episode-num system="onscreen">123</episode-num>
+  <programme start="20261229025002 +0100" stop="20261229031138 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">La reine de Frayeurville</sub-title>
+    <desc lang="ca">Quan s'assabenta que la Chloé ha tornat a París, la Marinette tem el pitjor. Ben al contrari de la Sabrina, que està convençuda que la Chloé ha canviat i s'ha tornat bona persona. Qui té raó?</desc>
+    <length units="seconds">1296</length>
+    <episode-num system="onscreen">155</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -149,12 +142,12 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261228182307 +0100" stop="20261228191334 +0100" channel="c33">
-    <title lang="ca">This Is Art</title>
-    <sub-title lang="ca">Alegria</sub-title>
-    <desc lang="ca">En aquesta nova entrega de 'This is Art' tractarem 12 sentiments i emocions, amb els quals recorrerem aspectes de la història de l'art fins ara desconeguts. Novament, Ramon Gener ens conduirà per mons reals i imaginaris per reflexionar sobre la vida i sobre l'art, però, per damunt de tot, per reflexionar sobre nosaltres mateixos. I és que el Ramon, amb el seu tarannà habitual, ens endinsarà en els universos particulars de Picasso, Toulouse-Lautrec, Botticelli, Man Ray o Gaudí, entre d'altres; ens farà viatjar fins a llocs tan diferents i amb tanta història com Verona, Londres, París, Giverny, Versalles, Auvers-sus-Oise o el mateix camp de concentració d'Auschwitz; ens farà posar en la pell de personatges tan entranyables i literaris com Cyrano de Bergerac o el no menys famós Alonso Quijano, més conegut com Don Quixot de la Manxa; però també ens farà reviure i sentir emocions com l'enamorament, la malenconia, l'alegria, la vergonya o l'odi. Aquest cop, 'This is Art' vol superar-se a si mateix en innovació visual, entreteniment, bellesa, interacció i vocació didàctica. Música, pintura, literatura i cinema seran presents al llarg de tots els episodis d'aquesta segona temporada, que, ben segur, no deixarà indiferent cap espectador.</desc>
-    <length units="seconds">3027</length>
-    <episode-num system="onscreen">23</episode-num>
+  <programme start="20261229021414 +0100" stop="20261229025731 +0100" channel="c33">
+    <title lang="ca">Els habitants de la fi del món</title>
+    <sub-title lang="ca">Portugal</sub-title>
+    <desc lang="ca">Ben Fogle visita el centre de Portugal, on en Luke i la Sarah, una parella maltesa, han deixat les seves carreres per viure en una granja abandonada. Malgrat les dificultats, tiren endavant amb creativitat i amb el suport d'una comunitat autosuficient.</desc>
+    <length units="seconds">2597</length>
+    <episode-num system="onscreen">76</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
     <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
@@ -163,20 +156,19 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261228191334 +0100" stop="20261228192345 +0100" channel="c33">
-    <title lang="ca">Gran!</title>
-    <sub-title lang="ca">'Bola de Drac'</sub-title>
-    <desc lang="ca">A partir de la recerca de set boles màgiques que permeten invocar un drac que concedeix desitjos, el dibuixant i guionista Akira Toriyama va concebre l'any 1984 'Bola de drac', un manga i, més endavant, una sèrie d'animació que es va convertir en un fenomen arreu del món. Toriyama, que ja havia sorprès l'any 1980 amb la venerada sèrie 'Dr. Slump', va esquitxar amb el seu sentit de l'humor imaginatiu, absurd i trepidant un relat d'aventures fantasioses. Posteriorment, els personatges van créixer i van adquirir un to més seriós en les següents entregues (com 'Bola de Drac Z' i 'Bola de Drac GT'). Una evolució que van seguir fidelment diferents generacions d'espectadors i lectors que han contribuït a atorgar a 'Bola de Drac' la categoria d'autèntic clàssic. </desc>
-    <length units="seconds">611</length>
-    <episode-num system="onscreen">13</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261229025731 +0100" stop="20261229042213 +0100" channel="c33">
+    <title lang="ca">L'última filla</title>
+    <sub-title lang="ca">L'última filla</sub-title>
+    <desc lang="ca">Els primers records de la Brenda són de créixer en una família d'acollida blanca i amorosa, abans que la segrestessin sobtadament i la tornessin amb la seva família aborigen. L'última filla és un documental sobre el viatge de la Brenda per descobrir la veritat sobre el seu passat i reconciliar les dues cares de la seva família.</desc>
+    <length units="seconds">5082</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia//jpg/0/1/1714397571710.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/8/1769596048584.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
@@ -187,18 +179,6 @@
   <channel id="oca3">
     <display-name>OCA3</display-name>
   </channel>
-  <programme start="20261228185941 +0100" stop="20261228202936 +0100" channel="oca3">
-    <title lang="ca">Tot Costa</title>
-    <desc lang="ca">El Barça de bàsquet va perdre 89 a 107 al Palau el clàssic contra el Madrid. En fem l'anàlisi al 'cinquè quart' amb l'Ernest Macià, el Xavi Ballesteros i la Laura Antoja. Qui n'és el responsable? A més, fem tertúlia de futbol amb la Mireia Vera i el Marcos López.</desc>
-    <length units="seconds">5395</length>
-    <episode-num system="onscreen">1055</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"/>
-  </programme>
   <channel id="oca4">
     <display-name>OCA4</display-name>
   </channel>
