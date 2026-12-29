@@ -3,67 +3,74 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261229070000 +0100" stop="20261229100000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12086</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261229171438 +0100" stop="20261229181218 +0100" channel="tv3uhd">
+    <title lang="ca">Crida la llevadora</title>
+    <desc lang="ca">A la Casa Nonat arriben dues llevadores noves: la jove i inexperta germana Frances i la veterana germana Hilda. A més, la Valerie atén una noia a qui li han practicat un avortament il·legal que acaba malament, la Phyllis assisteix una embarassada que porta bessons i està totalment desbordada per la situació. I tot el personal de la Casa Nonat entra en pànic per la desaparició de la germana Monica Joan.</desc>
+    <length units="seconds">3460</length>
+    <episode-num system="onscreen">69</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DRAMÀTICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261229100000 +0100" stop="20261229120000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12087</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261229181218 +0100" stop="20261229190934 +0100" channel="tv3uhd">
+    <title lang="ca">Crida la llevadora</title>
+    <desc lang="ca">El doctor Turner porta el cas d'una embarassada anèmica que no respon al tractament perquè en realitat és portadora d'una greu malaltia hereditària. D'altra banda, la Lucille ha de fer les cures a domicili a una senyora gran que viu envoltada de trastos, la Violet és candidata a representar el barri de Poplar a les eleccions municipals i la germana Hilda ha de fer esforços per controlar el seu caràcter autoritari.</desc>
+    <length units="seconds">3436</length>
+    <episode-num system="onscreen">70</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">SÈRIE DRAMÀTICA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261229070000 +0100" stop="20261229100000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12086</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261229174118 +0100" stop="20261229183249 +0100" channel="tvi">
+    <title lang="ca">Documental</title>
+    <sub-title lang="ca">Insostenible, rere la brossa</sub-title>
+    <desc lang="ca">'Insostenible, rere la brossa' (2023) una producció de Hokusai Films en coproducció amb Kinè, la participació de Televisió de Catalunya, Porta Enrere i el suport de la Diputació de Tarragona.El documental investiga el recorregut dels residus a través del Mediterrani i desvetlla una manca de control de l'administració que afavoreix pràctiques il·legals.EquipDirecció i realització: Christophe Sion Guió: Rafa Marrasé, Maria Roig, Christophe Sion Producció: Christophe Sion Productor executiu TVC: Jordi Ambròs Hortensi Productor delegat TVC: Daniel Barea Delgado Director fotografia: Christophe Sion Muntatge: Christophe Sion Director de producció: Maria Roig, Christophe Sion Música original: Gerard Marsal Norte Lingüista: Maria Roig, Annalisa Giostra </desc>
+    <credits>
+      <writer>Rafa Marrasé</writer>
+      <writer>Maria Roig</writer>
+      <writer>Christophe Sion</writer>
+    </credits>
+    <length units="seconds">3091</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
-  <programme start="20261229100000 +0100" stop="20261229120000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12087</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261229183249 +0100" stop="20261229185720 +0100" channel="tvi">
+    <title lang="ca">Marcians</title>
+    <sub-title lang="ca">La importància de dir-se Zoe</sub-title>
+    <desc lang="ca">Zoe és un nom propi que, fins fa poc, era inèdit al nostre cinema, però cada vegada és més habitual gràcies als treballs davant de les càmeres de Zoé Arnao, Zoe Bonafonte i Zoe Stein. Són tres de les joves actrius catalanes amb més projecció del moment. Tot i que estan a la vintena, ja acumulen crèdits en algunes de les pel·lícules més destacades del cinema català recent. Descobrim facetes seves poc conegudes, amb la complicitat de primeres figures del cinema català que han sigut importants en les seves respectives trajectòries: la productora Valérie Delpierre, la cineasta i professora d'interpretació Laura Jou, i les actrius Sílvia Sabaté i Clara Segura. Zoé Arnao va debutar al cinema el 2020 en el paper de la Brisa, a 'Las niñas', la pel·lícula de Pilar Palomero premiada amb el Gaudí a la millor pel·lícula en llengua no catalana i el Goya a la millor pel·lícula. Després de formar part del repartiment de la primera temporada de la sèrie 'Jo mai mai', de 3Cat, i d'intervenir en títols com 'La casa entre els cactus' o 'Faro', aquest estiu Zoé Arnao ha estrenat als cinemes 'Día de caza. A Zoe Bonafonte la vam conèixer a bord d'un dels grans fenòmens del cinema català, 'El 47', de Marcel Barrena, per la qual va ser nominada als premis Gaudí i Goya a la millor interpretació revelació. Inoblidable la seva interpretació del tema 'Gallo negro, gallo rojo', en un dels moments clau del film. La veurem com a protagonista absoluta de 'Ruega por nosotras', la pel·lícula de Daniel Monzón.Amb només deu anys, Zoe Stein va fer els primers passos davant de la càmera en un curtmetratge de terror d'impacte: 'Leyenda', de Pau Teixidor. Encara van haver de passar uns quants anys perquè fes el gran salt al llargmetratge, al capdavant de 'Mantícora', de Carlos Vermut, per la qual va optar als premis Gaudí i Goya a la millor interpretació revelació. Ara, acaba d'arribar als cinemes com a protagonista de 'Forastera'. </desc>
+    <length units="seconds">1471</length>
+    <episode-num system="onscreen">100</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261229070000 +0100" stop="20261229100000 +0100" channel="324">
+  <programme start="20261229170000 +0100" stop="20261229183000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12086</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12090</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -72,11 +79,11 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261229100000 +0100" stop="20261229120000 +0100" channel="324">
+  <programme start="20261229183000 +0100" stop="20261229200000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12087</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12091</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -88,65 +95,57 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261229085855 +0100" stop="20261229100310 +0100" channel="esport3">
-    <title lang="ca">Trial</title>
-    <sub-title lang="ca">Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</sub-title>
-    <desc lang="ca">La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
-    <length units="seconds">3855</length>
-    <episode-num system="onscreen">8198</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/5/1793796064857.jpg"/>
-  </programme>
-  <programme start="20261229100310 +0100" stop="20261229102634 +0100" channel="esport3">
-    <title lang="ca">Salpem!</title>
-    <sub-title lang="ca">Costa Daurada Nord</sub-title>
-    <desc lang="ca">'Salpem!' proposa un passeig en vaixell des de diferents bases nàutiques, de Sant Carles de la Ràpita a Roses, sempre amb el mar com a escenari i amb l'objectiu de conèixer millor el litoral català.</desc>
-    <length units="seconds">1404</length>
-    <episode-num system="onscreen">3</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
+  <programme start="20261229171512 +0100" stop="20261229180335 +0100" channel="esport3">
+    <title lang="ca">País d'altura</title>
+    <sub-title lang="ca">Terres de l'Ebre</sub-title>
+    <desc lang="ca">Les Terres de l'Ebre són d'un altre planeta: un lloc on la terra s'acaba, el cel sembla més gran i el paisatge juga amb regles pròpies. I el riu, evidentment, fa de mestre de cerimònies.</desc>
+    <length units="seconds">2903</length>
+    <episode-num system="onscreen">4</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/7/5/1720171610057.jpg"/>
+  </programme>
+  <programme start="20261229180335 +0100" stop="20261229182729 +0100" channel="esport3">
+    <title lang="ca">Riu avall</title>
+    <sub-title lang="ca">Ebre (part 2)</sub-title>
+    <desc lang="ca">L'Ebre i els seus afluents modelen paisatges amb una identitat forta, destacant-se com un territori fluvial. Aquesta àrea abasta les comarques més al sud de Catalunya, amb punts d'interès com Miravet, ric en història i cultura. En aquest capítol, seguim el curs del riu des de Miravet fins a Amposta, passant per Benifallet, Tivenys, Xerta i Tortosa, explorant les Terres de l'Ebre.</desc>
+    <length units="seconds">1434</length>
+    <episode-num system="onscreen">11</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/4/1719609254043.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261229091837 +0100" stop="20261229100108 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda: La Superpatrulla</title>
-    <sub-title lang="ca">La Patrulla Peluda: La Superpatrulla</sub-title>
-    <desc lang="ca">LA PATRULLA PELUDA: LA SUPERPATRULLA 'Paw Patrol: Mighty Pups'Direcció: Charles E.BastienGuió: Andrew Guerdat, Steven Sullivan, Keith ChapmanProducció: Guru Animation Studio, Nickelodeon Productions, Spin Master StudiosAny: 2018Durada: 45País: Estats UnitsMúsica: James ChappleFotografia: AnimacióUn meteorit que cau a Badia Aventures dona superpoders a qui el toca, i la Patrulla Peluda haurà d'evitar que l'alcalde Humdinger i el seu nebot se n'aprofitin per fer-ne de les seves.</desc>
-    <credits>
-      <director>Charles E.Bastien</director>
-      <writer>Andrew Guerdat</writer>
-      <writer>Steven Sullivan</writer>
-      <writer>Keith Chapman</writer>
-    </credits>
-    <length units="seconds">2551</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">PEL·LÍCULA DIBUIXOS ANIMATS</category>
+  <programme start="20261229174447 +0100" stop="20261229180408 +0100" channel="sx3">
+    <title lang="ca">El món del pot petit</title>
+    <sub-title lang="ca">Ja venen els Reis</sub-title>
+    <desc lang="ca">La Jana, en Pau i els seus amics ja han escrit les seves cartes als Reis de l'Orient. Junts celebren l'Any Nou i es preparen amb els seus fanalets per a la nit més màgica de l'any: la nit de Reis.</desc>
+    <length units="seconds">1161</length>
+    <episode-num system="onscreen">30</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/6/0/1796202565306.jpg"/>
   </programme>
-  <programme start="20261229100108 +0100" stop="20261229101235 +0100" channel="sx3">
-    <title lang="ca">Els barrufets (3D)</title>
-    <sub-title lang="ca">El Gargamel perd la xaveta</sub-title>
-    <desc lang="ca">La mare del Gargamel vol que deixi d'empaitar barrufets i que busqui una bruixa malvada per casar-s'hi. Veient que el bruixot no té cap interès a enamorar-se, li dona una galeta amb unes gotes de poció d'amor perquè s'enamori de la primera bruixa que vegi al congrés de màgia negra on va. Però el Gargamel es menja la galeta enmig del bosc i perd el cap per la Leaf.</desc>
-    <length units="seconds">687</length>
-    <episode-num system="onscreen">139</episode-num>
+  <programme start="20261229180408 +0100" stop="20261229181549 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva un os enorme</sub-title>
+    <desc lang="ca">El capità Turbot i en François troben un os de dinosaure fent una excavació, però una esllavissada els deixa atrapats dalt d'un cingle!</desc>
+    <length units="seconds">701</length>
+    <episode-num system="onscreen">84</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -158,28 +157,28 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261229092022 +0100" stop="20261229094702 +0100" channel="c33">
-    <title lang="ca">Caçadors de bolets</title>
-    <sub-title lang="ca">Perruqueres</sub-title>
-    <desc lang="ca">Aquesta setmana anem al Baix Empordà i ens enfilem pocs metres per sobre el mar, a les Gavarres. I les 'caçadores de bolets' són un grup de perruqueres de Palamós que estan disposades a entrar al bosc, oblidar-se de la imatge i omplir els cistells amb ceps, rossinyols i ous de reig.</desc>
-    <length units="seconds">1600</length>
-    <episode-num system="onscreen">107</episode-num>
+  <programme start="20261229171844 +0100" stop="20261229181722 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">Disruptors endocrins: falses hormones</sub-title>
+    <desc lang="ca">'Quèquicom' descobreix els secrets de molts dels productes amagats que cada dia ens acompanyen en la nostra vida diària. Són al menjar, a la roba o en el perfum. Diuen que són necessaris, però són segurs? Poden tenir conseqüències per a la nostra salut? Els disruptors endocrins, la contaminació invisible, a 'Quèquicom'. És segur escalfar aliments amb el tàper? Està justificat desconfiar dels cosmètics que porten parabens? Alguns additius i conservants podrien ser disruptors endocrins, unes substàncies que poden actuar com a falses hormones i perjudicar la salut. Per aquesta raó, França prohibeix l'ús de BPA, un plastificant, en tota la cadena alimentària a partir del 2015, però la UE no es decideix. 'Quèquicom' dedica un programa especial d'una hora a aquesta contaminació invisible.</desc>
+    <length units="seconds">3518</length>
+    <episode-num system="onscreen">232</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DOCUDRAMA</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261229094702 +0100" stop="20261229101311 +0100" channel="c33">
-    <title lang="ca">Caçadors de bolets</title>
-    <sub-title lang="ca">Paradistes</sub-title>
-    <desc lang="ca">En aquest capítol acompanyarem un grup de paradistes que deixaran per unes hores el mercat per anar als boscos del Maresme i del Corredor a buscar sobretot rovellons i trompetes. La missió no serà fàcil perquè el bosc està molt sec.</desc>
-    <length units="seconds">1569</length>
-    <episode-num system="onscreen">108</episode-num>
+  <programme start="20261229181722 +0100" stop="20261229184323 +0100" channel="c33">
+    <title lang="ca">Quèquicom</title>
+    <sub-title lang="ca">QQC i... una dieta racional</sub-title>
+    <desc lang="ca">La primavera és el moment de començar a cuidar la línia de cara a l'estiu. 'Una dieta racional' explica tot el que cal saber sobre la manera de fer un règim eficaç.La dieta comença en el moment de la compra: triar bé els aliments donarà pas a un menú energètic, però saludable. Combatre l'ansietat és fonamental per no menjar més del compte. Curiosament, la xocolata i la colònia poden ajudar en aquest procés.'Quèquicom' explica amb detall els mecanismes de la sacietat i el metabolisme dels greixos i dels sucres. I, de postres, la recepta d'unes barretes energètiques sense sucre refinat.</desc>
+    <length units="seconds">1561</length>
+    <episode-num system="onscreen">233</episode-num>
     <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DOCUDRAMA</category>
+    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
