@@ -3,136 +3,146 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261231040000 +0100" stop="20261231044834 +0100" channel="tv3uhd">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">The Big Jamboree</sub-title>
-    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
-    <length units="seconds">2914</length>
-    <episode-num system="onscreen">21</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">JAZZ</category>
+  <programme start="20261231120000 +0100" stop="20261231130148 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3708</length>
+    <episode-num system="onscreen">12106</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"/>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261231044834 +0100" stop="20261231054834 +0100" channel="tv3uhd">
-    <title lang="ca">Ritmes a l'estudi</title>
-    <sub-title lang="ca">ROSA SÁNCHEZ</sub-title>
-    <desc lang="ca">Nascuda a Costa Rica, la cantant s'ha passat anys viatjant i descobrint Llatinoamèrica amb la guitarra a l'esquena. Finalment, es va instal·lar i va viure uns anys al sud de Mèxic, on es va capbussar de ple en l'extensa tradició musical d'aquest país i, especialment, dins un gènere en concret, propi de la zona de Veracruz: el son jarocho. Per configurar el seu repertori, Rosa Sánchez s'inspira en aquest gènere, però també en la cançó d'autor i en la cançó sentimental tan pròpia de tot aquest continent.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">15</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261231130148 +0100" stop="20261231140000 +0100" channel="tv3uhd">
+    <title lang="ca">Sorteig Grossa de Cap D'Any</title>
+    <sub-title lang="ca">Sorteig de La Grossa</sub-title>
+    <desc lang="ca">La Grossa de Cap d'Any de Loteries de Catalunya pot caure en qualsevol lloc. I és que la sort t'està buscant: Nerea Sanfe i Andrés Fajngold s'encarregaran que els premis del sorteig arribin a tot arreu</desc>
+    <length units="seconds">3492</length>
+    <episode-num system="onscreen">16</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">VARIETATS</category>
     <rating>
-      <value>PÚBLIC ADULT</value>
+      <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
+    <subtitles type="teletext"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/8/8/1767186070888.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261231040000 +0100" stop="20261231044834 +0100" channel="tvi">
-    <title lang="ca">Cava de Blues</title>
-    <sub-title lang="ca">- The Big Jamboree</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">2914</length>
-    <episode-num system="onscreen">21</episode-num>
+  <programme start="20261231120000 +0100" stop="20261231130148 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3708</length>
+    <episode-num system="onscreen">12106</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261231044834 +0100" stop="20261231054834 +0100" channel="tvi">
-    <title lang="ca">Ritmes a l'estudi</title>
-    <sub-title lang="ca">- ROSA SÁNCHEZ</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">15</episode-num>
+  <programme start="20261231130148 +0100" stop="20261231135958 +0100" channel="tvi">
+    <title lang="ca">Sorteig Grossa de Cap D'Any</title>
+    <sub-title lang="ca">Sorteig de La Grossa</sub-title>
+    <desc lang="ca">La Grossa de Cap d'Any de Loteries de Catalunya pot caure en qualsevol lloc. I és que la sort t'està buscant: Nerea Sanfe i Andrés Fajngold s'encarregaran que els premis del sorteig arribin a tot arreu</desc>
+    <length units="seconds">3490</length>
+    <episode-num system="onscreen">16</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">VARIETATS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261231010000 +0100" stop="20261231060000 +0100" channel="324">
+  <programme start="20261231120000 +0100" stop="20261231140000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">12103</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12106</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12103</episode-num>
+  <programme start="20261231140000 +0100" stop="20261231143000 +0100" channel="324">
+    <title lang="ca">Telenotícies comarques</title>
+    <length units="seconds">1800</length>
+    <episode-num system="onscreen">7107</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261231035850 +0100" stop="20261231051910 +0100" channel="esport3">
-    <title lang="ca">Billar a 3 bandes</title>
-    <sub-title lang="ca">Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</sub-title>
-    <desc lang="ca">28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic. </desc>
-    <length units="seconds">4820</length>
-    <episode-num system="onscreen">8197</episode-num>
+  <programme start="20261231121848 +0100" stop="20261231130325 +0100" channel="esport3">
+    <title lang="ca">El paisatge favorit de Catalunya</title>
+    <sub-title lang="ca">Sitges, Sant Maurici i Girona</sub-title>
+    <desc lang="ca">Al programa d'avui veurem Sitges amb Anna Barrachina: Sitges no és només una de les ciutats més turístiques del país, sinó un indret on la calma i la disbauxa troben l'equilibri perfecte. Oriol Alamany ens mostrarà l'estany de Sant Maurici, un paisatge amb un gran valor biològic. Situat a l'alt Pirineu lleidatà, té una gran diversitat natural; espesses avetoses, imponents pics i rierols i cascades que recorren tot el parc. I veurem la Girona d'Eudald Carbonell: el Barri Vell de Girona amaga una història dura, excitant i de supervivència constant. Des dels romans fins als temps actuals, la ciutat s'ha anat fent a si mateixa mirant de mantenir la bellesa del passat, que ha quedat impresa en les seves pedres. Recorrerem la muralla, el barri jueu, les zones verdes i visitarem una obra única en el món, la catedral.</desc>
+    <length units="seconds">2677</length>
+    <episode-num system="onscreen">5</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+  </programme>
+  <programme start="20261231130325 +0100" stop="20261231142435 +0100" channel="esport3">
+    <title lang="ca">Futbol sala</title>
+    <sub-title lang="ca">Catgas Energia-Barça / Primera divisió / J15</sub-title>
+    <desc lang="ca">Derbi català de futbol sala a l'última jornada del Torneig d'Obertura de la Lliga Prime Futsal.</desc>
+    <length units="seconds">4870</length>
+    <episode-num system="onscreen">494</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/7/3/1797504286737.jpg"/>
-  </programme>
-  <programme start="20261231051910 +0100" stop="20261231062300 +0100" channel="esport3">
-    <title lang="ca">Zona zàping</title>
-    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
-    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
-    <length units="seconds">3830</length>
-    <episode-num system="onscreen">1099</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261231041011 +0100" stop="20261231043106 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">El Mim</sub-title>
-    <desc lang="ca">El Fred Heprèle, el pare de la Mylène, és mim i està a punt d'estrenar un espectacle a París, però el Chris, el seu suplent a l'obra, s'ho manega per quedar-se el paper que havia d'interpretar el Fred. L'Esfinx aprofita el disgust i la frustració del Fred per akumatitzar-lo i així aconseguir els Miraculus de Ladybug i Gat Noir. </desc>
-    <length units="seconds">1255</length>
-    <episode-num system="onscreen">14</episode-num>
+  <programme start="20261231113533 +0100" stop="20261231130559 +0100" channel="sx3">
+    <title lang="ca">La pel·lícula Pokémon: El poder de tots!</title>
+    <sub-title lang="ca">La pel·lícula Pokémon: El poder de tots!</sub-title>
+    <desc lang="ca">LA PEL·LÍCULA POKÉMON: EL PODER DE TOTS! 'Gekijouban Poketto monsutâ: Minna no Monogatari'Direcció: Tetsuo YajimaGuió: Eiji Umehara, Aya TakahaProducció: Wit Studio, OLM, NintendoAny: 2018Durada: 100País: JapóMúsica: Shinji MiyazakiFotografia: AnimacióQuan una sèrie d'amenaces posen en perill tota la població i els Pokémon de Ciutat Mestral, no n'hi haurà prou amb l'Ash i el Pikachu per salvar la situació! Podrà un grup de persones que tenen molt poc en comú lluitar juntes per evitar la destrucció?</desc>
+    <credits>
+      <director>Tetsuo Yajima</director>
+      <writer>Eiji Umehara</writer>
+      <writer>Aya Takaha</writer>
+    </credits>
+    <length units="seconds">5426</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+    <category lang="ca">PEL·LÍCULA DIBUIXOS ANIMATS</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/6/1797503832062.jpg"/>
   </programme>
-  <programme start="20261231043106 +0100" stop="20261231044258 +0100" channel="sx3">
-    <title lang="ca">L'abella Maia</title>
-    <sub-title lang="ca">El jutge</sub-title>
-    <desc lang="ca">Després d'inspeccionar el rusc i de descobrir que l'abella Maia, en contra de totes les normes, viu a l'exterior, el Jutge Cera decideix fer-la fora, convençut que el seu estil de vida és una amenaça per a totes les altres abelles. Un atac de les vespes deixarà clar que la Maia i els seus amics juguen un paper molt important a la comunitat.</desc>
-    <length units="seconds">712</length>
-    <episode-num system="onscreen">1</episode-num>
+  <programme start="20261231130559 +0100" stop="20261231132949 +0100" channel="sx3">
+    <title lang="ca">El detectiu Conan</title>
+    <sub-title lang="ca">La sala d’interrogatoris 3</sub-title>
+    <desc lang="ca">La policia ha detingut una jove actriu que es diu Haruko Nagisa. Tot apunta que ha matat un director de cinema, però aviat comencen a aparèixer pistes que indiquen que algú li pot haver parat una trampa per inculpar-la. A més, sembla que la noia té una coartada sòlida, però en Conan i la inspectora Sato creuen que no diu la veritat i buscaran la manera d'acorralar-la i fer-la confessar.</desc>
+    <length units="seconds">1430</length>
+    <episode-num system="onscreen">1240</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -144,41 +154,34 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261231034456 +0100" stop="20261231050732 +0100" channel="c33">
-    <title lang="ca">Sopa de Cabra, tornar enrere</title>
-    <sub-title lang="ca">Sopa de Cabra, tornar enrere</sub-title>
-    <desc lang="ca">'Sopa de Cabra, tornar enrere' (2025) és una producció de 3Cat amb la col·laboració de La Manchester.Durant quatre dècades, Sopa de Cabra ha estat un dels grups de rock més exitosos i aclamats de Catalunya. Aquest documental relata la convivència dins el grup al llarg de tota la seva trajectòria de la mà dels seus quatre integrants vius que expliquen sense filtres com ha estat el camí compartit. Un recorregut que va començar en una casa ocupada de Girona i que els ha portat a convertir-se en protagonistes de la història musical del país. Com han aconseguit resistir com a banda després de tants anys? Fitxa tècnica: Direcció: Jordi Call Guió: Marc Serena i Jordi CallRealització i direcció de fotografia: Marc González Producció executiva 3Cat: David Bassa Cabanas, Silvia Pairó Vila Producció executiva La Manchester: Guillem Cabra Direcció de producció La Manchester: Alba Grifell Coordinació de continguts 3Cat: Montse Armengou Martín Producció delegada 3Cat: Joan Carles VillacrecesResponsable d'imatge 3Cat: Xavier Garcia Balañà © 2025 Una producció de 3Cat amb la col·laboració de La Manchester</desc>
-    <credits>
-      <director>Jordi Call</director>
-      <writer>Marc Serena</writer>
-      <writer>Jordi CallRealització</writer>
-      <writer>direcció de fotografia: Marc González</writer>
-    </credits>
-    <length units="seconds">4956</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">DOCUMENTAL</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/8/1/1779347119418.jpg"/>
-  </programme>
-  <programme start="20261231050732 +0100" stop="20261231055400 +0100" channel="c33">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">El flotador</sub-title>
-    <desc lang="ca">El flotador és d'aquells objectes que podem fer servir en totes les etapes: quan aprens a nedar, quan t'han de salvar si et ve una rampa al mig de la piscina, quan ets gran (o no has après mai a nedar)... El flotador ens salva la vida, sempre. Per això li dediquem aquest capítol. Ens visita en Dídac Costa, un expert en patí català que ha fet la volta al món, i que ara se'n va a fer una ruta per la Patagònia xilena. Sortim a passejar amb la Gin per la guerra del Porc, el 1859.</desc>
-    <length units="seconds">2788</length>
-    <episode-num system="onscreen">86</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
+  <programme start="20261231121715 +0100" stop="20261231125400 +0100" channel="c33">
+    <title lang="ca">Il·luminats</title>
+    <sub-title lang="ca">Carlota Gurt busca un lloc on escriure</sub-title>
+    <desc lang="ca">L'escriptora Carlota Gurt busca un lloc on escriure. Vol fer les paus amb el món o amb ella mateixa? Vestida com un personatge escapat d'una novel·la victoriana, intenta escriure als ferrocarrils, en un hotel solitari i en una pesquera del llac de Banyoles.</desc>
+    <length units="seconds">2205</length>
+    <episode-num system="onscreen">13</episode-num>
     <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/4/0/1509449983004.jpg"/>
+  </programme>
+  <programme start="20261231125400 +0100" stop="20261231132247 +0100" channel="c33">
+    <title lang="ca">Animals arquitectes</title>
+    <sub-title lang="ca">Beth Galí</sub-title>
+    <desc lang="ca">La Beth Galí és arquitecta, paisatgista, dissenyadora, música. Una dona polifacètica i avançada al seu temps que va transformar l'urbanisme de la Barcelona preolímpica i ha dissenyat espais públics per tot Europa, però que sovint ha quedat a l'ombra de la seva parella, l'Oriol Bohigas. Descobrim el seu caràcter, el seu posicionament i el seu pis, al bell mig de la plaça Reial, i amb ella parlem del passat i el present de Barcelona.</desc>
+    <length units="seconds">1727</length>
+    <episode-num system="onscreen">15</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/6/1698653096861.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
