@@ -3,127 +3,122 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261230233003 +0100" stop="20261231004707 +0100" channel="tv3uhd">
-    <title lang="ca">Joc de cartes</title>
-    <sub-title lang="ca">- El millor restaurant d'especialitat de Tarragona</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">4624</length>
-    <episode-num system="onscreen">167</episode-num>
-    <subtitles type="teletext"/>
-  </programme>
-  <programme start="20261231004707 +0100" stop="20261231013810 +0100" channel="tv3uhd">
-    <title lang="ca">La Renaixença</title>
-    <sub-title lang="ca">Millors moments - setmana 9</sub-title>
-    <desc lang="ca">Aquesta setmana parlem del marcador fluorescent, que no 'del fosfu'. De la pala de pàdel, que no 'de la raqueta'. De la impremta, que no 'de la màquina d'impressionar'. I de i bossa d'escombraries, que no 'de la bossa de basura'. També rebem la visita d'en Toni Cruanyes, en Damià Bonsfills, en Pep Sala i en Xavier Estrada, és a dir, de periodistes, pilots, músics i àrbitres de futbol. De debò que ens mereixem un monument.</desc>
-    <length units="seconds">3063</length>
-    <episode-num system="onscreen">263</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20261231040000 +0100" stop="20261231044834 +0100" channel="tv3uhd">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">The Big Jamboree</sub-title>
+    <desc lang="ca">Cava de Blues és un espai dedicat a les noves creacions de 14 grups del país que es dediquen a aquest gènere musical.En aquesta edició, els grups que hi trobareu són: -A contrablues-Blas Picón &amp; The Junk Espress-Bullfrog Electric Blues Experience-Dusa'ns Flying Blues Band-Dani Baraldés &amp; The XX Band-Emili Baleriola Blues Quartet-Dani Nel·lo &amp; Mario Cobo-Ivan Kovacevic 5 Spots-JG Acoustic Gang-John Big Stone &amp; The Blues Workers-Legacaster! The Hillbilly Trio-Martini Surfers-Susan Santos &amp; The Papa's Red Band-The Paparellos</desc>
+    <length units="seconds">2914</length>
+    <episode-num system="onscreen">21</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">JAZZ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/0/2/1754910826220.jpg"/>
+  </programme>
+  <programme start="20261231044834 +0100" stop="20261231054834 +0100" channel="tv3uhd">
+    <title lang="ca">Ritmes a l'estudi</title>
+    <sub-title lang="ca">ROSA SÁNCHEZ</sub-title>
+    <desc lang="ca">Nascuda a Costa Rica, la cantant s'ha passat anys viatjant i descobrint Llatinoamèrica amb la guitarra a l'esquena. Finalment, es va instal·lar i va viure uns anys al sud de Mèxic, on es va capbussar de ple en l'extensa tradició musical d'aquest país i, especialment, dins un gènere en concret, propi de la zona de Veracruz: el son jarocho. Per configurar el seu repertori, Rosa Sánchez s'inspira en aquest gènere, però també en la cançó d'autor i en la cançó sentimental tan pròpia de tot aquest continent.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">15</episode-num>
+    <category lang="ca">MUSICALS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>PÚBLIC ADULT</value>
+    </rating>
+    <previously-shown/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261230233805 +0100" stop="20261231001842 +0100" channel="tvi">
-    <title lang="ca">Cuina com puguis</title>
-    <sub-title lang="ca">Joel Díaz vs. Andreu Juanola</sub-title>
-    <desc lang="ca">Dos dels comunicadors més catxondos de Catalunya, Joel Díaz i Andreu Juanola, es citen al programa per demostrar qui dels dos cuina millor i qui dels dos fa menys merder a la cuina.El vencedor d'aquest duel es classifica per a la primera semifinal de 'Cuina com puguis'.</desc>
-    <length units="seconds">2437</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">CONCURS</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
+  <programme start="20261231040000 +0100" stop="20261231044834 +0100" channel="tvi">
+    <title lang="ca">Cava de Blues</title>
+    <sub-title lang="ca">- The Big Jamboree</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">2914</length>
+    <episode-num system="onscreen">21</episode-num>
   </programme>
-  <programme start="20261231001842 +0100" stop="20261231004450 +0100" channel="tvi">
-    <title lang="ca">Entre quatre parets</title>
-    <sub-title lang="ca">Patricia Bargalló</sub-title>
-    <desc lang="ca">Activisme, okupació i habitatge cooperatiu. La Patrícia Bargalló fa molts anys que viu a un edifici autogestionat del barri de Vallcarca i aviat es mudarà a una nova cooperativa en cessió d'ús. Al llarg de la seva vida ha compaginat la seva feina com a actriu amb els moviments socials que lluiten per nous models d'habitatge i de convivència.</desc>
-    <length units="seconds">1568</length>
-    <episode-num system="onscreen">10</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">Docu-Entreteniment</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
+  <programme start="20261231044834 +0100" stop="20261231054834 +0100" channel="tvi">
+    <title lang="ca">Ritmes a l'estudi</title>
+    <sub-title lang="ca">- ROSA SÁNCHEZ</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">15</episode-num>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261230230000 +0100" stop="20261231003000 +0100" channel="324">
+  <programme start="20261231010000 +0100" stop="20261231060000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5400</length>
-    <episode-num system="onscreen">12102</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">1800</length>
+    <length units="seconds">18000</length>
     <episode-num system="onscreen">12103</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <channel id="esport3">
-    <display-name>ESPORT3</display-name>
-  </channel>
-  <programme start="20261230230017 +0100" stop="20261231002423 +0100" channel="esport3">
-    <title lang="ca">Tot Costa</title>
-    <sub-title lang="ca">Tres dies pel derbi</sub-title>
-    <desc lang="ca">Quan falten tres dies pel derbi, l'analitzem amb Carlos Kameni. En fem tertúlia amb Anaïs Martí, Ferran Correas i Bernat Soler. A més, entrevistem Carles Martínez, entrenador català del Bayern Leverkusen, actual líder de la Bundeslliga.</desc>
-    <length units="seconds">5046</length>
-    <episode-num system="onscreen">1057</episode-num>
-    <category lang="ca">ESPORTS</category>
+  <programme start="20261231060000 +0100" stop="20261231070000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12103</episode-num>
+    <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/0/4/1706209193140.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261231002423 +0100" stop="20261231004338 +0100" channel="esport3">
-    <title lang="ca">3CatInfo Esports</title>
-    <desc lang="ca">Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.</desc>
-    <length units="seconds">1155</length>
-    <episode-num system="onscreen">5611</episode-num>
+  <channel id="esport3">
+    <display-name>ESPORT3</display-name>
+  </channel>
+  <programme start="20261231035850 +0100" stop="20261231051910 +0100" channel="esport3">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Trofeu Internacional Ciutat de Barcelona 2026 / Billar a 3 bandes / 3a final</sub-title>
+    <desc lang="ca">28a edició del campionat que organitza el Club Billar Barcelona, una de les competicions de carambola més prestigioses del calendari internacional. El torneig reuneix a jugadors d'elit nacionals i mundials (primeres figures del rànquing de la UMB i CEB) en una prova d'alt nivell tècnic. </desc>
+    <length units="seconds">4820</length>
+    <episode-num system="onscreen">8197</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/9/7/1758888682179.jpg"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/3/1797504286737.jpg"/>
+  </programme>
+  <programme start="20261231051910 +0100" stop="20261231062300 +0100" channel="esport3">
+    <title lang="ca">Zona zàping</title>
+    <sub-title lang="ca">Resum de l'any 2026 (1ª part)</sub-title>
+    <desc lang="ca">En aquest capítol especial del Zona Zàping comencem el repàs del millor de l'any. Un resum amb una selecció de les imatges més divertides, sorprenents i memorables que ens ha deixat el 2026.</desc>
+    <length units="seconds">3830</length>
+    <episode-num system="onscreen">1099</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/7/1763564970974.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261230234551 +0100" stop="20261231000600 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">El misteri de la praderia</sub-title>
-    <desc lang="ca">El Martin i el Chris veuen que, en un arbust espinós, algú ha clavat a les punxes tot de llagostes i escarabats, i llavors decideixen emprendre una aventura per resoldre aquest nou misteri de la natura: quin és l'animal que té aquest hàbit tan estrany i per què ho fa? El que descobreixen és que es tracta d'un curiós ocell, el botxí, un rapinyaire que no utilitza les urpes com els altres, sinó el bec, i que té el costum de guardar-se reserves de menjar.</desc>
-    <length units="seconds">1209</length>
-    <episode-num system="onscreen">80</episode-num>
+  <programme start="20261231041011 +0100" stop="20261231043106 +0100" channel="sx3">
+    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
+    <sub-title lang="ca">El Mim</sub-title>
+    <desc lang="ca">El Fred Heprèle, el pare de la Mylène, és mim i està a punt d'estrenar un espectacle a París, però el Chris, el seu suplent a l'obra, s'ho manega per quedar-se el paper que havia d'interpretar el Fred. L'Esfinx aprofita el disgust i la frustració del Fred per akumatitzar-lo i així aconseguir els Miraculus de Ladybug i Gat Noir. </desc>
+    <length units="seconds">1255</length>
+    <episode-num system="onscreen">14</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -132,12 +127,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20261231000600 +0100" stop="20261231002609 +0100" channel="sx3">
-    <title lang="ca">Els germans Kratt</title>
-    <sub-title lang="ca">Objectiu, camaleó</sub-title>
-    <desc lang="ca">L'equip dels germans Kratt és a Madagascar. L'Aviva està treballant en un anell-xip dissenyat per evitar alguns problemes de funcionament en els Vestits de Poder Animal, però un misteriós animal l'hi roba. El Martin i el Chris surten a buscar-lo amb l'ajuda dels extraordinaris poders del camaleó, dels quals n'aprendran moltes coses. </desc>
-    <length units="seconds">1209</length>
-    <episode-num system="onscreen">81</episode-num>
+  <programme start="20261231043106 +0100" stop="20261231044258 +0100" channel="sx3">
+    <title lang="ca">L'abella Maia</title>
+    <sub-title lang="ca">El jutge</sub-title>
+    <desc lang="ca">Després d'inspeccionar el rusc i de descobrir que l'abella Maia, en contra de totes les normes, viu a l'exterior, el Jutge Cera decideix fer-la fora, convençut que el seu estil de vida és una amenaça per a totes les altres abelles. Un atac de les vespes deixarà clar que la Maia i els seus amics juguen un paper molt important a la comunitat.</desc>
+    <length units="seconds">712</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -149,7 +144,7 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261230225843 +0100" stop="20261231002131 +0100" channel="c33">
+  <programme start="20261231034456 +0100" stop="20261231050732 +0100" channel="c33">
     <title lang="ca">Sopa de Cabra, tornar enrere</title>
     <sub-title lang="ca">Sopa de Cabra, tornar enrere</sub-title>
     <desc lang="ca">'Sopa de Cabra, tornar enrere' (2025) és una producció de 3Cat amb la col·laboració de La Manchester.Durant quatre dècades, Sopa de Cabra ha estat un dels grups de rock més exitosos i aclamats de Catalunya. Aquest documental relata la convivència dins el grup al llarg de tota la seva trajectòria de la mà dels seus quatre integrants vius que expliquen sense filtres com ha estat el camí compartit. Un recorregut que va començar en una casa ocupada de Girona i que els ha portat a convertir-se en protagonistes de la història musical del país. Com han aconseguit resistir com a banda després de tants anys? Fitxa tècnica: Direcció: Jordi Call Guió: Marc Serena i Jordi CallRealització i direcció de fotografia: Marc González Producció executiva 3Cat: David Bassa Cabanas, Silvia Pairó Vila Producció executiva La Manchester: Guillem Cabra Direcció de producció La Manchester: Alba Grifell Coordinació de continguts 3Cat: Montse Armengou Martín Producció delegada 3Cat: Joan Carles VillacrecesResponsable d'imatge 3Cat: Xavier Garcia Balañà © 2025 Una producció de 3Cat amb la col·laboració de La Manchester</desc>
@@ -159,7 +154,7 @@
       <writer>Jordi CallRealització</writer>
       <writer>direcció de fotografia: Marc González</writer>
     </credits>
-    <length units="seconds">4968</length>
+    <length units="seconds">4956</length>
     <episode-num system="onscreen">1</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">DOCUMENTAL</category>
@@ -170,20 +165,20 @@
     <previously-shown/>
     <icon src="https://img.3cat.cat/multimedia/jpg/8/1/1779347119418.jpg"/>
   </programme>
-  <programme start="20261231002131 +0100" stop="20261231013017 +0100" channel="c33">
-    <title lang="ca">Sopa de Cabra</title>
-    <sub-title lang="ca">30 anys del Ben Endins al Palau Sant Jordi</sub-title>
-    <desc lang="ca">Concert de final de gira de la celebració dels 30 anys del disc Ben Endins de Sopa de Cabra. Celebrat el 26 de novembre de 2022 a un Palau Sant Jordi ple a vessar, és la culminació de 2 anys que dura que ha passat pels grans festivals i escenaris dels Països Catalans.Al mític grup gironí l'acompanyen a l'escenari artistes que ja han col·laborat en les versions corals dels clàssics 'El boig de la ciutat', 'Si et quedes amb mi' i 'Mai trobaràs' gravades al llarg d'aquesta celebració d'aniversari, com Alfred García, Buhos, Ginestà, Joan Dausà, Judit Neddermann, Ramon Mirabet, Suu i The Tyets. Però també d'altres amics i amigues que no s'han volgut perdre l'ocasió, com David Carabén, Els Amics de les Arts, Els Catarres, Intana i Xarim Aresté.El 10 de maig de 2021 Sopa de Cabra va començar la celebració dels 30 anys del Ben endins, el disc de pop rock en català més venut de la història. </desc>
-    <length units="seconds">4126</length>
-    <episode-num system="onscreen">5</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">POP-ROCK</category>
+  <programme start="20261231050732 +0100" stop="20261231055400 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">El flotador</sub-title>
+    <desc lang="ca">El flotador és d'aquells objectes que podem fer servir en totes les etapes: quan aprens a nedar, quan t'han de salvar si et ve una rampa al mig de la piscina, quan ets gran (o no has après mai a nedar)... El flotador ens salva la vida, sempre. Per això li dediquem aquest capítol. Ens visita en Dídac Costa, un expert en patí català que ha fet la volta al món, i que ara se'n va a fer una ruta per la Patagònia xilena. Sortim a passejar amb la Gin per la guerra del Porc, el 1859.</desc>
+    <length units="seconds">2788</length>
+    <episode-num system="onscreen">86</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/2/1778950226029.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/3/3/1756148014833.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
