@@ -3,56 +3,53 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20261231120000 +0100" stop="20261231130148 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3708</length>
-    <episode-num system="onscreen">12106</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20261231130148 +0100" stop="20261231140000 +0100" channel="tv3uhd">
-    <title lang="ca">Sorteig Grossa de Cap D'Any</title>
-    <sub-title lang="ca">Sorteig de La Grossa</sub-title>
-    <desc lang="ca">La Grossa de Cap d'Any de Loteries de Catalunya pot caure en qualsevol lloc. I és que la sort t'està buscant: Nerea Sanfe i Andrés Fajngold s'encarregaran que els premis del sorteig arribin a tot arreu</desc>
-    <length units="seconds">3492</length>
-    <episode-num system="onscreen">16</episode-num>
+  <programme start="20261231190608 +0100" stop="20261231195528 +0100" channel="tv3uhd">
+    <title lang="ca">Està passant</title>
+    <desc lang="ca">Acomiadem l'any amb un programa molt especial que recull dels moments més destacats del 2026.</desc>
+    <length units="seconds">2960</length>
+    <episode-num system="onscreen">1883</episode-num>
     <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">VARIETATS</category>
+    <category lang="ca">GAGS. HUMOR</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/8/8/1767186070888.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"/>
+  </programme>
+  <programme start="20261231195528 +0100" stop="20261231210000 +0100" channel="tv3uhd">
+    <title lang="ca">Atrapa'm si pots</title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="seconds">3872</length>
+    <episode-num system="onscreen">1042</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">CONCURS</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20261231120000 +0100" stop="20261231130148 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3708</length>
-    <episode-num system="onscreen">12106</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20261231190608 +0100" stop="20261231195528 +0100" channel="tvi">
+    <title lang="ca">Està passant</title>
+    <desc lang="ca">Acomiadem l'any amb un programa molt especial que recull dels moments més destacats del 2026.</desc>
+    <length units="seconds">2960</length>
+    <episode-num system="onscreen">1883</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">GAGS. HUMOR</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/png/3/8/1705511272683.png"/>
   </programme>
-  <programme start="20261231130148 +0100" stop="20261231135958 +0100" channel="tvi">
-    <title lang="ca">Sorteig Grossa de Cap D'Any</title>
-    <sub-title lang="ca">Sorteig de La Grossa</sub-title>
-    <desc lang="ca">La Grossa de Cap d'Any de Loteries de Catalunya pot caure en qualsevol lloc. I és que la sort t'està buscant: Nerea Sanfe i Andrés Fajngold s'encarregaran que els premis del sorteig arribin a tot arreu</desc>
-    <length units="seconds">3490</length>
-    <episode-num system="onscreen">16</episode-num>
+  <programme start="20261231195528 +0100" stop="20261231210000 +0100" channel="tvi">
+    <title lang="ca">Atrapa'm si pots</title>
+    <desc lang="ca">'Atrapa'm si pots' és un 'quiz show' clàssic, de preguntes i respostes, presentat per Llucià Ferrer, en què sis concursants competeixen per arribar a la fase final i guanyar el pot. 'Atrapa'm si pots' és entreteniment pur i on gairebé és més important passar-s'ho bé que els diners. És un concurs en què pesa més la intuïció que no els coneixements acadèmics, més l'estratègia en el joc que no la sort.</desc>
+    <length units="seconds">3872</length>
+    <episode-num system="onscreen">1042</episode-num>
     <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">VARIETATS</category>
+    <category lang="ca">CONCURS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
@@ -60,11 +57,24 @@
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20261231120000 +0100" stop="20261231140000 +0100" channel="324">
+  <programme start="20261231183000 +0100" stop="20261231200000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12106</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12109</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+  </programme>
+  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="324">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">3600</length>
+    <episode-num system="onscreen">12110</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -72,53 +82,41 @@
     </rating>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20261231140000 +0100" stop="20261231143000 +0100" channel="324">
-    <title lang="ca">Telenotícies comarques</title>
-    <length units="seconds">1800</length>
-    <episode-num system="onscreen">7107</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/5/2/1758026313525.jpg"/>
-  </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20261231121848 +0100" stop="20261231130325 +0100" channel="esport3">
-    <title lang="ca">El paisatge favorit de Catalunya</title>
-    <sub-title lang="ca">Sitges, Sant Maurici i Girona</sub-title>
-    <desc lang="ca">Al programa d'avui veurem Sitges amb Anna Barrachina: Sitges no és només una de les ciutats més turístiques del país, sinó un indret on la calma i la disbauxa troben l'equilibri perfecte. Oriol Alamany ens mostrarà l'estany de Sant Maurici, un paisatge amb un gran valor biològic. Situat a l'alt Pirineu lleidatà, té una gran diversitat natural; espesses avetoses, imponents pics i rierols i cascades que recorren tot el parc. I veurem la Girona d'Eudald Carbonell: el Barri Vell de Girona amaga una història dura, excitant i de supervivència constant. Des dels romans fins als temps actuals, la ciutat s'ha anat fent a si mateixa mirant de mantenir la bellesa del passat, que ha quedat impresa en les seves pedres. Recorrerem la muralla, el barri jueu, les zones verdes i visitarem una obra única en el món, la catedral.</desc>
-    <length units="seconds">2677</length>
-    <episode-num system="onscreen">5</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-  </programme>
-  <programme start="20261231130325 +0100" stop="20261231142435 +0100" channel="esport3">
-    <title lang="ca">Futbol sala</title>
-    <sub-title lang="ca">Catgas Energia-Barça / Primera divisió / J15</sub-title>
-    <desc lang="ca">Derbi català de futbol sala a l'última jornada del Torneig d'Obertura de la Lliga Prime Futsal.</desc>
-    <length units="seconds">4870</length>
-    <episode-num system="onscreen">494</episode-num>
+  <programme start="20261231184827 +0100" stop="20261231201817 +0100" channel="esport3">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Dani Sánchez - Dong-eun Lim / PBA Tour</sub-title>
+    <desc lang="ca">El català Dani Sánchez disputa una de les partides destacades del circuit professional de billar a tres bandes contra el sud-coreà Dong-eun Lim.</desc>
+    <length units="seconds">5390</length>
+    <episode-num system="onscreen">8199</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/5/1699004339351.jpg"/>
+    <subtitles type="teletext"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/5/1797505607759.jpg"/>
+  </programme>
+  <programme start="20261231201817 +0100" stop="20261231203053 +0100" channel="esport3">
+    <title lang="ca">Temps de neu</title>
+    <sub-title lang="ca">L'última baixada de l'any</sub-title>
+    <desc lang="ca">Acomiadem el 2026 amb els esquís posats! L'Eloi Cordomí ens descobreix l'enemic invisible de la neu i ens avança què ens poden portar els primers dies del nou any. La Núria Pau ens proposa nous exercicis d'escalfament, mentre que en Ferriol Llibre i la Mireia Massagué ens mostren, en dues peces, com millorar els viratges. En Gerard Sol ens explica per què un bon mitjó pot marcar la diferència a pistes. Viatgem fins a l'Alpe d'Huez, als Alps francesos, per descobrir els 16 quilòmetres de la mítica pista de Sarenne. I acomiadem l'any amb una felicitació de tot l'equip de Temps de Neu.</desc>
+    <length units="seconds">756</length>
+    <episode-num system="onscreen">553</episode-num>
+    <category lang="ca">ESPORTS</category>
+    <category lang="ca">MAGAZINE</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/4/6/1701341704864.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20261231113533 +0100" stop="20261231130559 +0100" channel="sx3">
+  <programme start="20261231192930 +0100" stop="20261231210000 +0100" channel="sx3">
     <title lang="ca">La pel·lícula Pokémon: El poder de tots!</title>
     <sub-title lang="ca">La pel·lícula Pokémon: El poder de tots!</sub-title>
     <desc lang="ca">LA PEL·LÍCULA POKÉMON: EL PODER DE TOTS! 'Gekijouban Poketto monsutâ: Minna no Monogatari'Direcció: Tetsuo YajimaGuió: Eiji Umehara, Aya TakahaProducció: Wit Studio, OLM, NintendoAny: 2018Durada: 100País: JapóMúsica: Shinji MiyazakiFotografia: AnimacióQuan una sèrie d'amenaces posen en perill tota la població i els Pokémon de Ciutat Mestral, no n'hi haurà prou amb l'Ash i el Pikachu per salvar la situació! Podrà un grup de persones que tenen molt poc en comú lluitar juntes per evitar la destrucció?</desc>
@@ -127,7 +125,7 @@
       <writer>Eiji Umehara</writer>
       <writer>Aya Takaha</writer>
     </credits>
-    <length units="seconds">5426</length>
+    <length units="seconds">5430</length>
     <episode-num system="onscreen">1</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">PEL·LÍCULA DIBUIXOS ANIMATS</category>
@@ -135,14 +133,15 @@
       <value>INFANTIL</value>
     </rating>
     <subtitles type="teletext"/>
+    <previously-shown/>
     <icon src="https://img.3cat.cat/multimedia/jpg/2/6/1797503832062.jpg"/>
   </programme>
-  <programme start="20261231130559 +0100" stop="20261231132949 +0100" channel="sx3">
-    <title lang="ca">El detectiu Conan</title>
-    <sub-title lang="ca">La sala d’interrogatoris 3</sub-title>
-    <desc lang="ca">La policia ha detingut una jove actriu que es diu Haruko Nagisa. Tot apunta que ha matat un director de cinema, però aviat comencen a aparèixer pistes que indiquen que algú li pot haver parat una trampa per inculpar-la. A més, sembla que la noia té una coartada sòlida, però en Conan i la inspectora Sato creuen que no diu la veritat i buscaran la manera d'acorralar-la i fer-la confessar.</desc>
-    <length units="seconds">1430</length>
-    <episode-num system="onscreen">1240</episode-num>
+  <programme start="20261231210000 +0100" stop="20261231212247 +0100" channel="sx3">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">L'orgull dels homes! En Ruffy cara a cara contra en Fujitora!</sub-title>
+    <desc lang="ca">En Law i en Sengoku comparteixen records sobre en Corazón i sobre el secret del nom d'en Trafalgar Law. Mentrestant, en Fujitora aprofita la destrucció que s'ha format durant la batalla contra en Doflamingo per atacar en Ruffy!</desc>
+    <length units="seconds">1367</length>
+    <episode-num system="onscreen">740</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -154,26 +153,12 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20261231121715 +0100" stop="20261231125400 +0100" channel="c33">
-    <title lang="ca">Il·luminats</title>
-    <sub-title lang="ca">Carlota Gurt busca un lloc on escriure</sub-title>
-    <desc lang="ca">L'escriptora Carlota Gurt busca un lloc on escriure. Vol fer les paus amb el món o amb ella mateixa? Vestida com un personatge escapat d'una novel·la victoriana, intenta escriure als ferrocarrils, en un hotel solitari i en una pesquera del llac de Banyoles.</desc>
-    <length units="seconds">2205</length>
-    <episode-num system="onscreen">13</episode-num>
-    <category lang="ca">ALTRES</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/4/0/1509449983004.jpg"/>
-  </programme>
-  <programme start="20261231125400 +0100" stop="20261231132247 +0100" channel="c33">
-    <title lang="ca">Animals arquitectes</title>
-    <sub-title lang="ca">Beth Galí</sub-title>
-    <desc lang="ca">La Beth Galí és arquitecta, paisatgista, dissenyadora, música. Una dona polifacètica i avançada al seu temps que va transformar l'urbanisme de la Barcelona preolímpica i ha dissenyat espais públics per tot Europa, però que sovint ha quedat a l'ombra de la seva parella, l'Oriol Bohigas. Descobrim el seu caràcter, el seu posicionament i el seu pis, al bell mig de la plaça Reial, i amb ella parlem del passat i el present de Barcelona.</desc>
-    <length units="seconds">1727</length>
-    <episode-num system="onscreen">15</episode-num>
+  <programme start="20261231193136 +0100" stop="20261231200019 +0100" channel="c33">
+    <title lang="ca">Tot torna</title>
+    <sub-title lang="ca">1988</sub-title>
+    <desc lang="ca">Repassem el 1988, l'any que se celebra el mil·lenari de Catalunya, Jordi Pujol s'enfronta a uns manifestants a Santa Coloma de Gramenet i els jugadors del Barça intenten fer fora Josep Lluís Núñez. Mentrestant, al 'Bona cuina', entre rimes d'en Pastallé, apareix, així tot d'una, Ferran Adrià, el cuiner.</desc>
+    <length units="seconds">1723</length>
+    <episode-num system="onscreen">4</episode-num>
     <category lang="ca">ENTRETENIMENT</category>
     <category lang="ca">ALTRES</category>
     <rating>
@@ -181,7 +166,20 @@
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/6/1698653096861.jpg"/>
+  </programme>
+  <programme start="20261231200019 +0100" stop="20261231202903 +0100" channel="c33">
+    <title lang="ca">Tot torna</title>
+    <sub-title lang="ca">1997</sub-title>
+    <desc lang="ca">Repassem el 1997, l'any que Pasqual Maragall abandona l'alcaldia de Barcelona i el Negre de Banyoles, el Museu Darder. Tanca El Molino, es casen els ducs de Palma i hi ha 'drama' a la inauguració del TNC.</desc>
+    <length units="seconds">1724</length>
+    <episode-num system="onscreen">9</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
