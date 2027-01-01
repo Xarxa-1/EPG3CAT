@@ -3,83 +3,121 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12112</episode-num>
+  <programme start="20270101143000 +0100" stop="20270101153245 +0100" channel="tv3uhd">
+    <title lang="ca">Telenotícies migdia</title>
+    <length units="seconds">3765</length>
+    <episode-num system="onscreen">7437</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
+  </programme>
+  <programme start="20270101153245 +0100" stop="20270101173450 +0100" channel="tv3uhd">
+    <title lang="ca">Pel·lícula</title>
+    <sub-title lang="ca">La jove i el mar</sub-title>
+    <desc lang="ca">LA JOVE I EL MAR 'Young woman and the sea'Direcció: Joachim RønningGuió: Jeff NathansonProducció: Jerry Bruckheimer Films, Paramount Pictures, Walt Disney PicturesAny: 2024Durada: 129País: Estats UnitsMúsica: Amelia WarnerFotografia: Óscar FauraIntèrprets: Daisy Ridley, Stephen Graham, Tilda Cobham-Hervey, Kim Bodnia, Jeanette Hain, Ethan Rouse, Doc Butler, Yordan Angelov, Sava Dragunchev, Robert Eades, Tessa Bonham Jones, Saskia Vinkhuyzen, Glenn Fleshler, Sian Clifford, Christopher Eccleston, Olive Elise Abercrombie, Lilly Aspell, Raphael J. Bishop, Alex Hassell, Alex Hassell, Alexander Karim, Alexander Karim, Sebastian Griegel, Hyoie O'Grady, Devina Vassileva'La noia i el mar' explica la història de Gertrude Ederle que, de nena, sobreviu a una greu malaltia i això ja marca el seu caràcter combatiu. En un món amb una forta discriminació envers el sexe femení, aconsegueix que la seva mare l'apunti en un club de natació femení, demostra aptituds excepcionals per aquest esport i acaba aconseguint una pila de rècords mundials. Però després de fer un paper mediocre als Jocs Olímpics de París del 1924, per culpa d'un entrenador molt masclista, sembla que se li tanquin les portes d'aquest món. Llavors, tot d'una, sorgeix un gran repte que la torna a engrescar: creuar nedant el Canal de la Mànega. Una fita que només havien assolit uns quants homes i cap dona.</desc>
+    <credits>
+      <director>Joachim Rønning</director>
+      <writer>Jeff Nathanson</writer>
+      <actor>Daisy Ridley</actor>
+      <actor>Stephen Graham</actor>
+      <actor>Tilda Cobham-Hervey</actor>
+      <actor>Kim Bodnia</actor>
+      <actor>Jeanette Hain</actor>
+      <actor>Ethan Rouse</actor>
+      <actor>Doc Butler</actor>
+      <actor>Yordan Angelov</actor>
+      <actor>Sava Dragunchev</actor>
+      <actor>Robert Eades</actor>
+      <actor>Tessa Bonham Jones</actor>
+      <actor>Saskia Vinkhuyzen</actor>
+      <actor>Glenn Fleshler</actor>
+      <actor>Sian Clifford</actor>
+      <actor>Christopher Eccleston</actor>
+      <actor>Olive Elise Abercrombie</actor>
+      <actor>Lilly Aspell</actor>
+      <actor>Raphael J. Bishop</actor>
+      <actor>Alex Hassell</actor>
+      <actor>Alex Hassell</actor>
+      <actor>Alexander Karim</actor>
+      <actor>Alexander Karim</actor>
+      <actor>Sebastian Griegel</actor>
+      <actor>Hyoie O'Grady</actor>
+      <actor>Devina Vassileva'La noia</actor>
+      <actor>el mar' explica la història de Gertrude Ederle que</actor>
+      <actor>de nena</actor>
+      <actor>sobreviu a una greu malaltia</actor>
+      <actor>això ja marca el seu caràcter combatiu. En un món amb una forta discriminació envers el sexe femení</actor>
+      <actor>aconsegueix que la seva mare l'apunti en un club de natació femení</actor>
+      <actor>demostra aptituds excepcionals per aquest esport</actor>
+      <actor>acaba aconseguint una pila de rècords mundials. Però després de fer un paper mediocre als Jocs Olímpics de París del 1924</actor>
+      <actor>per culpa d'un entrenador molt masclista</actor>
+      <actor>sembla que se li tanquin les portes d'aquest món. Llavors</actor>
+      <actor>tot d'una</actor>
+      <actor>sorgeix un gran repte que la torna a engrescar: creuar nedant el Canal de la Mànega. Una fita que només havien assolit uns quants homes</actor>
+      <actor>cap dona.</actor>
+    </credits>
+    <length units="seconds">7325</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <programme start="20270101070000 +0100" stop="20270101100000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12113</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/2/7/1766491533672.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12112</episode-num>
+  <programme start="20270101143000 +0100" stop="20270101153245 +0100" channel="tvi">
+    <title lang="ca">Telenotícies migdia</title>
+    <length units="seconds">3765</length>
+    <episode-num system="onscreen">7437</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
   </programme>
-  <programme start="20270101070000 +0100" stop="20270101100000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12113</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
-  </programme>
-  <channel id="324">
-    <display-name>324</display-name>
-  </channel>
-  <programme start="20270101060000 +0100" stop="20270101070000 +0100" channel="324">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12112</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20270101153056 +0100" stop="20270101160903 +0100" channel="tvi">
+    <title lang="ca">La Riera</title>
+    <sub-title lang="ca">La Mireia sabrà com és en realitat l'Oriol</sub-title>
+    <desc lang="ca">Mossèn Bernat està a punt de convertir-se en un dur adversari per a en Joan Flaquer. Per la seva banda, l'Estel, que sent una mena de compassió per la Lídia, podria cometre una imprudència perillosa. Avui és el dia clau per a en Carlos: la Maribel ha de convèncer l'Ernest. I la Mireia, que està embarassada, descobrirà el secret del seu marit.</desc>
+    <length units="seconds">2287</length>
+    <episode-num system="onscreen">201</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELENOVEL·LA</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20270101070000 +0100" stop="20270101100000 +0100" channel="324">
+  <channel id="324">
+    <display-name>324</display-name>
+  </channel>
+  <programme start="20270101143000 +0100" stop="20270101163000 +0100" channel="324">
+    <title lang="ca">Telenotícies migdia</title>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">7437</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/5/4/1758025766345.jpg"/>
+  </programme>
+  <programme start="20270101163000 +0100" stop="20270101170000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12113</episode-num>
+    <length units="seconds">1800</length>
+    <episode-num system="onscreen">12116</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -91,42 +129,45 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20270101060037 +0100" stop="20270101062943 +0100" channel="esport3">
-    <title lang="ca">Espòiler</title>
-    <desc lang="ca">'Espòiler' és un programa dedicat al món dels cotxes i del caravàning, un espai on hi té cabuda tot el que té a veure amb aquests vehicles a motor. Descobrim les novetats del sector, amb models que s'acaben d'estrenar, test drives, una secció d'electromobilitat i també les millors autocaravanes del moment.Mercè Rivas, Sergio Domínguez, Oriol Llardén i Telva Somoza són els encarregats de posar a prova els automòbils i transmetre les seves sensacions. Dani Blasco capitaneja la secció 'Contravolant', on us sorprèn amb històries extraordinàries i divertides. El programa també té un espai anomenat 'Al volant amb...', en què cada setmana un famós ajuda Carles Llinars, instructor del Circuit Escola del RACC, a explicar un consell de conducció.'Espòiler' és una producció de Televisió de Catalunya amb la col·laboració de Drive Media i la realització de HolyCars Studio.</desc>
-    <length units="seconds">1746</length>
-    <episode-num system="onscreen">67</episode-num>
-    <category lang="ca">ESPORTS</category>
-    <category lang="ca">REPORTATGES</category>
+  <programme start="20270101144519 +0100" stop="20270101155052 +0100" channel="esport3">
+    <title lang="ca">I l'Àliga vola: Sergi Mingote, K2</title>
+    <sub-title lang="ca">L'Àliga vola</sub-title>
+    <desc lang="ca">'I l'àliga vola' narra l'últim repte de Sergi Mingote, fer cim al K2, la segona muntanya més alta del món i una de les més mortíferes, i fer-ho a l'hivern, que és el que en aquell moment encara ningú havia aconseguit.Però el mateix temps el documental també narra totes les vivències que envolten les expedicions així com el dia a dia de la seva família mentre ell intentava aconseguir el seu repte. És doncs, un viatge intern i extern que vindrà acompanyat dels testimonis d'aquells que han format part de la vida del Sergi, acompanyant-lo en els seus reptes.</desc>
+    <length units="seconds">3933</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">DOCUMENTAL</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/0/1698433593401.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/4/2/1787664698524.jpg"/>
   </programme>
-  <programme start="20270101062943 +0100" stop="20270101073409 +0100" channel="esport3">
-    <title lang="ca">Trial</title>
-    <sub-title lang="ca">Trial Indoor de Pamplona / Campionat del Món FIM X-Trial 2026</sub-title>
-    <desc lang="ca">La segona prova del Campionat del Món es disputa al Navarra Arena de Pamplona. Toni Bou vol consolidar el liderat a la general.</desc>
-    <length units="seconds">3866</length>
-    <episode-num system="onscreen">8198</episode-num>
+  <programme start="20270101155052 +0100" stop="20270101165200 +0100" channel="esport3">
+    <title lang="ca">El mètode Fuentes</title>
+    <sub-title lang="ca">El mètode Fuentes</sub-title>
+    <desc lang="ca">Acrobàcies inimaginables, prioritat per la salut mental i inclusió del rol masculí. Andrea Fuentes ha revolucionat la natació artística i s'ha convertit en una entrenadora admirada a tot el món.Un equip del departament d'Esports de 3Cat ha acompanyat la selecció durant tota la temporada. El resultat és un exercici de transparència. Un retrat real de passió i compromís de grup.</desc>
+    <length units="seconds">3668</length>
+    <episode-num system="onscreen">1</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <category lang="ca">DOCUMENTAL</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/5/3/1798542103335.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/0/4/1756475060540.jpg "/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20270101062325 +0100" stop="20270101063433 +0100" channel="sx3">
-    <title lang="ca">L'abella Maia</title>
-    <sub-title lang="ca">Pilotadrama</sub-title>
-    <desc lang="ca">Els insectes del prat estan tips de veure's empaitats, empesos i atropellats per les boles de fems que fan rodolar els escarabats piloters. En Kurt i en Ben decideixen declarar-se en vaga per demostrar-los que la feina que fan és molt útil. Els insectes se sorprenen quan al cap de poc veuen que tot el prat està brut, i decideixen ocupar-se ells mateixos de la neteja del prat, però no serà tan fàcil com es pensen. </desc>
-    <length units="seconds">668</length>
-    <episode-num system="onscreen">123</episode-num>
+  <programme start="20270101143238 +0100" stop="20270101145526 +0100" channel="sx3">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">El ritual del sake! Es forma la gran flota del Barret de Palla!</sub-title>
+    <desc lang="ca">Amb els nous aliats que han aconseguit durant la batalla contra en Doflamingo, i sota l'atenta mirada de l'Armada, en Ruffy i la resta dels del Barret de Palla salpen cap a mar obert. Però, en Ruffy acceptarà el jurament de lleialtat que li ha fet la seva nova flota?</desc>
+    <length units="seconds">1368</length>
+    <episode-num system="onscreen">742</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -135,12 +176,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20270101063433 +0100" stop="20270101064550 +0100" channel="sx3">
-    <title lang="ca">L'abella Maia</title>
-    <sub-title lang="ca">El complot</sub-title>
-    <desc lang="ca">La Maia i en Willi descobreixen un diari al terra del rusc. Quan el llegeixen s'adonen que és d'en Beeswax i que planeja alguna cosa important relacionada amb la reina. La Maia està segura que es tracta d'un complot per destronar-la. Volen avisar la reina de seguida, però en Beeswax els deté i els tanca a la presó. La Maia està decidida, sigui com sigui, a advertir la reina d'aquest complot. </desc>
-    <length units="seconds">677</length>
-    <episode-num system="onscreen">124</episode-num>
+  <programme start="20270101145526 +0100" stop="20270101151502 +0100" channel="sx3">
+    <title lang="ca">One piece</title>
+    <sub-title lang="ca">Els rivals que s'enfronten entre si! Els monstres rabiosos del Nou Món!</sub-title>
+    <desc lang="ca">Dressrosa per fi ha aconseguit la pau. De camí a la presó d'Impel Down, en Doflamingo fa una declaració terrible a l'Armada. Ara comença una era nova i tempestuosa.</desc>
+    <length units="seconds">1176</length>
+    <episode-num system="onscreen">743</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -152,28 +193,22 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20270101060347 +0100" stop="20270101062849 +0100" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">QQC i ... . la geologia (2a part)</sub-title>
-    <desc lang="ca">Quèquicom' ha recorregut el territori amb ulls de geòleg. En aquest segon capítol de Geologia es veurem com les muntanyes, com la sardana, es fan i es desfan. Montserrat era un gran roc sedimentari als peus de la desembocadura d'un cabalós riu desaparegut. L'erosió la desfà i per això té aquesta forma singular. En canvi, Menorca està formada, en realitat, per dues menorques, una amb un subsòl a base de petxines i l'altra de silici. A més, visitem el congost més profund de Catalunya, Mont-rebei.</desc>
-    <length units="seconds">1502</length>
-    <episode-num system="onscreen">204</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
+  <programme start="20270101144630 +0100" stop="20270101153258 +0100" channel="c33">
+    <title lang="ca">La Renaixença</title>
+    <sub-title lang="ca">- L'esborrador</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">2788</length>
+    <episode-num system="onscreen">161</episode-num>
     <subtitles type="teletext"/>
-    <previously-shown/>
   </programme>
-  <programme start="20270101062849 +0100" stop="20270101065902 +0100" channel="c33">
-    <title lang="ca">Quèquicom</title>
-    <sub-title lang="ca">Aprenentatge i memòria</sub-title>
-    <desc lang="ca">Els bits d'intel·ligència, l'estimulació precoç de la memòria, l'ús de la música per aprendre matemàtiques... Hi ha diverses estratègies que serveixen per estudiar millor. Però n'hi ha una d'inesperada: fer esport. Ho demostra un estudi de la UAB.Què és el que fa que recordem algunes coses i altres no? Se sap que el cervell enregistra molt bé les coses lligades a les emocions, però hi ha més tècniques. La reportera Georgina Pujol va a una escola de Mataró per gravar un videoclip. Però el tema no és ni de Paulina Rubio ni de Shakira. És un hip hop de la taula del vuit. Visita també un parvulari que fa l'estimulació primerenca i a la UAB descobreix el BDNF, una proteïna que és un factor de creixement neuronal que es genera fent esport.Hi participen la pedagoga M. Del Pozo, directora del Col·legi Montserrat de Barcelona; David Costa, de l'Institut de Neurociències de la Universitat Autònoma de Barcelona (UAB), i Mara Dierssen, neurobiòloga del Centre de Regulació Genòmica de Barcelona.</desc>
-    <length units="seconds">1813</length>
-    <episode-num system="onscreen">205</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">MAGAZINE ESPECIALITZAT</category>
+  <programme start="20270101153258 +0100" stop="20270101155816 +0100" channel="c33">
+    <title lang="ca">Mr. Bean</title>
+    <sub-title lang="ca">Bon Nadal Mr. Bean</sub-title>
+    <desc lang="ca">Mr. Bean està molt il.lusionat amb el Nadal. Fa amistat amb una banda de música de l'Exèrcit de Salvació i torna a casa amb un arbre de Nadal que ha aconseguit trobar. El dia de Nadal el seu mitjó està ple de sorpreses, i la més gran de totes la guarda per a la seva xicota. Desgraciadament, aquest regal no és allò que ella s'espera i el deixa plantat. Malgrat això, les festes de Nadal de Mr. Bean acaben explosivament.</desc>
+    <length units="seconds">1518</length>
+    <episode-num system="onscreen">7</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
