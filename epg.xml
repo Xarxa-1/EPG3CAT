@@ -3,102 +3,112 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20270102015532 +0100" stop="20270102040000 +0100" channel="tv3uhd">
+  <programme start="20270102070000 +0100" stop="20270102100000 +0100" channel="tv3uhd">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7468</length>
-    <episode-num system="onscreen">12121</episode-num>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12122</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
+    <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20270102040000 +0100" stop="20270102045927 +0100" channel="tv3uhd">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">Javier Colina</sub-title>
-    <desc lang="ca">Autor de 'Lágrimas negras' i protagonista de 'Calle 54', del director Fernando Trueba.</desc>
-    <length units="seconds">3567</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">MUSICALS</category>
-    <category lang="ca">JAZZ</category>
+  <programme start="20270102100000 +0100" stop="20270102113040 +0100" channel="tv3uhd">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5440</length>
+    <episode-num system="onscreen">12123</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
+    <subtitles type="teletext"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20270102015532 +0100" stop="20270102040000 +0100" channel="tvi">
+  <programme start="20270102070000 +0100" stop="20270102100000 +0100" channel="tvi">
     <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">7468</length>
-    <episode-num system="onscreen">12121</episode-num>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12122</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20270102040000 +0100" stop="20270102045927 +0100" channel="tvi">
-    <title lang="ca">Jazz a l'estudi</title>
-    <sub-title lang="ca">- Javier Colina</sub-title>
-    <desc lang="ca">Sense Descripció</desc>
-    <length units="seconds">3567</length>
-    <episode-num system="onscreen">1</episode-num>
+  <programme start="20270102100000 +0100" stop="20270102113037 +0100" channel="tvi">
+    <title lang="ca">Notícies 3CatInfo</title>
+    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
+    <length units="seconds">5437</length>
+    <episode-num system="onscreen">12123</episode-num>
+    <category lang="ca">ACTUALITAT</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
+    <rating>
+      <value>TOTS ELS PÚBLICS</value>
+    </rating>
+    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20270102010000 +0100" stop="20270102060000 +0100" channel="324">
+  <programme start="20270102070000 +0100" stop="20270102100000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">18000</length>
-    <episode-num system="onscreen">12121</episode-num>
+    <length units="seconds">10800</length>
+    <episode-num system="onscreen">12122</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20270102060000 +0100" stop="20270102070000 +0100" channel="324">
+  <programme start="20270102100000 +0100" stop="20270102120000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">3600</length>
-    <episode-num system="onscreen">12121</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12123</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <previously-shown/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20270102001040 +0100" stop="20270102031122 +0100" channel="esport3">
-    <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
-    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
-    <length units="seconds">10842</length>
-    <episode-num system="onscreen">8192</episode-num>
+  <programme start="20270102092848 +0100" stop="20270102105852 +0100" channel="esport3">
+    <title lang="ca">Billar a 3 bandes</title>
+    <sub-title lang="ca">Dani Sánchez - Dong-eun Lim / PBA Tour</sub-title>
+    <desc lang="ca">El català Dani Sánchez disputa una de les partides destacades del circuit professional de billar a tres bandes contra el sud-coreà Dong-eun Lim.</desc>
+    <length units="seconds">5404</length>
+    <episode-num system="onscreen">8199</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
+    <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/2/7/1798545957272.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/9/5/1797505607759.jpg"/>
   </programme>
-  <programme start="20270102031122 +0100" stop="20270102045922 +0100" channel="esport3">
+  <programme start="20270102105852 +0100" stop="20270102135909 +0100" channel="esport3">
     <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final femenina</sub-title>
-    <desc lang="ca">Final femenina de les Premier Padel Finals que s'estan disputant al Palau Sant Jordi de Barcelona. </desc>
-    <length units="seconds">6480</length>
-    <episode-num system="onscreen">8191</episode-num>
+    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
+    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
+    <length units="seconds">10817</length>
+    <episode-num system="onscreen">8192</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
@@ -110,12 +120,12 @@
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20270102023840 +0100" stop="20270102025918 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Antibug</sub-title>
-    <desc lang="ca">Després d'haver salvat la Sabrina, que s'havia convertit en la Invisible, Ladybug tracta la Chloé de mentidera, una crítica que la filla de l'alcalde encaixa molt malament. L'Esfinx aprofita el disgust i la ràbia de la Chloé per akumatizar-la i convertir-la en l'Antibug. Ladybug s'haurà d'enfrontar a una adversària que té els mateixos poders que ella. Se'n sortirà?</desc>
-    <length units="seconds">1238</length>
-    <episode-num system="onscreen">25</episode-num>
+  <programme start="20270102093312 +0100" stop="20270102094346 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva un estruç</sub-title>
+    <desc lang="ca">Els Wingnut es pensen que el seu estruç va dins d'un remolc que està descontrolat.</desc>
+    <length units="seconds">634</length>
+    <episode-num system="onscreen">190</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -124,12 +134,12 @@
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20270102025918 +0100" stop="20270102031956 +0100" channel="sx3">
-    <title lang="ca">Prodigiosa: Les aventures de Ladybug i Gat Noir</title>
-    <sub-title lang="ca">Volpina</sub-title>
-    <desc lang="ca">La Lila és una alumna nova que desperta una gran admiració entre els seus companys pel seu trepidant ritme de vida. Tothom parla d'ella amb entusiasme, excepte la Marinette, que no veu amb bons ulls que la Lila vulgui lligar-se l'Adrien i a més a més vagi dient que és íntima amiga de Ladybug.</desc>
-    <length units="seconds">1238</length>
-    <episode-num system="onscreen">26</episode-num>
+  <programme start="20270102094346 +0100" stop="20270102095420 +0100" channel="sx3">
+    <title lang="ca">La Patrulla Peluda</title>
+    <sub-title lang="ca">La Patrulla salva en Potes Grosses</sub-title>
+    <desc lang="ca">Una criatura misteriosa amb les potes molt grosses s'ha endut una relíquia daurada. En Tracker i la resta de la Patrulla hauran de resoldre aquesta desaparició.</desc>
+    <length units="seconds">634</length>
+    <episode-num system="onscreen">191</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -141,72 +151,33 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20270102012519 +0100" stop="20270102032620 +0100" channel="c33">
-    <title lang="ca">Pel·lícula</title>
-    <sub-title lang="ca">Segrestat</sub-title>
-    <desc lang="ca">SEGRESTAT 'Rapito'Direcció: Marco BellocchioGuió: Marco Bellocchio, Susanna Nicchiarelli, Edoardo Albinati, Daniela CeselliProducció: Kavac Film, IBC Movie, Ad Vitam Production, Match Factory Productions, RaiAny: 2023Durada: 134País: ItàliaMúsica: Fabio Massimo CapogrossoFotografia: Francesco Di GiacomoIntèrprets: Filippo Timi, Fabrizio Gifuni, Barbara Ronchi, Paolo Pierobon, Fausto Russo Alesi, Enea Sala, Leonardo Maltese, Andrea Gherpelli, Samuele Teneggi, Corrado Invernizzi, Aurora Camatti, Paolo Calabresi, Bruno Cariello, Renato Sarti, Fabrizio Contri, Federica FracassiUn film de Marco Bellocchio, lliurement inspirat en l'assaig històric 'Il caso Mortara' (1996), del periodista i escriptor Daniele Scalise, que reconstrueix la història real d'Edgardo Mortara, un infant de sis anys que l'any 1858 va ser arrabassat als seus pares, Salomone Mortara i Marianna Padovani, membres de la comunitat jueva de Bolonya, pertanyent aleshores a l'Estat Pontifici.L'ordre provenia del papa Pius IX, a través del tribunal del Sant Ofici, sota el pretext que a l'edat de sis mesos, pretesament en perill de mort, havia estat batejat en secret per una mainadera catòlica.Edgardo va ser internat en un col·legi de catecúmens i van posar a la família la condició de convertir-se al cristianisme si volien que l'infant pogués tornar a casa.</desc>
-    <credits>
-      <director>Marco Bellocchio</director>
-      <writer>Marco Bellocchio</writer>
-      <writer>Susanna Nicchiarelli</writer>
-      <writer>Edoardo Albinati</writer>
-      <writer>Daniela Ceselli</writer>
-      <actor>Filippo Timi</actor>
-      <actor>Fabrizio Gifuni</actor>
-      <actor>Barbara Ronchi</actor>
-      <actor>Paolo Pierobon</actor>
-      <actor>Fausto Russo Alesi</actor>
-      <actor>Enea Sala</actor>
-      <actor>Leonardo Maltese</actor>
-      <actor>Andrea Gherpelli</actor>
-      <actor>Samuele Teneggi</actor>
-      <actor>Corrado Invernizzi</actor>
-      <actor>Aurora Camatti</actor>
-      <actor>Paolo Calabresi</actor>
-      <actor>Bruno Cariello</actor>
-      <actor>Renato Sarti</actor>
-      <actor>Fabrizio Contri</actor>
-      <actor>Federica FracassiUn film de Marco Bellocchio</actor>
-      <actor>lliurement inspirat en l'assaig històric 'Il caso Mortara' (1996)</actor>
-      <actor>del periodista</actor>
-      <actor>escriptor Daniele Scalise</actor>
-      <actor>que reconstrueix la història real d'Edgardo Mortara</actor>
-      <actor>un infant de sis anys que l'any 1858 va ser arrabassat als seus pares</actor>
-      <actor>Salomone Mortara</actor>
-      <actor>Marianna Padovani</actor>
-      <actor>membres de la comunitat jueva de Bolonya</actor>
-      <actor>pertanyent aleshores a l'Estat Pontifici.L'ordre provenia del papa Pius IX</actor>
-      <actor>a través del tribunal del Sant Ofici</actor>
-      <actor>sota el pretext que a l'edat de sis mesos</actor>
-      <actor>pretesament en perill de mort</actor>
-      <actor>havia estat batejat en secret per una mainadera catòlica.Edgardo va ser internat en un col·legi de catecúmens</actor>
-      <actor>van posar a la família la condició de convertir-se al cristianisme si volien que l'infant pogués tornar a casa.</actor>
-    </credits>
-    <length units="seconds">7261</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
+  <programme start="20270102084746 +0100" stop="20270102093403 +0100" channel="c33">
+    <title lang="ca">Estàs igual!</title>
+    <sub-title lang="ca">Amics per sempre?</sub-title>
+    <desc lang="ca">L'any 1992, un grup d'estudiants de farmàcia van a Esparregeuera amb l'excusa de veure la Passió. Al migdia, se'n van a la casa d'estiueig d'un d'ells i organitzen un dinar espectacular, acompanyat d'una sèrie de fotos i moments inoblidables. El Marcel Gili, l'amo de la casa, va ser voluntari olímpic i ara que fa 25 anys dels Jocs s'ha proposat retrobar-se amb aquells amics que fa anys que no veu i repetir la foto més difícil que es van fer aquell dia.</desc>
+    <length units="seconds">2777</length>
+    <episode-num system="onscreen">11</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/6/7/1795768333576.jpg"/>
   </programme>
-  <programme start="20270102032620 +0100" stop="20270102042425 +0100" channel="c33">
-    <title lang="ca">Peret: jo soc la rumba</title>
-    <sub-title lang="ca">Peret: jo soc la rumba</sub-title>
-    <desc lang="ca">Dels corrals de Mataró als escenaris de mig món, l'aventura artística i personal de Peret, l'artista que amb una mica de mambo, un raig de tanguillo i un pessic de rock va crear la rumba catalana.50 anys després de l'èxit de 'Borriquito', els néts del mestre protagonitzen un retrat íntim de la família Peret, amb Andreu Buenafuente com a narrador.El títol no deixa lloc a equívocs: aquest és un retrat íntim i alhora un homenatge a Pere Pubill Calaf, Peret per al món sencer, el rei de la rumba catalana per a la història. Amb la complicitat dels seus nets i d'amics com el Petitet, Justo Molinero i fins i tot el seu sastre favorit del barri de Sant Antoni, el documental relata molt de prop la 'vida de pel·lícula' de Peret a base de xerrades casolanes i sobretaules al bar, així com d'una carretada de material d'arxiu i fins i tot divertides dramatitzacions. Dels corrals de Mataró ('on només hi havia rates i fam') al carrer de la Cera del Raval; dels anys de joventut entre prostitutes, partides de cartes i venda ambulant als bolos per als turistes de Calella; de la invenció d'una nova i engrescada rumba gitana que bevia de Pérez Prado i Elvis (molt diferent de la rumba flamenca que feien els altres) a la campanada amb el 'Borriquito' i les gires internacionals amb els seus fidels palmeros, el Toni i el Huesos; de l'actuació forçosa a Eurovisió al seu llarg retir per convertir-se en pastor evangelista i el seu sonat retorn juntament amb Los Amaya i Los Chipén. Déu, la família i la rumba és el triumvirat que presideix una pel·lícula que no esquiva explicar l'amargor amb què Peret va viure l'absurda polèmica per la paternitat de la rumba catalana amb la qual alguns volien enfrontar-lo amb el Pescadilla. Ni descriure una personalitat complexa, fruit de la tensió entre món gitano i món paio, entre pobresa i riquesa, entre veritat i picaresca.</desc>
-    <length units="seconds">3485</length>
-    <episode-num system="onscreen">1</episode-num>
-    <category lang="ca">DIVULGACIÓ</category>
-    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
+  <programme start="20270102093403 +0100" stop="20270102102310 +0100" channel="c33">
+    <title lang="ca">De bon humor</title>
+    <sub-title lang="ca">L'humor a les sèries</sub-title>
+    <desc lang="ca">El gènere de la comèdia a la televisió sempre ha funcionat. I últimament, encara més. Les sèries televisives han desplaçat el lloc de les pel·lícules i les sitcoms ocupen espais destacats de la graella. Encara que passin els anys, moltes sèries segueixen vigents. Però, quins són els ingredients perquè una sèrie d'humor funcioni? Són els seus protagonistes? El lloc on succeeix la trama? Els personatges exagerats? Hem fet un recorregut amb en Toni de la Torre, crític de sèries de televisió, per les sitcoms més exitoses de tots els temps a casa nostra. I d'aquesta anàlisi se'n desprèn que Els Joves va ser una de les que va marcar més tota una generació.Per això, hem parlat amb Nigel Planer, l'actor que donava vida al Nil, el hippy de Els Joves: aquella sèrie anglesa mítica, políticament incorrecta i irreverent, que ens va sobtar pel seu humor gamberro i trencador.També Plats Bruts va marcar un abans i un després en les comèdies de situació a casa nostra. Hem analitzat amb Oriol Grau, el seu director de les primeres temporades, el seu èxit i la seva manera de fer. Així com amb en Jordi Milán, director de La Cubana, hem analitzat la clau de l'èxit de les Teresines S.A., una sitcom que continua vigent a la memòria, 25 anys després de la seva l'estrena.També parlarem de la utilització dels riures enllaunats en aquestes comèdies, un recurs televisiu per encomanar el riure a l'espectador.</desc>
+    <length units="seconds">2947</length>
+    <episode-num system="onscreen">6</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/6/1/1692179055616.jpg"/>
   </programme>
   <channel id="oca1">
     <display-name>OCA1</display-name>
