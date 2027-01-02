@@ -3,67 +3,91 @@
   <channel id="tv3uhd">
     <display-name>TV3UHD</display-name>
   </channel>
-  <programme start="20270102070000 +0100" stop="20270102100000 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12122</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20270102153553 +0100" stop="20270102171902 +0100" channel="tv3uhd">
+    <title lang="ca">Tarda de cine</title>
+    <sub-title lang="ca">Els nois del cor</sub-title>
+    <desc lang="ca">ELS NOIS DEL COR 'Les Choristes'Direcció: Christophe BarratierGuió: Christophe Barratier, Philippe Lopes-CurvalProducció: Galatée Films, Pathé Renn Productions, France 2 Cinema, Novo Arturo Films, CNC, Vega Film, Canal+Any: 2004Durada: 95País: FrançaMúsica: Bruno Coulais, Christophe BarratierFotografia: Carlo Varini, Dominique GentilIntèrprets: Gérard Jugnot, François Berléand, Jean-Baptiste Maunier, Jacques Perrin, Kad Merad, Maxence Perrin, Paul Chariéras, Marie Bunel, Jean-Paul Bonnaire, Grégory GatignolLa pel·lícula narra la història d'en Clément Mathieu, un professor de música que arriba a un internat per a nois amb problemes de conducta a la França de la postguerra. El centre el dirigeix amb una disciplina molt severa el senyor Rachin, que genera un ambient de temor i de desmotivació entre els alumnes. En Mathieu, però, decideix acostar-se als nois a través de la música i crea un cor que es converteix en una eina d'educació, confiança i esperança. Gràcies a aquesta iniciativa, molts nois descobreixen les seves capacitats i milloren l'actitud. La pel·lícula és un relat emotiu sobre el poder transformador de l'educació, la comprensió i la música en la vida dels infants.</desc>
+    <credits>
+      <director>Christophe Barratier</director>
+      <writer>Christophe Barratier</writer>
+      <actor>Gérard Jugnot</actor>
+      <actor>François Berléand</actor>
+      <actor>Jean-Baptiste Maunier</actor>
+      <actor>Jacques Perrin</actor>
+      <actor>Kad Merad</actor>
+      <actor>Maxence Perrin</actor>
+      <actor>Paul Chariéras</actor>
+      <actor>Marie Bunel</actor>
+      <actor>Jean-Paul Bonnaire</actor>
+      <actor>Grégory GatignolLa pel·lícula narra la història d'en Clément Mathieu</actor>
+      <actor>un professor de música que arriba a un internat per a nois amb problemes de conducta a la França de la postguerra. El centre el dirigeix amb una disciplina molt severa el senyor Rachin</actor>
+      <actor>que genera un ambient de temor</actor>
+      <actor>de desmotivació entre els alumnes. En Mathieu</actor>
+      <actor>però</actor>
+      <actor>decideix acostar-se als nois a través de la música</actor>
+      <actor>crea un cor que es converteix en una eina d'educació</actor>
+      <actor>confiança</actor>
+      <actor>esperança. Gràcies a aquesta iniciativa</actor>
+      <actor>molts nois descobreixen les seves capacitats</actor>
+      <actor>milloren l'actitud. La pel·lícula és un relat emotiu sobre el poder transformador de l'educació</actor>
+      <actor>la comprensió</actor>
+      <actor>la música en la vida dels infants.</actor>
+    </credits>
+    <length units="seconds">6189</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">PEL·LÍCULA / TELEFILM</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20270102100000 +0100" stop="20270102113040 +0100" channel="tv3uhd">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5440</length>
-    <episode-num system="onscreen">12123</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
-    <rating>
-      <value>TOTS ELS PÚBLICS</value>
-    </rating>
+  <programme start="20270102171902 +0100" stop="20270102191110 +0100" channel="tv3uhd">
+    <title lang="ca">Tarda de cine</title>
+    <sub-title lang="ca">- Els reis de la casa</sub-title>
+    <desc lang="ca">Sense Descripció</desc>
+    <length units="seconds">6728</length>
+    <episode-num system="onscreen">1</episode-num>
     <subtitles type="teletext"/>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
   <channel id="tvi">
     <display-name>TVI</display-name>
   </channel>
-  <programme start="20270102070000 +0100" stop="20270102100000 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12122</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20270102164748 +0100" stop="20270102174705 +0100" channel="tvi">
+    <title lang="ca">Infidels</title>
+    <desc lang="ca">L'Oriol s'enamora de l'Arlet i ho confessa al Pep sense saber que aquest té el mateix problema: estar enamorat d'algú que li porta tants anys que podria ser la seva mare. La Joana acaba seduïda per la tendresa del Pep, fet que el Peter no trigarà a descobrir. El Manu va a veure la seva mare a la presó, cosa que provoca nous problemes d'adaptació que el Toni no està disposat a consentir, després de veure tots els esforços que fa la Lídia. La Cruz no sap què fer ara que ha descobert que el veritable pare de la seva filla és l'Eduard. A la feina ha d'aguantar el nou fitxatge de la Sònia, l'Emilio, un mal educat integral. La Dani abandona l'Arlet i aquesta es bolca en la Francina..., que vol mantenir certes distàncies. La Paula, que marxa de casa la Cruz, es presenta a Alcohòlics Anònims per sortir de la situació en què es troba. Mentrestant, arriba una notícia sorpresa: una editorial s'interessa per la seva novel·la.</desc>
+    <length units="seconds">3557</length>
+    <episode-num system="onscreen">22</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
-  <programme start="20270102100000 +0100" stop="20270102113037 +0100" channel="tvi">
-    <title lang="ca">Notícies 3CatInfo</title>
-    <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">5437</length>
-    <episode-num system="onscreen">12123</episode-num>
-    <category lang="ca">ACTUALITAT</category>
-    <category lang="ca">INFORMATIU DIÀRI</category>
+  <programme start="20270102174705 +0100" stop="20270102181447 +0100" channel="tvi">
+    <title lang="ca">Jet lag</title>
+    <sub-title lang="ca">1 X 2</sub-title>
+    <desc lang="ca">La Sílvia, la Diana i l'Andreu decideixen fer-se mil.lionaris, i la manera més fàcil des del seu punt de vista és fent una quiniela. La Mariona té el colesterol pels núvols i ha de fer règim. I la Carla té un nòvio que, encara que ella no ho accepti, la fa anar per on vol.</desc>
+    <length units="seconds">1662</length>
+    <episode-num system="onscreen">34</episode-num>
+    <category lang="ca">FICCIÓ</category>
+    <category lang="ca">TELESÈRIE</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
+    <subtitles type="teletext"/>
+    <previously-shown/>
   </programme>
   <channel id="324">
     <display-name>324</display-name>
   </channel>
-  <programme start="20270102070000 +0100" stop="20270102100000 +0100" channel="324">
+  <programme start="20270102163000 +0100" stop="20270102183000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">10800</length>
-    <episode-num system="onscreen">12122</episode-num>
+    <length units="seconds">7200</length>
+    <episode-num system="onscreen">12125</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -72,11 +96,11 @@
     <subtitles type="teletext"/>
     <icon src="https://img.ccma.cat/multimedia/jpg/1/4/1758106759241.jpg"/>
   </programme>
-  <programme start="20270102100000 +0100" stop="20270102120000 +0100" channel="324">
+  <programme start="20270102183000 +0100" stop="20270102200000 +0100" channel="324">
     <title lang="ca">Notícies 3CatInfo</title>
     <desc lang="ca">Espai informatiu amb notícies d'informació general, esportiva i previsió meteorològica.</desc>
-    <length units="seconds">7200</length>
-    <episode-num system="onscreen">12123</episode-num>
+    <length units="seconds">5400</length>
+    <episode-num system="onscreen">12126</episode-num>
     <category lang="ca">ACTUALITAT</category>
     <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
@@ -88,58 +112,57 @@
   <channel id="esport3">
     <display-name>ESPORT3</display-name>
   </channel>
-  <programme start="20270102092848 +0100" stop="20270102105852 +0100" channel="esport3">
-    <title lang="ca">Billar a 3 bandes</title>
-    <sub-title lang="ca">Dani Sánchez - Dong-eun Lim / PBA Tour</sub-title>
-    <desc lang="ca">El català Dani Sánchez disputa una de les partides destacades del circuit professional de billar a tres bandes contra el sud-coreà Dong-eun Lim.</desc>
-    <length units="seconds">5404</length>
-    <episode-num system="onscreen">8199</episode-num>
+  <programme start="20270102165024 +0100" stop="20270102172000 +0100" channel="esport3">
+    <title lang="ca">Sala de Premsa</title>
+    <sub-title lang="ca">Eder Sarabia / Prèvia Espanyol-Barça / J18</sub-title>
+    <desc lang="ca">Esport3 t'ofereix les compareixences de dirigents, jugadors i entrenadors dels equips catalans davant els mitjans de comunicació.</desc>
+    <length units="seconds">1776</length>
+    <episode-num system="onscreen">768</episode-num>
     <category lang="ca">ESPORTS</category>
-    <category lang="ca">RETRANSMISSIONS ESPORTS</category>
+    <category lang="ca">INFORMATIU DIÀRI</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/9/5/1797505607759.jpg"/>
+    <icon src="https://img.3cat.cat/multimedia/jpg/7/4/1778665728847.jpg"/>
   </programme>
-  <programme start="20270102105852 +0100" stop="20270102135909 +0100" channel="esport3">
-    <title lang="ca">Pàdel</title>
-    <sub-title lang="ca">Pàdel Premier Sant Jordi / Final masculina</sub-title>
-    <desc lang="ca">Des del Palau Sant Jordi de Barcelona, final masculina de les Premier Padel Finals 2026.</desc>
-    <length units="seconds">10817</length>
-    <episode-num system="onscreen">8192</episode-num>
+  <programme start="20270102172000 +0100" stop="20270102193000 +0100" channel="esport3">
+    <title lang="ca">Futbol</title>
+    <sub-title lang="ca">Gimnàstic de Tarragona-Rayo Majadahonda / Primera Federació / J18</sub-title>
+    <desc lang="ca">Després de guanyar al camp de l'Europa, els tarragonins volen aprofitar la visita del cuer per seguir allunyant-se de la zona baixa de la classificació.</desc>
+    <length units="seconds">7800</length>
+    <episode-num system="onscreen">214</episode-num>
     <category lang="ca">ESPORTS</category>
     <category lang="ca">RETRANSMISSIONS ESPORTS</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
-    <previously-shown/>
-    <icon src="https://img.3cat.cat/multimedia/jpg/2/7/1798545957272.jpg"/>
+    <icon src="https://img.ccma.cat/multimedia/jpg/0/7/1698446098170.jpg"/>
   </programme>
   <channel id="sx3">
     <display-name>SX3</display-name>
   </channel>
-  <programme start="20270102093312 +0100" stop="20270102094346 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla salva un estruç</sub-title>
-    <desc lang="ca">Els Wingnut es pensen que el seu estruç va dins d'un remolc que està descontrolat.</desc>
-    <length units="seconds">634</length>
-    <episode-num system="onscreen">190</episode-num>
-    <category lang="ca">FICCIÓ</category>
-    <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
+  <programme start="20270102163345 +0100" stop="20270102165912 +0100" channel="sx3">
+    <title lang="ca">Fuet</title>
+    <sub-title lang="ca">Barcelona és arrasada, i no és culpa del turisme.</sub-title>
+    <desc lang="ca">La Kiry i l'Eda intenten tornar a buscar el Fuet però, de sobte, una emissió externa interromp les comunicacions. El comandant Jau Coloma, un caçador excèntric del planeta Bup, té l'objectiu de capturar el Fuet abans que elles. Mentre intenten posar rumb a la Terra, visitaran la Barcelona del segle X, on descobreixen la brutal destrucció de la ciutat a mans d'Al-Mansur i seran testimonis de com el Comte Borrell trenca lligams amb el regne dels francs marcant l'inici de la independència de Catalunya.</desc>
+    <length units="seconds">1527</length>
+    <episode-num system="onscreen">14</episode-num>
+    <category lang="ca">ENTRETENIMENT</category>
+    <category lang="ca">ALTRES</category>
     <rating>
       <value>INFANTIL</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20270102094346 +0100" stop="20270102095420 +0100" channel="sx3">
-    <title lang="ca">La Patrulla Peluda</title>
-    <sub-title lang="ca">La Patrulla salva en Potes Grosses</sub-title>
-    <desc lang="ca">Una criatura misteriosa amb les potes molt grosses s'ha endut una relíquia daurada. En Tracker i la resta de la Patrulla hauran de resoldre aquesta desaparició.</desc>
-    <length units="seconds">634</length>
-    <episode-num system="onscreen">191</episode-num>
+  <programme start="20270102165912 +0100" stop="20270102172122 +0100" channel="sx3">
+    <title lang="ca">Capità Tsubasa. Campions</title>
+    <sub-title lang="ca">Jurament sota el cel estelat</sub-title>
+    <desc lang="ca">El Katagiri s'encara amb el Roberto i ell li demana que no li digui al Tsubasa que està a París. A la nit, els jugadors del Japó es prometen els uns als altres que guanyaran el Mundial Júnior.</desc>
+    <length units="seconds">1330</length>
+    <episode-num system="onscreen">65</episode-num>
     <category lang="ca">FICCIÓ</category>
     <category lang="ca">SÈRIE DIBUIXOS ANIMATS</category>
     <rating>
@@ -151,28 +174,33 @@
   <channel id="c33">
     <display-name>C33</display-name>
   </channel>
-  <programme start="20270102084746 +0100" stop="20270102093403 +0100" channel="c33">
-    <title lang="ca">Estàs igual!</title>
-    <sub-title lang="ca">Amics per sempre?</sub-title>
-    <desc lang="ca">L'any 1992, un grup d'estudiants de farmàcia van a Esparregeuera amb l'excusa de veure la Passió. Al migdia, se'n van a la casa d'estiueig d'un d'ells i organitzen un dinar espectacular, acompanyat d'una sèrie de fotos i moments inoblidables. El Marcel Gili, l'amo de la casa, va ser voluntari olímpic i ara que fa 25 anys dels Jocs s'ha proposat retrobar-se amb aquells amics que fa anys que no veu i repetir la foto més difícil que es van fer aquell dia.</desc>
-    <length units="seconds">2777</length>
-    <episode-num system="onscreen">11</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20270102152843 +0100" stop="20270102165939 +0100" channel="c33">
+    <title lang="ca">Sagrada família, el repte de Gaudí</title>
+    <sub-title lang="ca">Sagrada Família, el repte de Gaudí</sub-title>
+    <desc lang="ca">Sagrada Família, el repte de Gaudí (2022), una producción de Produccions Quart en coproducció amb Atomis Media i Gedeon Programmes, amb la participació de Televisió de Catalunya, Arte, M+, Tourespaña, i el suport de l'ICEC.Dirigit per Marc Jampolsky, reconegut internacionalment pels seus documentals sobre grans monuments històrics com Versalles o el Vaticà, 'Sagrada Família, el repte de Gaudí' relata la desmesura artística de Gaudí en la recta final de la construcció del temple, l'únic del món començat al segle XIX que encara es continua aixecant al XX. Equip:Direcció: Marc JampolskyGuió: Marc Jampolsky i Marie ThiryRealització: Raul FernándezProducció: Abigaïl Schaaff, Isavel Raventós, Stephane MillereProducció executiva TV3: Jordi Ambròs HortensiEdició continguts TV3: Montse Armengou MartínRealització TV3: Jacob Peña GómezProducció delegada TV3: Daniel Barea DelgadoDirector de fotografia: Raul FernándezMuntatge: Giller PerruDirector de producció: Rejané Gay, Diane Riethof i Jorge VelascoMúsica: Bruno CourtinLingüista: David ArnauGrafisme: Christophe DentinVeu en off: Luis Posadas</desc>
+    <credits>
+      <director>Marc Jampolsky</director>
+      <writer>Marc Jampolsky</writer>
+      <writer>Marie ThiryRealització: Raul Fernández</writer>
+    </credits>
+    <length units="seconds">5456</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
     <subtitles type="teletext"/>
     <previously-shown/>
   </programme>
-  <programme start="20270102093403 +0100" stop="20270102102310 +0100" channel="c33">
-    <title lang="ca">De bon humor</title>
-    <sub-title lang="ca">L'humor a les sèries</sub-title>
-    <desc lang="ca">El gènere de la comèdia a la televisió sempre ha funcionat. I últimament, encara més. Les sèries televisives han desplaçat el lloc de les pel·lícules i les sitcoms ocupen espais destacats de la graella. Encara que passin els anys, moltes sèries segueixen vigents. Però, quins són els ingredients perquè una sèrie d'humor funcioni? Són els seus protagonistes? El lloc on succeeix la trama? Els personatges exagerats? Hem fet un recorregut amb en Toni de la Torre, crític de sèries de televisió, per les sitcoms més exitoses de tots els temps a casa nostra. I d'aquesta anàlisi se'n desprèn que Els Joves va ser una de les que va marcar més tota una generació.Per això, hem parlat amb Nigel Planer, l'actor que donava vida al Nil, el hippy de Els Joves: aquella sèrie anglesa mítica, políticament incorrecta i irreverent, que ens va sobtar pel seu humor gamberro i trencador.També Plats Bruts va marcar un abans i un després en les comèdies de situació a casa nostra. Hem analitzat amb Oriol Grau, el seu director de les primeres temporades, el seu èxit i la seva manera de fer. Així com amb en Jordi Milán, director de La Cubana, hem analitzat la clau de l'èxit de les Teresines S.A., una sitcom que continua vigent a la memòria, 25 anys després de la seva l'estrena.També parlarem de la utilització dels riures enllaunats en aquestes comèdies, un recurs televisiu per encomanar el riure a l'espectador.</desc>
-    <length units="seconds">2947</length>
-    <episode-num system="onscreen">6</episode-num>
-    <category lang="ca">ENTRETENIMENT</category>
-    <category lang="ca">ALTRES</category>
+  <programme start="20270102165939 +0100" stop="20270102183451 +0100" channel="c33">
+    <title lang="ca">El cor de l'avi</title>
+    <sub-title lang="ca">El cor de l'avi</sub-title>
+    <desc lang="ca">Francesc Macià, l'Avi, mor el dia de Nadal del 1933 i decideixen embalsamar-lo i treure-li el cor, però les aventures del cor no s'acaben i comença el vodevil d'on està realment enterrat Francesc Macià.</desc>
+    <length units="seconds">5712</length>
+    <episode-num system="onscreen">1</episode-num>
+    <category lang="ca">DIVULGACIÓ</category>
+    <category lang="ca">DOCUMENTAL DE DIVULGACIÓ</category>
     <rating>
       <value>TOTS ELS PÚBLICS</value>
     </rating>
